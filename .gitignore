@@ -1,0 +1,8 @@
+# Secrets and local settings
+.env
+.env*.local
+secrets.yaml
+
+# OS / editor
+.DS_Store
+Thumbs.db
