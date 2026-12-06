@@ -1,11 +1,19 @@
-# Snapmaker U1: print trouble notifications
+# Snapmaker U1: print notifications
 #
-# Polls the printer's Moonraker API every 15 seconds. It sends a phone push, speaks the
-# problem aloud on the phone at alarm volume (heard even on silent / Do Not Disturb),
-# and flashes a few kitchen and theater lights red when
+# Polls the printer's Moonraker API every 15 seconds.
+#
+# Trouble (any time of day): sends a phone push, speaks the problem aloud on the phone
+# five times at alarm volume (heard even on silent / Do Not Disturb), and flashes a few
+# kitchen and theater lights red when
 #   - a print fails (print state goes to "error"),
 #   - the printer raises one of its own exceptions during a print, or
 #   - a running print is paused (this also fires when you pause it yourself).
+#
+# Finished (Monday to Friday 8:00 am to 9:30 pm, Saturday and Sunday 9:00 am to 9:00 pm):
+# sends a phone push, speaks it five times, and flashes one light green in each of
+# Brian's Office, the Theater, the Pool Room, the Kitchen and the Primary Room when a
+# print completes.
+# A print that finishes outside those hours gives no notification.
 #
 # Install
 #   1. In Home Assistant's configuration.yaml, make sure this exists (add it once):
@@ -16,8 +24,11 @@
 #   2. Copy this file to /config/packages/snapmaker_u1.yaml
 #   3. Developer tools -> YAML -> Check configuration, then restart Home Assistant.
 #
-# To change who gets notified, edit the two "notify.mobile_app_..." lines near the bottom.
-# To change which lights flash, edit the script at the very bottom.
+# To change who gets notified, edit the "notify.mobile_app_..." lines in both automations.
+# To change which lights flash: for the green flash edit the "lights" list in the
+# finished automation; for the red alert edit "trouble_lights" in the script at the bottom.
+# Lights that cannot show colour are skipped automatically. Keep the lists short: a burst
+# of commands to many SmartThings bulbs leaves some of them stuck on.
 # The printer address is fixed below, so give the printer a DHCP reservation.
 
 rest:
@@ -138,19 +149,106 @@ automation:
       # Stay busy briefly so follow-on state changes from the same fault are ignored.
       - delay: "00:00:30"
 
+  - id: snapmaker_u1_print_finished
+    alias: "Snapmaker U1: notify on print finished"
+    description: "Phone push, spoken message and green light flash when a print completes, during daytime hours only."
+    mode: single
+    max_exceeded: silent
+    triggers:
+      - trigger: state
+        entity_id: sensor.snapmaker_u1_print_state
+        from: printing
+        to: complete
+    conditions:
+      - condition: or
+        conditions:
+          - condition: time
+            after: "08:00:00"
+            before: "21:30:00"
+            weekday: [mon, tue, wed, thu, fri]
+          - condition: time
+            after: "09:00:00"
+            before: "21:00:00"
+            weekday: [sat, sun]
+    actions:
+      - variables:
+          filename: "{{ state_attr('sensor.snapmaker_u1_print_state', 'filename') or 'unknown file' }}"
+      - action: notify.mobile_app_brian_s_fold_7
+        data:
+          title: "Snapmaker U1: print finished"
+          message: "{{ filename }} is done."
+          data:
+            tag: snapmaker-u1-finished
+            channel: Printer finished
+            importance: high
+            priority: high
+            ttl: 0
+            clickAction: "http://192.168.1.23"
+      # Start the light flashing in the background so the phone speaks at the same time.
+      - action: script.turn_on
+        continue_on_error: true
+        target:
+          entity_id: script.snapmaker_u1_flash_lights
+        data:
+          variables:
+            color: green
+            # One light per room.
+            lights:
+              - light.brian_s_office_light
+              - light.theater_light_1
+              - light.pool_room_light_1
+              - light.kitchen_kitchen_light_1
+              - light.primary_room_brian_s_light
+      - repeat:
+          count: 5
+          sequence:
+            - action: notify.mobile_app_brian_s_fold_7
+              continue_on_error: true
+              data:
+                message: TTS
+                data:
+                  tts_text: "The Snapmaker print has finished."
+                  media_stream: alarm_stream_max
+                  priority: high
+                  ttl: 0
+            - delay: "00:00:08"
+
 script:
   snapmaker_u1_flash_lights:
-    alias: "Snapmaker U1: flash lights red"
-    description: "Flashes one kitchen light and two theater lights red three times, then puts them back as they were."
+    alias: "Snapmaker U1: flash lights"
+    description: "Flashes lights three times in the given colour (red unless told otherwise), then puts them back as they were."
     icon: mdi:alarm-light
     mode: single
     max_exceeded: silent
+    fields:
+      color:
+        description: "Colour name to flash, for example red or green."
+        example: green
+      lights:
+        description: "Lights to flash. Leave out to flash the trouble lights."
+        example: "[light.theater_light_1]"
     variables:
-      flash_lights:
+      flash_color: "{{ color | default('red') }}"
+      trouble_lights:
         - light.kitchen_kitchen_light_1
         - light.theater_light_7
         - light.theater_light_8
+      candidate_lights: "{{ lights | default(trouble_lights) }}"
+      # Keep only single lights (not groups) that can show colour and are reachable right now.
+      flash_lights: >-
+        {% set ns = namespace(lights=[]) %}
+        {% for entity in candidate_lights %}
+          {% set modes = state_attr(entity, 'supported_color_modes') or [] %}
+          {% if states(entity) not in ['unavailable', 'unknown']
+                and not state_attr(entity, 'entity_id')
+                and modes | select('in', ['hs', 'rgb', 'rgbw', 'rgbww', 'xy']) | list | count > 0 %}
+            {% set ns.lights = ns.lights + [entity] %}
+          {% endif %}
+        {% endfor %}
+        {{ ns.lights }}
     sequence:
+      - condition: template
+        value_template: "{{ flash_lights | count > 0 }}"
       # Remember how every light is right now (on/off, brightness, colour).
       - action: scene.create
         data:
@@ -166,7 +264,7 @@ script:
               target:
                 entity_id: "{{ flash_lights }}"
               data:
-                color_name: red
+                color_name: "{{ flash_color }}"
                 brightness: 255
                 transition: 0
             - delay: "00:00:01"
