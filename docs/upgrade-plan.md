@@ -121,6 +121,10 @@ re-checking after that move.
 - [ ] For new Matter switches and plugs, prefer the Thread version where a product offers both. Thread devices take no IP address and no Wi-Fi airtime; each AP's 2.4 GHz radio is comfortable with roughly 30 to 50 clients. This needs a Thread border router that Home Assistant can use, which arrives with the Thread radio in B1. Until then, buy the Wi-Fi versions.
 - [ ] Keep "IOT24Only" as the name new 2.4 GHz-only and Matter devices join. Devices locked to an AP in UniFi keep their lock; the lock is by device, not by network.
 - [ ] Fix what was pinned by address: integrations added by IP (Kasa, Vizio, Samsung TV, Denon and similar) need the new addresses or a reconfigure.
+- [ ] Snapmaker U1 (currently `192.168.1.23`, Wi-Fi MAC `40:d9:5a:7d:96:9c`, no DHCP reservation yet): its address is written into three places, and the print trouble alerts stop silently if it changes. Once the printer has its new address, give it a DHCP reservation and update:
+  - `homeassistant/packages/snapmaker_u1.yaml`: the `resource:` URL and the `clickAction` link. Copy the file to `/config/packages/` on Home Assistant and reload. If the printer lands on the IoT network, Home Assistant must still reach it on port 7125 (Moonraker).
+  - `scripts/Restore-SnapmakerSsh.ps1`: the `$PrinterHost` default.
+  - `~/.ssh/config` on both computers: the `HostName` under `Host snapmaker u1`. The first connection to the new address asks to accept the host key again.
 - [ ] Move the smart devices that are on "Brain's Brain" over to "IOT", a few at a time.
 - [ ] Wired smart-home gear (Hue bridge, SmartThings hub): set those switch ports to the IoT network.
 - [ ] Move switches and APs to Management last, one at a time, confirming each comes back.
