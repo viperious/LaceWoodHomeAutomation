@@ -1,0 +1,189 @@
+# Snapmaker U1: print trouble notifications
+#
+# Polls the printer's Moonraker API every 15 seconds. It sends a phone push, speaks the
+# problem aloud on the phone at alarm volume (heard even on silent / Do Not Disturb),
+# and flashes a few kitchen and theater lights red when
+#   - a print fails (print state goes to "error"),
+#   - the printer raises one of its own exceptions during a print, or
+#   - a running print is paused (this also fires when you pause it yourself).
+#
+# Install
+#   1. In Home Assistant's configuration.yaml, make sure this exists (add it once):
+#
+#        homeassistant:
+#          packages: !include_dir_named packages
+#
+#   2. Copy this file to /config/packages/snapmaker_u1.yaml
+#   3. Developer tools -> YAML -> Check configuration, then restart Home Assistant.
+#
+# To change who gets notified, edit the two "notify.mobile_app_..." lines near the bottom.
+# To change which lights flash, edit the script at the very bottom.
+# The printer address is fixed below, so give the printer a DHCP reservation.
+
+rest:
+  - resource: "http://192.168.1.23:7125/printer/objects/query?print_stats&exception_manager&display_status"
+    scan_interval: 15
+    timeout: 8
+    sensor:
+      - name: "Snapmaker U1 print state"
+        unique_id: snapmaker_u1_print_state
+        icon: mdi:printer-3d
+        value_template: "{{ value_json.result.status.print_stats.state }}"
+        json_attributes_path: "$.result.status.print_stats"
+        json_attributes:
+          - filename
+          - message
+          - exception
+          - info
+
+      - name: "Snapmaker U1 exception count"
+        unique_id: snapmaker_u1_exception_count
+        icon: mdi:alert-circle-outline
+        state_class: measurement
+        value_template: "{{ value_json.result.status.exception_manager.exceptions | length }}"
+        json_attributes_path: "$.result.status.exception_manager"
+        json_attributes:
+          - exceptions
+
+      - name: "Snapmaker U1 print progress"
+        unique_id: snapmaker_u1_print_progress
+        icon: mdi:progress-clock
+        unit_of_measurement: "%"
+        state_class: measurement
+        value_template: "{{ (value_json.result.status.display_status.progress | float(0) * 100) | round(0) }}"
+
+automation:
+  - id: snapmaker_u1_print_trouble
+    alias: "Snapmaker U1: notify on print trouble"
+    description: "Phone push when a print fails, pauses, or the printer raises an exception."
+    # One fault usually trips several triggers at once (exception + pause). "single" plus
+    # the delays below folds them into one notification.
+    mode: single
+    max_exceeded: silent
+    triggers:
+      - trigger: state
+        id: failed
+        entity_id: sensor.snapmaker_u1_print_state
+        from:
+          - printing
+          - paused
+        to: error
+      - trigger: state
+        id: paused
+        entity_id: sensor.snapmaker_u1_print_state
+        from: printing
+        to: paused
+      - trigger: state
+        id: exception
+        entity_id: sensor.snapmaker_u1_exception_count
+    conditions:
+      # A new exception only counts while a job is on the printer.
+      - condition: template
+        value_template: >-
+          {% if trigger.id == 'exception' %}
+            {{ trigger.to_state.state | int(0) > trigger.from_state.state | int(0)
+               and states('sensor.snapmaker_u1_print_state') in ['printing', 'paused', 'error'] }}
+          {% else %}
+            true
+          {% endif %}
+    actions:
+      # Let the other sensors from the same poll settle before reading them.
+      - delay: "00:00:03"
+      - variables:
+          print_state: "{{ states('sensor.snapmaker_u1_print_state') }}"
+          filename: "{{ state_attr('sensor.snapmaker_u1_print_state', 'filename') or 'unknown file' }}"
+          printer_message: "{{ state_attr('sensor.snapmaker_u1_print_state', 'message') or '' }}"
+          exceptions: "{{ state_attr('sensor.snapmaker_u1_exception_count', 'exceptions') or [] }}"
+          progress: "{{ states('sensor.snapmaker_u1_print_progress') }}"
+      - action: notify.mobile_app_brian_s_fold_7
+        data:
+          title: >-
+            {% if print_state == 'error' %}Snapmaker U1: print failed
+            {% elif print_state == 'paused' %}Snapmaker U1: print paused
+            {% else %}Snapmaker U1: printer exception{% endif %}
+          message: >-
+            {{ filename }}{% if progress not in ['unknown', 'unavailable'] %} at {{ progress }}%{% endif %}.
+            {% if printer_message %}{{ printer_message | truncate(200) }} {% endif %}
+            {% if exceptions | length > 0 %}Exceptions: {{ exceptions | string | truncate(300) }}{% endif %}
+          data:
+            tag: snapmaker-u1-trouble
+            channel: Printer alerts
+            importance: high
+            priority: high
+            ttl: 0
+            clickAction: "http://192.168.1.23"
+      # Start the light flashing in the background so the phone speaks at the same time.
+      - action: script.turn_on
+        continue_on_error: true
+        target:
+          entity_id: script.snapmaker_u1_flash_lights
+      # Speak it five times through the phone's alarm stream, so it is heard on
+      # silent / Do Not Disturb.
+      - repeat:
+          count: 5
+          sequence:
+            - action: notify.mobile_app_brian_s_fold_7
+              continue_on_error: true
+              data:
+                message: TTS
+                data:
+                  tts_text: >-
+                    {% if print_state == 'error' %}Attention. The Snapmaker print has failed.
+                    {% elif print_state == 'paused' %}Attention. The Snapmaker print has paused.
+                    {% else %}Attention. The Snapmaker printer reported a problem.{% endif %}
+                  media_stream: alarm_stream_max
+                  priority: high
+                  ttl: 0
+            - delay: "00:00:08"
+      # Stay busy briefly so follow-on state changes from the same fault are ignored.
+      - delay: "00:00:30"
+
+script:
+  snapmaker_u1_flash_lights:
+    alias: "Snapmaker U1: flash lights red"
+    description: "Flashes one kitchen light and two theater lights red three times, then puts them back as they were."
+    icon: mdi:alarm-light
+    mode: single
+    max_exceeded: silent
+    variables:
+      flash_lights:
+        - light.kitchen_kitchen_light_1
+        - light.theater_light_7
+        - light.theater_light_8
+    sequence:
+      # Remember how every light is right now (on/off, brightness, colour).
+      - action: scene.create
+        data:
+          scene_id: snapmaker_u1_before_flash
+          snapshot_entities: "{{ flash_lights }}"
+      # continue_on_error: one bulb failing to answer must not stop the script before
+      # the lights are put back.
+      - repeat:
+          count: 3
+          sequence:
+            - action: light.turn_on
+              continue_on_error: true
+              target:
+                entity_id: "{{ flash_lights }}"
+              data:
+                color_name: red
+                brightness: 255
+                transition: 0
+            - delay: "00:00:01"
+            - action: light.turn_off
+              continue_on_error: true
+              target:
+                entity_id: "{{ flash_lights }}"
+              data:
+                transition: 0
+            - delay: "00:00:01"
+      # Restore twice: slow bulbs sometimes miss the first restore.
+      - action: scene.turn_on
+        continue_on_error: true
+        target:
+          entity_id: scene.snapmaker_u1_before_flash
+      - delay: "00:00:05"
+      - action: scene.turn_on
+        continue_on_error: true
+        target:
+          entity_id: scene.snapmaker_u1_before_flash
