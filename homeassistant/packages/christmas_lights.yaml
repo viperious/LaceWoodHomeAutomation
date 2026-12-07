@@ -1,0 +1,86 @@
+# Christmas lights: seasonal on/off schedule
+#
+# Runs every day from the Saturday after Thanksgiving through the third Monday of
+# January (both included). Outside those dates it does nothing.
+#
+#   On   6:00 am
+#   Off  9:00 am
+#   On   4:30 pm
+#   Off 10:30 pm
+#
+# Install
+#   1. In Home Assistant's configuration.yaml, make sure this exists (add it once):
+#
+#        homeassistant:
+#          packages: !include_dir_named packages
+#
+#   2. Copy this file to /config/packages/christmas_lights.yaml
+#   3. Developer tools -> YAML -> Check configuration, then restart Home Assistant.
+#
+# To add or remove a device, edit the "christmas_devices" list in the automation.
+# Switches, plugs and lights can all go in the same list.
+# To change the times, edit the four triggers.
+# To pause the schedule for a while, turn the automation off in Settings -> Automations.
+#
+# A time that passes while Home Assistant is restarting is skipped; the devices
+# catch up at the next scheduled time.
+
+template:
+  - binary_sensor:
+      - name: "Christmas season"
+        unique_id: christmas_season
+        icon: mdi:pine-tree
+        # On from the Saturday after Thanksgiving (the fourth Thursday of November,
+        # plus two days) through the third Monday of January.
+        state: >-
+          {% set today = now().date() %}
+          {% if today.month == 12 %}
+            true
+          {% elif today.month == 11 %}
+            {% set first_weekday = today.replace(day=1).weekday() %}
+            {% set thanksgiving = 1 + (3 - first_weekday) % 7 + 21 %}
+            {{ today.day >= thanksgiving + 2 }}
+          {% elif today.month == 1 %}
+            {% set first_weekday = today.replace(day=1).weekday() %}
+            {% set third_monday = 1 + (7 - first_weekday) % 7 + 14 %}
+            {{ today.day <= third_monday }}
+          {% else %}
+            false
+          {% endif %}
+
+automation:
+  - id: christmas_lights_schedule
+    alias: "Christmas lights: schedule"
+    description: "Turns the Christmas devices on and off at set times during the Christmas season."
+    mode: queued
+    triggers:
+      - trigger: time
+        id: "on"
+        at: "06:00:00"
+      - trigger: time
+        id: "off"
+        at: "09:00:00"
+      - trigger: time
+        id: "on"
+        at: "16:30:00"
+      - trigger: time
+        id: "off"
+        at: "22:30:00"
+    conditions:
+      - condition: state
+        entity_id: binary_sensor.christmas_season
+        state: "on"
+    variables:
+      christmas_devices:
+        - switch.family_room_sw_switch_1
+        - switch.library_plug_east_1
+    actions:
+      # Twice, a minute apart: a Wi-Fi plug sometimes misses a single command.
+      - repeat:
+          count: 2
+          sequence:
+            - action: "homeassistant.turn_{{ trigger.id }}"
+              continue_on_error: true
+              target:
+                entity_id: "{{ christmas_devices }}"
+            - delay: "00:01:00"
