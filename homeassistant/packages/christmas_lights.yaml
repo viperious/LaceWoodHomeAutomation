@@ -72,7 +72,7 @@ automation:
         state: "on"
     variables:
       christmas_devices:
-        - switch.family_room_sw_switch_1
+        - switch.family_room_sw_plug_1
         - switch.library_plug_east_1
     actions:
       # Twice, a minute apart: a Wi-Fi plug sometimes misses a single command.
