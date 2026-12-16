@@ -3,16 +3,15 @@
 # Polls the printer's Moonraker API every 15 seconds.
 #
 # Trouble (any time of day): sends a phone push, speaks the problem aloud on the phone
-# five times at alarm volume (heard even on silent / Do Not Disturb), and flashes a few
-# kitchen and theater lights red when
+# five times at alarm volume (heard even on silent / Do Not Disturb), and flashes two
+# theater lights red when
 #   - a print fails (print state goes to "error"),
 #   - the printer raises one of its own exceptions during a print, or
 #   - a running print is paused (this also fires when you pause it yourself).
 #
 # Finished (Monday to Friday 8:00 am to 9:30 pm, Saturday and Sunday 9:00 am to 9:00 pm):
 # sends a phone push, speaks it five times, and flashes one light green in each of
-# Brian's Office, the Theater, the Pool Room, the Kitchen and the Primary Room when a
-# print completes.
+# Brian's Office, the Theater and the Pool Room when a print completes.
 # A print that finishes outside those hours gives no notification.
 #
 # Install
@@ -27,8 +26,11 @@
 # To change who gets notified, edit the "notify.mobile_app_..." lines in both automations.
 # To change which lights flash: for the green flash edit the "lights" list in the
 # finished automation; for the red alert edit "trouble_lights" in the script at the bottom.
-# Lights that cannot show colour are skipped automatically. Keep the lists short: a burst
-# of commands to many SmartThings bulbs leaves some of them stuck on.
+# Lights that cannot show colour are skipped automatically. Use only lights
+# connected directly to Home Assistant: SmartThings ones stopped working on 2026-12-15,
+# when SmartThings ended free API access.
+# Lights that are off come on as they normally look for about three seconds before the
+# flash, so that their own colour and brightness can be saved and put back.
 # The printer address is fixed below, so give the printer a DHCP reservation.
 
 rest:
@@ -197,8 +199,6 @@ automation:
               - light.brian_s_office_light
               - light.theater_light_1
               - light.pool_room_light_1
-              - light.kitchen_kitchen_light_1
-              - light.primary_room_brian_s_light
       - repeat:
           count: 5
           sequence:
@@ -216,7 +216,7 @@ automation:
 script:
   snapmaker_u1_flash_lights:
     alias: "Snapmaker U1: flash lights"
-    description: "Flashes lights three times in the given colour (red unless told otherwise), then puts them back as they were."
+    description: "Flashes lights three times in the given colour (red unless told otherwise), then puts them back as they were and checks that it worked."
     icon: mdi:alarm-light
     mode: single
     max_exceeded: silent
@@ -230,7 +230,6 @@ script:
     variables:
       flash_color: "{{ color | default('red') }}"
       trouble_lights:
-        - light.kitchen_kitchen_light_1
         - light.theater_light_7
         - light.theater_light_8
       candidate_lights: "{{ lights | default(trouble_lights) }}"
@@ -249,39 +248,136 @@ script:
     sequence:
       - condition: template
         value_template: "{{ flash_lights | count > 0 }}"
-      # Remember how every light is right now (on/off, brightness, colour).
-      - action: scene.create
+      # Home Assistant does not know the colour of a light that is off, and the bulb would
+      # keep the flash colour and come back on in it. So turn those lights on first, as
+      # they normally look, and read the colour from them.
+      - variables:
+          were_off: "{{ flash_lights | select('is_state', 'off') | list }}"
+      - if: "{{ were_off | count > 0 }}"
+        then:
+          - action: light.turn_on
+            continue_on_error: true
+            target:
+              entity_id: "{{ were_off }}"
+          - wait_template: "{{ were_off | reject('is_state', 'on') | list | count == 0 }}"
+            timeout: "00:00:06"
+          - delay: "00:00:02"
+      # Ask the bulbs themselves: one that is still fading up can report a brightness from
+      # halfway through, and Home Assistant would hold on to that number.
+      - action: homeassistant.update_entity
+        continue_on_error: true
         data:
-          scene_id: snapmaker_u1_before_flash
-          snapshot_entities: "{{ flash_lights }}"
+          entity_id: "{{ flash_lights }}"
+      - delay: "00:00:01"
+      # Save how every light looks. A light that cannot be read is left out of the flash.
+      - variables:
+          saved: >-
+            {% set ns = namespace(lights=[]) %}
+            {% for entity in flash_lights if is_state(entity, 'on') %}
+              {% set mode = state_attr(entity, 'color_mode') %}
+              {% if mode == 'color_temp' %}
+                {% set look = {'color_temp_kelvin': state_attr(entity, 'color_temp_kelvin')} %}
+              {% elif mode == 'xy' %}
+                {% set look = {'xy_color': state_attr(entity, 'xy_color') | list} %}
+              {% else %}
+                {% set look = {'hs_color': (state_attr(entity, 'hs_color') or []) | list} %}
+              {% endif %}
+              {% set brightness = state_attr(entity, 'brightness') %}
+              {% if brightness and look.values() | first %}
+                {% set ns.lights = ns.lights + [{
+                  'entity': entity,
+                  'was_off': entity in were_off,
+                  'look': dict(look, brightness=brightness)
+                }] %}
+              {% endif %}
+            {% endfor %}
+            {{ ns.lights }}
+      - variables:
+          saved_lights: "{{ saved | map(attribute='entity') | list }}"
       # continue_on_error: one bulb failing to answer must not stop the script before
-      # the lights are put back.
+      # the lights are put back. The waits keep commands from piling up on a slow bulb.
+      - if: "{{ saved_lights | count > 0 }}"
+        then:
+          - repeat:
+              count: 3
+              sequence:
+                - action: light.turn_on
+                  continue_on_error: true
+                  target:
+                    entity_id: "{{ saved_lights }}"
+                  data:
+                    color_name: "{{ flash_color }}"
+                    brightness: 255
+                    transition: 0
+                - wait_template: "{{ saved_lights | reject('is_state', 'on') | list | count == 0 }}"
+                  timeout: "00:00:06"
+                - delay: "00:00:01"
+                - action: light.turn_off
+                  continue_on_error: true
+                  target:
+                    entity_id: "{{ saved_lights }}"
+                - wait_template: "{{ saved_lights | reject('is_state', 'off') | list | count == 0 }}"
+                  timeout: "00:00:06"
+                - delay: "00:00:01"
+      # Every light should say it is off now. One that does not has stopped reporting, so
+      # its status cannot show whether it was put back (seen on 2026-12-16: the Matter light
+      # in Brian's Office stayed green while Home Assistant still listed it as white).
+      - variables:
+          silent_lights: "{{ saved_lights | reject('is_state', 'off') | list }}"
+      # Put back colour and brightness, check every light against what was saved, and try
+      # again (up to ten times) for any that does not match yet. A light that stopped
+      # reporting is sent its look four times whatever its status says.
+      - variables:
+          pending: "{{ saved }}"
       - repeat:
-          count: 3
           sequence:
-            - action: light.turn_on
-              continue_on_error: true
-              target:
-                entity_id: "{{ flash_lights }}"
-              data:
-                color_name: "{{ flash_color }}"
-                brightness: 255
-                transition: 0
-            - delay: "00:00:01"
+            - repeat:
+                for_each: "{{ pending }}"
+                sequence:
+                  - action: light.turn_on
+                    continue_on_error: true
+                    target:
+                      entity_id: "{{ repeat.item.entity }}"
+                    data: "{{ repeat.item.look }}"
+            - delay: "00:00:02"
+            - if: "{{ saved_lights | count > 0 }}"
+              then:
+                - action: homeassistant.update_entity
+                  continue_on_error: true
+                  data:
+                    entity_id: "{{ saved_lights }}"
+                - delay: "00:00:01"
+            - variables:
+                pending: >-
+                  {% set ns = namespace(lights=[]) %}
+                  {% for item in saved %}
+                    {% set e = item.entity %}
+                    {% set look = item.look %}
+                    {% set ok = is_state(e, 'on')
+                         and ((state_attr(e, 'brightness') or 0) - look.brightness) | abs <= 5 %}
+                    {% if ok and 'color_temp_kelvin' in look %}
+                      {% set ok = state_attr(e, 'color_mode') == 'color_temp'
+                           and ((state_attr(e, 'color_temp_kelvin') or 0) - look.color_temp_kelvin) | abs <= 150 %}
+                    {% elif ok %}
+                      {% set key = 'xy_color' if 'xy_color' in look else 'hs_color' %}
+                      {% set margin = 0.02 if key == 'xy_color' else 5 %}
+                      {% set now_color = state_attr(e, key) or [-999, -999] %}
+                      {% set ok = state_attr(e, 'color_mode') != 'color_temp'
+                           and (now_color[0] - look[key][0]) | abs <= margin
+                           and (now_color[1] - look[key][1]) | abs <= margin %}
+                    {% endif %}
+                    {% if not ok or (e in silent_lights and repeat.index < 4) %}
+                      {% set ns.lights = ns.lights + [item] %}
+                    {% endif %}
+                  {% endfor %}
+                  {{ ns.lights }}
+          until: "{{ pending | count == 0 or repeat.index >= 10 }}"
+      # Now that they have their own colour back, turn off the lights that were off.
+      - repeat:
+          while: "{{ were_off | select('is_state', 'on') | list | count > 0 and repeat.index <= 10 }}"
+          sequence:
             - action: light.turn_off
               continue_on_error: true
               target:
-                entity_id: "{{ flash_lights }}"
-              data:
-                transition: 0
-            - delay: "00:00:01"
-      # Restore twice: slow bulbs sometimes miss the first restore.
-      - action: scene.turn_on
-        continue_on_error: true
-        target:
-          entity_id: scene.snapmaker_u1_before_flash
-      - delay: "00:00:05"
-      - action: scene.turn_on
-        continue_on_error: true
-        target:
-          entity_id: scene.snapmaker_u1_before_flash
+                entity_id: "{{ were_off | select('is_state', 'on') | list }}"
+            - delay: "00:00:02"

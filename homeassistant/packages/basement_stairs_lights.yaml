@@ -1,0 +1,67 @@
+# Basement stairs: motion lights
+#
+# Turns both basement stairs bulbs on when the stairs sensor sees motion, and off after
+# 5 minutes with no motion. The sensor and bulbs are paired directly to Home Assistant
+# (Zigbee), moved from SmartThings on 2026-12-16.
+#
+# Install
+#   1. Copy this file to /config/packages/basement_stairs_lights.yaml
+#   2. Developer tools -> YAML -> Check configuration, then reload automations.
+#
+# To change how long the lights stay on, edit "minutes" below (in two places).
+# Leave the wall switch on, or the bulbs lose power and cannot be controlled.
+
+automation:
+  - id: basement_stairs_motion_lights
+    alias: "Basement stairs motion lights"
+    description: "Turn the basement stairs lights on with motion, and off after 5 minutes with no motion."
+    mode: restart
+    triggers:
+      - trigger: state
+        entity_id: binary_sensor.basement_basement_stairs_sensor
+        to: "on"
+        id: motion
+      - trigger: state
+        entity_id: binary_sensor.basement_basement_stairs_sensor
+        to: "off"
+        for:
+          minutes: 5
+        id: clear
+      # A restart cancels the countdown above, so start it again.
+      - trigger: homeassistant
+        event: start
+        id: restarted
+    actions:
+      - choose:
+          - conditions:
+              - condition: trigger
+                id: motion
+            sequence:
+              - action: light.turn_on
+                target:
+                  entity_id:
+                    - light.basement_basement_stairs_bulb_1
+                    - light.basement_basement_stairs_bulb2
+          - conditions:
+              - condition: trigger
+                id: clear
+            sequence:
+              - action: light.turn_off
+                target:
+                  entity_id:
+                    - light.basement_basement_stairs_bulb_1
+                    - light.basement_basement_stairs_bulb2
+          - conditions:
+              - condition: trigger
+                id: restarted
+            sequence:
+              - delay:
+                  minutes: 5
+              - condition: state
+                entity_id: binary_sensor.basement_basement_stairs_sensor
+                state: "off"
+              - action: light.turn_off
+                target:
+                  entity_id:
+                    - light.basement_basement_stairs_bulb_1
+                    - light.basement_basement_stairs_bulb2
