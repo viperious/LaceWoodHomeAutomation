@@ -1,0 +1,128 @@
+# Outdoor Christmas lights: morning/dusk schedule with a wind cut-off
+#
+# Runs during the Christmas season (the "Christmas season" sensor in
+# christmas_lights.yaml, which must be installed too).
+#
+#   On   5:00 am    Off  3 hours after dawn
+#   On   dusk       Off 11:00 pm
+#
+# Dawn and dusk are civil twilight: the sun 6 degrees below the horizon, about
+# half an hour before sunrise and after sunset.
+#
+# Wind: when the wind reaches 20 mph the plugs turn off and stay off. They come
+# back on once it has stayed below 15 mph for 30 minutes, if the schedule still
+# wants them on.
+#
+# The wind figure is the met.no forecast for the area, refreshed about hourly.
+# It is not measured in the yard and it carries no gusts, so a sudden local gust
+# is not seen. To use a weather station instead, change the "state" line of the
+# "Outdoor Christmas wind speed" sensor to read the station's wind (or gust)
+# sensor; nothing else needs to change.
+#
+# Install
+#   1. Copy this file to /config/packages/christmas_lights_outdoor.yaml
+#   2. Developer tools -> YAML -> Check configuration, then restart Home Assistant.
+#
+# To add or remove a device, edit the "outdoor_devices" list in the automation.
+# To change the times, edit the "Outdoor Christmas lights wanted" sensor.
+# To change the wind limits, edit the "Outdoor Christmas too windy" sensor.
+# To pause the schedule for a while, turn the automation off in Settings -> Automations.
+# A plug switched by hand stays that way until the next scheduled change.
+
+template:
+  - sensor:
+      - name: "Outdoor Christmas wind speed"
+        unique_id: outdoor_christmas_wind_speed
+        icon: mdi:weather-windy
+        unit_of_measurement: "mph"
+        device_class: wind_speed
+        state_class: measurement
+        state: "{{ state_attr('weather.forecast_home', 'wind_speed') }}"
+        availability: "{{ state_attr('weather.forecast_home', 'wind_speed') is number }}"
+
+  - binary_sensor:
+      - name: "Outdoor Christmas too windy"
+        unique_id: outdoor_christmas_too_windy
+        icon: mdi:weather-windy-variant
+        # Turns on at 20 mph. Once on, stays on until the wind is below 15 mph,
+        # and then for 30 minutes more (delay_off). If the wind figure is
+        # missing, this reads as not windy.
+        state: >-
+          {% set wind = states('sensor.outdoor_christmas_wind_speed') | float(0) %}
+          {% if this.state == 'on' %}
+            {{ wind >= 15 }}
+          {% else %}
+            {{ wind >= 20 }}
+          {% endif %}
+        delay_off: "00:30:00"
+        # Because of delay_off this shows "unknown" for the first 30 minutes after
+        # a restart when it is calm. That counts as not windy.
+
+      - name: "Outdoor Christmas lights wanted"
+        unique_id: outdoor_christmas_lights_wanted
+        icon: mdi:string-lights
+        # On when it is Christmas season, the clock is inside one of the two
+        # windows, and it is not too windy.
+        state: >-
+          {% set t = now().strftime('%H:%M') %}
+          {% set dark = state_attr('sun.sun', 'elevation') | float(0) < -6 %}
+          {# The morning window starts at 5:00 am, while it is still dark, and
+             runs until 3 hours after dawn. To change the start, edit '05:00'. #}
+          {% set before_dawn = dark and t >= '05:00' and t < '12:00' %}
+          {# After dawn, next_dawn is tomorrow's, which is within a minute or two
+             of today's dawn plus 24 hours. So "3 hours after dawn" is 21 hours
+             before next_dawn. #}
+          {% set after_dawn = not dark
+             and now() < as_datetime(state_attr('sun.sun', 'next_dawn')) - timedelta(hours=21) %}
+          {% set morning = before_dawn or after_dawn %}
+          {% set evening = dark and t >= '12:00' and t < '23:00' %}
+          {{ is_state('binary_sensor.christmas_season', 'on')
+             and (morning or evening)
+             and not is_state('binary_sensor.outdoor_christmas_too_windy', 'on') }}
+
+automation:
+  - id: christmas_lights_outdoor_schedule
+    alias: "Christmas lights outdoor: schedule"
+    description: "Turns the outdoor Christmas plugs on from 5 am until 3 hours after dawn and from dusk to 11 pm in season, and off when it is too windy."
+    mode: queued
+    triggers:
+      - trigger: state
+        entity_id: binary_sensor.outdoor_christmas_lights_wanted
+        to: "on"
+      - trigger: state
+        entity_id: binary_sensor.outdoor_christmas_lights_wanted
+        from: "on"
+        to: "off"
+      # After a restart or a reload of the template sensors, put the plugs where
+      # the schedule says they should be.
+      - trigger: homeassistant
+        id: catch_up
+        event: start
+      - trigger: event
+        id: catch_up
+        event_type: event_template_reloaded
+    variables:
+      outdoor_devices:
+        - switch.tp_link_smart_plug_be75_outside_plug_1
+        - switch.tp_link_smart_plug_be75_outside_plug_2
+        - switch.tp_link_smart_plug_b74c_outside_plug_3
+        - switch.tp_link_smart_plug_b74c_outside_plug_4
+    actions:
+      # When catching up, give the sensors a minute to settle first. Out of season
+      # a catch-up must leave the plugs alone.
+      - if: "{{ trigger.id == 'catch_up' }}"
+        then:
+          - delay: "00:01:00"
+          - condition: state
+            entity_id: binary_sensor.christmas_season
+            state: "on"
+      # Twice, a minute apart: a Wi-Fi plug sometimes misses a single command.
+      - repeat:
+          count: 2
+          sequence:
+            - action: >-
+                homeassistant.turn_{{ 'on' if is_state('binary_sensor.outdoor_christmas_lights_wanted', 'on') else 'off' }}
+              continue_on_error: true
+              target:
+                entity_id: "{{ outdoor_devices }}"
+            - delay: "00:01:00"
