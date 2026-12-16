@@ -72,8 +72,13 @@ automation:
         state: "on"
     variables:
       christmas_devices:
-        - switch.family_room_sw_plug_1
+        - switch.family_room_sw_plug_2
         - switch.library_plug_east_1
+        # Loft NE Top Plug
+        - switch.loft_loft_ne_top_plug
+        # Pretty Room Bottom SE Plug 1. The entity ID still says "ne"; if you ever
+        # rename the entity IDs along with the device, change this line to match.
+        - switch.pretty_room_pretty_room_bottom_ne_plug_1
     actions:
       # Twice, a minute apart: a Wi-Fi plug sometimes misses a single command.
       - repeat:

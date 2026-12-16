@@ -1,9 +1,9 @@
-# Outdoor Christmas lights: dawn/dusk schedule with a wind cut-off
+# Outdoor Christmas lights: morning/dusk schedule with a wind cut-off
 #
 # Runs during the Christmas season (the "Christmas season" sensor in
 # christmas_lights.yaml, which must be installed too).
 #
-#   On   dawn       Off  3 hours after dawn
+#   On   5:00 am    Off  3 hours after dawn
 #   On   dusk       Off 11:00 pm
 #
 # Dawn and dusk are civil twilight: the sun 6 degrees below the horizon, about
@@ -55,6 +55,8 @@ template:
             {{ wind >= 20 }}
           {% endif %}
         delay_off: "00:30:00"
+        # Because of delay_off this shows "unknown" for the first 30 minutes after
+        # a restart when it is calm. That counts as not windy.
 
       - name: "Outdoor Christmas lights wanted"
         unique_id: outdoor_christmas_lights_wanted
@@ -64,11 +66,15 @@ template:
         state: >-
           {% set t = now().strftime('%H:%M') %}
           {% set dark = state_attr('sun.sun', 'elevation') | float(0) < -6 %}
+          {# The morning window starts at 5:00 am, while it is still dark, and
+             runs until 3 hours after dawn. To change the start, edit '05:00'. #}
+          {% set before_dawn = dark and t >= '05:00' and t < '12:00' %}
           {# After dawn, next_dawn is tomorrow's, which is within a minute or two
              of today's dawn plus 24 hours. So "3 hours after dawn" is 21 hours
              before next_dawn. #}
-          {% set morning = not dark
+          {% set after_dawn = not dark
              and now() < as_datetime(state_attr('sun.sun', 'next_dawn')) - timedelta(hours=21) %}
+          {% set morning = before_dawn or after_dawn %}
           {% set evening = dark and t >= '12:00' and t < '23:00' %}
           {{ is_state('binary_sensor.christmas_season', 'on')
              and (morning or evening)
@@ -77,25 +83,24 @@ template:
 automation:
   - id: christmas_lights_outdoor_schedule
     alias: "Christmas lights outdoor: schedule"
-    description: "Turns the outdoor Christmas plugs on from dawn for 3 hours and from dusk to 11 pm in season, and off when it is too windy."
+    description: "Turns the outdoor Christmas plugs on from 5 am until 3 hours after dawn and from dusk to 11 pm in season, and off when it is too windy."
     mode: queued
     triggers:
       - trigger: state
         entity_id: binary_sensor.outdoor_christmas_lights_wanted
-        from: "off"
         to: "on"
       - trigger: state
         entity_id: binary_sensor.outdoor_christmas_lights_wanted
         from: "on"
         to: "off"
-      # After a restart, put the plugs where the schedule says they should be.
+      # After a restart or a reload of the template sensors, put the plugs where
+      # the schedule says they should be.
       - trigger: homeassistant
-        id: start
+        id: catch_up
         event: start
-    conditions:
-      # Out of season a restart must leave the plugs alone.
-      - condition: template
-        value_template: "{{ trigger.id != 'start' or is_state('binary_sensor.christmas_season', 'on') }}"
+      - trigger: event
+        id: catch_up
+        event_type: event_template_reloaded
     variables:
       outdoor_devices:
         - switch.tp_link_smart_plug_be75_outside_plug_1
@@ -103,14 +108,21 @@ automation:
         - switch.tp_link_smart_plug_b74c_outside_plug_3
         - switch.tp_link_smart_plug_b74c_outside_plug_4
     actions:
+      # When catching up, give the sensors a minute to settle first. Out of season
+      # a catch-up must leave the plugs alone.
+      - if: "{{ trigger.id == 'catch_up' }}"
+        then:
+          - delay: "00:01:00"
+          - condition: state
+            entity_id: binary_sensor.christmas_season
+            state: "on"
       # Twice, a minute apart: a Wi-Fi plug sometimes misses a single command.
-      # The first minute after a restart also gives the sensors time to settle.
       - repeat:
           count: 2
           sequence:
-            - delay: "{{ '00:01:00' if trigger.id == 'start' or repeat.index == 2 else '00:00:00' }}"
             - action: >-
                 homeassistant.turn_{{ 'on' if is_state('binary_sensor.outdoor_christmas_lights_wanted', 'on') else 'off' }}
               continue_on_error: true
               target:
                 entity_id: "{{ outdoor_devices }}"
+            - delay: "00:01:00"
