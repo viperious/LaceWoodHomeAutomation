@@ -1,0 +1,113 @@
+# Christmas voice switches: one switch per label, for Alexa
+#
+# Adds two switches that each stand for a Home Assistant label:
+#
+#   "Christmas"       everything with the Christmas label
+#   "Christmas Tree"  everything with the Christmas Tree label
+#
+# Turning a switch on or off turns on or off every plug and light that carries
+# its label at that moment, so a device labelled later is included without
+# editing this file. The switch shows on while any of them is on.
+#
+# The label can be on a device or on a single entity. From a labelled device,
+# only its plug or light is switched: the indicator-LED switch some plugs have
+# (entity IDs ending in "_led"), sensors and hidden entities are left alone.
+#
+# A device with both labels belongs to both switches.
+#
+# Install
+#   1. Copy this file to /config/packages/christmas_voice_switches.yaml
+#   2. Developer tools -> YAML -> Check configuration, then restart Home Assistant.
+#   3. Settings -> Voice assistants -> Expose: expose "Christmas" and
+#      "Christmas Tree" to Alexa. Then say "Alexa, discover devices".
+#
+# Then: "Alexa, turn Christmas on", "Alexa, turn Christmas Tree off".
+#
+# The Christmas schedules keep running. A plug switched by voice stays that way
+# until the next scheduled change.
+#
+# To add a switch for another label, copy one of the two switch blocks and
+# change the name, unique_id and the label ID (in three places). The label ID
+# is the label's name in lower case with underscores, e.g. christmas_tree.
+
+script:
+  christmas_label_switch:
+    alias: "Christmas: switch everything with a label"
+    description: "Turns on or off every plug and light that carries the given label."
+    mode: queued
+    fields:
+      label:
+        description: "Label ID, e.g. christmas or christmas_tree."
+        required: true
+      turn:
+        description: "on or off."
+        required: true
+    variables:
+      members: >-
+        {% set ns = namespace(ids=label_entities(label)) %}
+        {% for device in label_devices(label) %}
+          {% set ns.ids = ns.ids + device_entities(device) %}
+        {% endfor %}
+        {{ ns.ids | unique
+           | select('match', '(switch|light)\.')
+           | reject('match', '.*_led$')
+           | reject('is_hidden_entity')
+           | sort | list }}
+    sequence:
+      # Nothing carries the label: stop here.
+      - condition: "{{ members | count > 0 }}"
+      - action: "homeassistant.turn_{{ 'on' if turn == 'on' else 'off' }}"
+        continue_on_error: true
+        target:
+          entity_id: "{{ members }}"
+
+template:
+  - switch:
+      - name: "Christmas"
+        unique_id: christmas_label_switch
+        icon: mdi:pine-tree
+        # On while any plug or light with the label is on.
+        state: >-
+          {% set ns = namespace(ids=label_entities('christmas')) %}
+          {% for device in label_devices('christmas') %}
+            {% set ns.ids = ns.ids + device_entities(device) %}
+          {% endfor %}
+          {{ ns.ids | unique
+             | select('match', '(switch|light)\.')
+             | reject('match', '.*_led$')
+             | reject('is_hidden_entity')
+             | select('is_state', 'on') | list | count > 0 }}
+        turn_on:
+          - action: script.christmas_label_switch
+            data:
+              label: christmas
+              turn: "on"
+        turn_off:
+          - action: script.christmas_label_switch
+            data:
+              label: christmas
+              turn: "off"
+
+      - name: "Christmas Tree"
+        unique_id: christmas_tree_label_switch
+        icon: mdi:pine-tree
+        state: >-
+          {% set ns = namespace(ids=label_entities('christmas_tree')) %}
+          {% for device in label_devices('christmas_tree') %}
+            {% set ns.ids = ns.ids + device_entities(device) %}
+          {% endfor %}
+          {{ ns.ids | unique
+             | select('match', '(switch|light)\.')
+             | reject('match', '.*_led$')
+             | reject('is_hidden_entity')
+             | select('is_state', 'on') | list | count > 0 }}
+        turn_on:
+          - action: script.christmas_label_switch
+            data:
+              label: christmas_tree
+              turn: "on"
+        turn_off:
+          - action: script.christmas_label_switch
+            data:
+              label: christmas_tree
+              turn: "off"
