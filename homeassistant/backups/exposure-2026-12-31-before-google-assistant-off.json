@@ -1,0 +1,1916 @@
+{
+  "saved_at": "2026-12-31T17:48:24.719Z",
+  "ha_version": "2026.12.4",
+  "note": "Result of homeassistant/expose_entity/list. Restore with: node scripts/alexa-expose.mjs --restore <this file> --apply",
+  "exposed_entities": {
+    "light.chandelier_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_01": {
+      "cloud.google_assistant": true
+    },
+    "light.pool_room_light_01": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_stairs_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_05": {
+      "cloud.google_assistant": true
+    },
+    "light.pastors_room_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_hallway_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bath_shower_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.pool_room_light_04": {
+      "cloud.google_assistant": true
+    },
+    "light.briana_s_light": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_bathroom_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_bathroom_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_09": {
+      "cloud.google_assistant": true
+    },
+    "light.master_bath_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_06": {
+      "cloud.google_assistant": true
+    },
+    "light.playroom_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "light.master_shower_light": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_hallway_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.master_bath_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.master_bath_bulb_5": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_hallway_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.theater_light_02": {
+      "cloud.google_assistant": true
+    },
+    "light.kitchen_light_6": {
+      "cloud.google_assistant": true
+    },
+    "light.bella": {
+      "cloud.google_assistant": true
+    },
+    "light.hallway_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.theater_light_04": {
+      "cloud.google_assistant": true
+    },
+    "light.kitchen_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.pastors_room_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_candle_1_2": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bath_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "light.mud_room_candle_2_2": {
+      "cloud.google_assistant": true
+    },
+    "light.master_bath_bulb_6": {
+      "cloud.google_assistant": true
+    },
+    "light.theater_light_06": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bath_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.gabby_s_room_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.theater_light_05": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_bathroom_bulb_5": {
+      "cloud.google_assistant": true
+    },
+    "light.theater_light_01": {
+      "cloud.google_assistant": true
+    },
+    "light.bar_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.gym_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bath_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.outside_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "light.theater_light_07": {
+      "cloud.google_assistant": true
+    },
+    "light.theater_light_03": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_hallway_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.laundry_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.kitchen_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.pantry_candle_2_2": {
+      "cloud.google_assistant": true
+    },
+    "light.bar_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_stairs_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bath_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.pool_room_light_02": {
+      "cloud.google_assistant": true
+    },
+    "light.gym_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.gabby_s_closet_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.outside_bulb_6": {
+      "cloud.google_assistant": true
+    },
+    "light.outside_bulb_5": {
+      "cloud.google_assistant": true
+    },
+    "light.pantry_candle_1_2": {
+      "cloud.google_assistant": true
+    },
+    "light.pool_room_light_03": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_07": {
+      "cloud.google_assistant": true
+    },
+    "light.kitchen_light_3": {
+      "cloud.google_assistant": true
+    },
+    "light.gabby_s_closet_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.mud_room_candle_1_2": {
+      "cloud.google_assistant": true
+    },
+    "light.master_bath_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.master_closet_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.bar_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.chandelier_bulb_08": {
+      "cloud.google_assistant": true
+    },
+    "light.gabby_s_room_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.master_bath_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.master_tub_light": {
+      "cloud.google_assistant": true
+    },
+    "light.jasmine": {
+      "cloud.google_assistant": true
+    },
+    "light.kitchen_light_5": {
+      "cloud.google_assistant": true
+    },
+    "light.porch": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_candle_2_2": {
+      "cloud.google_assistant": true
+    },
+    "light.laundry_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.master_closet_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.kitchen_light_4": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_hallway_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_candle_4_2": {
+      "cloud.google_assistant": true
+    },
+    "light.gym_light_3": {
+      "cloud.google_assistant": true
+    },
+    "light.master_closet_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.gym_light_4": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_candle_3_2": {
+      "cloud.google_assistant": true
+    },
+    "light.playroom_light_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.outside_plug_4": {
+      "cloud.google_assistant": true
+    },
+    "switch.bob": {
+      "cloud.google_assistant": true
+    },
+    "switch.marleigh_s_tv": {
+      "cloud.google_assistant": true
+    },
+    "switch.dryer": {
+      "cloud.google_assistant": true
+    },
+    "switch.outside_plug_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.white_christnas_tree": {
+      "cloud.google_assistant": true
+    },
+    "switch.kasa_smart_plug_5fd6_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.outside_plug_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.dog_heater": {
+      "cloud.google_assistant": true
+    },
+    "switch.kasa_smart_plug_5fd6_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.pool_room_north_west_plug_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.piano_lamp": {
+      "cloud.google_assistant": true
+    },
+    "switch.pool_room_north_west_plug_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.kasa_smart_plug_5fd6_5": {
+      "cloud.google_assistant": true
+    },
+    "switch.kasa_smart_plug_5fd6_3": {
+      "cloud.google_assistant": true
+    },
+    "switch.pool_room_north_west": {
+      "cloud.google_assistant": true
+    },
+    "switch.gillian": {
+      "cloud.google_assistant": true
+    },
+    "switch.johan": {
+      "cloud.google_assistant": true
+    },
+    "switch.jane": {
+      "cloud.google_assistant": true
+    },
+    "switch.kasa_smart_plug_5fd6_4": {
+      "cloud.google_assistant": true
+    },
+    "switch.marleigh_s_fairy_lights": {
+      "cloud.google_assistant": true
+    },
+    "switch.washer": {
+      "cloud.google_assistant": true
+    },
+    "switch.outside_plug_3": {
+      "cloud.google_assistant": true
+    },
+    "switch.plug": {
+      "cloud.google_assistant": true
+    },
+    "switch.living_room_east_wall": {
+      "cloud.google_assistant": true
+    },
+    "scene.kids_room_shutdown": {
+      "cloud.google_assistant": true
+    },
+    "scene.shutdown_outside": {
+      "cloud.google_assistant": true
+    },
+    "light.sengled_e11_n1ea_light_4": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bathroom_bulb_1_light": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bathroom_bulb_3_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bathroom_bulb_4_light_3": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_shower_light_light": {
+      "cloud.google_assistant": true
+    },
+    "scene.button_pressed": {
+      "cloud.google_assistant": true
+    },
+    "light.sengled_e11_n1ea_light_5": {
+      "cloud.google_assistant": true
+    },
+    "light.sengled_e11_n1ea_light_6": {
+      "cloud.google_assistant": true
+    },
+    "scene.love_making": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bathroom_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_bathroom_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.office_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.office_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "switch.front_door_hdr_mode": {
+      "cloud.google_assistant": true
+    },
+    "light.mud_room_mud_room_candle_2_2": {
+      "cloud.google_assistant": true
+    },
+    "light.pantry_pantry_candle_1": {
+      "cloud.google_assistant": true
+    },
+    "light.mud_room_mud_room_candle_1_2": {
+      "cloud.google_assistant": true
+    },
+    "light.pantry_pantry_candle_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.utility_room_kate": {
+      "cloud.google_assistant": true
+    },
+    "switch.marleigh_s_room_marleigh_s_fairy_lights": {
+      "cloud.google_assistant": true
+    },
+    "switch.madilynn_s_room_maddie_s_tv": {
+      "cloud.google_assistant": true
+    },
+    "switch.garage_kasa_smart_plug_5fd6_5": {
+      "cloud.google_assistant": true
+    },
+    "switch.garage_kasa_smart_plug_5fd6_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.primary_room_primary_room_plug_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.madilynn_s_room_maddie_s_fairy_lights": {
+      "cloud.google_assistant": true
+    },
+    "switch.garage_kasa_smart_plug_5fd6_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.marleigh_s_room_marleigh_s_tv": {
+      "cloud.google_assistant": true
+    },
+    "switch.garage_kasa_smart_plug_5fd6_4": {
+      "cloud.google_assistant": true
+    },
+    "switch.garage_kasa_smart_plug_5fd6_3": {
+      "cloud.google_assistant": true
+    },
+    "switch.outdoor_outside_plug_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.gazebo_gazebo_fan": {
+      "cloud.google_assistant": true
+    },
+    "switch.outdoor_outside_plug_3": {
+      "cloud.google_assistant": true
+    },
+    "switch.outdoor_outside_plug_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.garage_dog_heater": {
+      "cloud.google_assistant": true
+    },
+    "light.family_room_pantry_candle_2": {
+      "cloud.google_assistant": true
+    },
+    "light.mud_room_mud_room_candle_2": {
+      "cloud.google_assistant": true
+    },
+    "light.family_room_pantry_candle_1": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_sunroom_candle_1": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_sunroom_candle_3": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_sunroom_candle_2": {
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_sunroom_candle_4": {
+      "cloud.google_assistant": true
+    },
+    "light.h60a6": {
+      "cloud.google_assistant": true
+    },
+    "scene.snapmaker_u1_before_flash": {
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.meross_local_cloud_pre_release": {
+      "cloud.google_assistant": true
+    },
+    "switch.meross_local_broker": {
+      "cloud.google_assistant": true
+    },
+    "switch.pastor_s_room_sw_bottom_plug_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.basement_plug_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.basement_plug_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.pastor_s_room_sw_bottom_plug_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.smart_plug": {
+      "cloud.google_assistant": true
+    },
+    "switch.pastor_s_room_bottom_ne_plug_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.pastor_s_room_bottom_ne": {
+      "cloud.google_assistant": true
+    },
+    "switch.switch_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.library_library_plug_east_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.pastor_s_room_bottom_ne_plug_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.pastor_s_room_sw_bottom": {
+      "cloud.google_assistant": true
+    },
+    "switch.basement_plug": {
+      "cloud.google_assistant": true
+    },
+    "switch.switch_1": {
+      "cloud.google_assistant": true
+    },
+    "switch.library_library_plug_east": {
+      "cloud.google_assistant": true
+    },
+    "switch.library_library_plug_east_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.bambu_enabled": {
+      "cloud.google_assistant": true
+    },
+    "scene.pantry_tamper_kitchen_before": {
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.upstairs_chandelier_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_01": {
+      "cloud.google_assistant": true
+    },
+    "media_player.family_room_bob": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_stairs_basement_stairs_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_05": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_room_upstairs_bathroom_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_room_upstairs_bathroom_bulb_4_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.laundry_room_dryer_wrinkle_prevent": {
+      "cloud.google_assistant": true
+    },
+    "light.family_room_clair": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.pretty_room_briana": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_upstairs_hallway_light_4": {
+      "cloud.google_assistant": true
+    },
+    "switch.library_white_christnas_tree": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_room_briana_s_light": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_bathroom_upstairs_bathroom_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.outdoor_porch_light": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_09": {
+      "cloud.google_assistant": true
+    },
+    "light.utility_room_sengled_multicolor": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_06": {
+      "cloud.google_assistant": true
+    },
+    "light.utility_room_playroom_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_4": {
+      "cloud.google_assistant": true
+    },
+    "light.library_library_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_bath_primary_shower_light": {
+      "cloud.google_assistant": true
+    },
+    "light.bar_bar_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_bath_primary_bath_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.hallway_hallway_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.marleigh_s_room_bella": {
+      "cloud.google_assistant": true
+    },
+    "switch.kitchen_victor_cubed_ice": {
+      "cloud.google_assistant": true
+    },
+    "switch.kitchen_victor_power_cool": {
+      "cloud.google_assistant": true
+    },
+    "switch.kitchen_victor_power_freeze": {
+      "cloud.google_assistant": true
+    },
+    "light.outdoor_garage_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.hallway_hallway_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.hallway_hallway_light_3": {
+      "cloud.google_assistant": true
+    },
+    "light.library_library_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.primary_room_light_sensor_jane": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_bathroom_sengled_multicolor_1": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_bathroom_sengled_multicolor_1_2": {
+      "cloud.google_assistant": true
+    },
+    "climate.hallway_main_floor_thermostat": {
+      "cloud.google_assistant": true
+    },
+    "light.outdoor_garage_light_3": {
+      "cloud.google_assistant": true
+    },
+    "media_player.loft_gillian": {
+      "cloud.google_assistant": true
+    },
+    "switch.kitchen_johan_speed_booster": {
+      "cloud.google_assistant": true
+    },
+    "switch.kitchen_johan_sanitize": {
+      "cloud.google_assistant": true
+    },
+    "switch.kitchen_johan_high_temp_wash": {
+      "cloud.google_assistant": true
+    },
+    "media_player.primary_room_jane": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_upstairs_hallway_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.laundry_room_laundry_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.outdoor_garage_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.basement_stairs_basement_stairs_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "switch.primary_room_sound_sensor_jane_sound_detection": {
+      "cloud.google_assistant": true
+    },
+    "switch.primary_room_sound_sensor_jane": {
+      "cloud.google_assistant": true
+    },
+    "light.pretty_room_pretty_room_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_07": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_room_brian_s_light": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_bath_primary_bath_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_room_sengled_multicolor_2": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_closet_primary_closet_bulb_3": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_chandelier_bulb_08": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_bath_primary_bath_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_upstairs_hallway_light_3": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_bath_primary_tub_light": {
+      "cloud.google_assistant": true
+    },
+    "light.madilynn_s_room_jasmine": {
+      "cloud.google_assistant": true
+    },
+    "climate.upstairs_upstairs_thermostat": {
+      "cloud.google_assistant": true
+    },
+    "light.laundry_room_laundry_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.pretty_room_pretty_room_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_closet_primary_closet_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.upstairs_upstairs_hallway_light_1": {
+      "cloud.google_assistant": true
+    },
+    "light.pretty_room_roger": {
+      "cloud.google_assistant": true
+    },
+    "light.primary_closet_primary_closet_bulb_2": {
+      "cloud.google_assistant": true
+    },
+    "light.utility_room_playroom_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.hallway_hallway_light_1": {
+      "cloud.google_assistant": true
+    },
+    "scene.basement_shutdown": {
+      "cloud.google_assistant": true
+    },
+    "scene.turn_off_thermostat": {
+      "cloud.google_assistant": true
+    },
+    "scene.halloween_porch_lights": {
+      "cloud.google_assistant": true
+    },
+    "scene.second_floor_shutdown": {
+      "cloud.google_assistant": true
+    },
+    "scene.main_floor_shutdown": {
+      "cloud.google_assistant": true
+    },
+    "scene.turn_on_thermostat": {
+      "cloud.google_assistant": true
+    },
+    "scene.kitchen_before_magic": {
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.smart_rgbtw_bulb": {
+      "cloud.google_assistant": true
+    },
+    "light.printer_room_bulb_1": {
+      "cloud.google_assistant": true
+    },
+    "light.sengled_e11_n1ea_light_3": {
+      "cloud.google_assistant": true
+    },
+    "light.sengled_e11_n1ea_light_2": {
+      "cloud.google_assistant": true
+    },
+    "light.sengled_e11_n1ea_light": {
+      "cloud.google_assistant": true
+    },
+    "switch.sunroom_dog_button_outside_disable_double_click": {
+      "cloud.google_assistant": true
+    },
+    "light.kitchen_kitchen_light_2": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "media_player.mark": {
+      "conversation": true
+    },
+    "media_player.floater_tv": {
+      "conversation": true
+    },
+    "media_player.gabs_room": {
+      "conversation": true
+    },
+    "todo.shopping_list": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "media_player.lyssy_s_tv": {
+      "conversation": true
+    },
+    "media_player.tv_bob": {
+      "conversation": true
+    },
+    "binary_sensor.front_door_motion": {
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "media_player.front_door_speaker": {
+      "conversation": true
+    },
+    "media_player.mark_2": {
+      "conversation": true
+    },
+    "media_player.basement": {
+      "conversation": true
+    },
+    "media_player.basement_2": {
+      "conversation": true
+    },
+    "media_player.vizio_smartcast": {
+      "conversation": true
+    },
+    "vacuum.shitter_2_litter_box": {
+      "conversation": true
+    },
+    "vacuum.shitter_3_litter_box": {
+      "conversation": true
+    },
+    "vacuum.shitter_1_litter_box": {
+      "conversation": true
+    },
+    "switch.tp_link_smart_plug_be75": {
+      "conversation": true
+    },
+    "switch.tp_link_smart_plug_be75_outside_plug_1": {
+      "conversation": true
+    },
+    "switch.tp_link_smart_plug_be75_outside_plug_2": {
+      "conversation": true
+    },
+    "switch.tp_link_power_strip_5fd6": {
+      "conversation": true
+    },
+    "switch.tp_link_power_strip_5fd6_dog_heater": {
+      "conversation": true
+    },
+    "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1": {
+      "conversation": true
+    },
+    "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2": {
+      "conversation": true
+    },
+    "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3": {
+      "conversation": true
+    },
+    "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4": {
+      "conversation": true
+    },
+    "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5": {
+      "conversation": true
+    },
+    "media_player.bob": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "remote.bob": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.sunroom": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.mud_room": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.pantry": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "switch.tp_link_smart_plug_b74c": {
+      "conversation": true
+    },
+    "switch.tp_link_smart_plug_b74c_outside_plug_3": {
+      "conversation": true
+    },
+    "switch.tp_link_smart_plug_b74c_outside_plug_4": {
+      "conversation": true
+    },
+    "light.dining_room_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.dining_room_bulb_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.dining_room_bulb_4": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.dining_room_bulb_5": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.dining_room_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.dinning_room_lights": {
+      "conversation": true
+    },
+    "light.office_lights": {
+      "conversation": true
+    },
+    "light.pool_room_light_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.pool_room_light_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.pool_room_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.theater_light_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.theater_light_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.theater_light_4": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.theater_light_5": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.theater_light_7": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.theater_light_8": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.pool_room_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.pool_room_lights": {
+      "conversation": true
+    },
+    "light.theater_lights": {
+      "conversation": true
+    },
+    "light.theater_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_hallway_lights": {
+      "conversation": true
+    },
+    "light.basement_hallway_light_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_hallway_light_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_hallway_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "media_player.jane": {
+      "conversation": true
+    },
+    "media_player.jane_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "remote.jane": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.basement_bathroom_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_bathroom_shower": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_bathroom_lights": {
+      "conversation": true
+    },
+    "light.printer_room_lights": {
+      "conversation": true
+    },
+    "switch.maddie_s_tv": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.sleepnumber_brian_s_playpen_pause_mode": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.sleepnumber_madi_pause_mode": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.sleepnumber_marleigh_olivas_pause_mode": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_lights": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.bathroom_trash_can_switch": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "script.restore_brian_s_bed": {
+      "cloud.alexa": true
+    },
+    "script.love_making_mode": {
+      "cloud.alexa": true
+    },
+    "sensor.meater_c004e12644ed5ac0e0ff904be4fc8392684c6110141c4b80b504554a72239d56_ambient": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_c004e12644ed5ac0e0ff904be4fc8392684c6110141c4b80b504554a72239d56_internal": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_c004e12644ed5ac0e0ff904be4fc8392684c6110141c4b80b504554a72239d56_cook_target_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_c004e12644ed5ac0e0ff904be4fc8392684c6110141c4b80b504554a72239d56_cook_peak_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_159d8eb6556b369ab9fac5f1969fc600ea33f3c542426b725a905ffe1df35b19_ambient": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_159d8eb6556b369ab9fac5f1969fc600ea33f3c542426b725a905ffe1df35b19_internal": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_159d8eb6556b369ab9fac5f1969fc600ea33f3c542426b725a905ffe1df35b19_cook_target_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_159d8eb6556b369ab9fac5f1969fc600ea33f3c542426b725a905ffe1df35b19_cook_peak_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_311208da709637716dbd8d41e7ff213fdaeeeed25dd758e939236f85e4af7ee7_ambient": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_311208da709637716dbd8d41e7ff213fdaeeeed25dd758e939236f85e4af7ee7_internal": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_311208da709637716dbd8d41e7ff213fdaeeeed25dd758e939236f85e4af7ee7_cook_target_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_311208da709637716dbd8d41e7ff213fdaeeeed25dd758e939236f85e4af7ee7_cook_peak_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_2701b23ed71e026a1ca4f639b2c4544dd41ba5ab5e5f6ed596fb517e6953ab79_ambient": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_2701b23ed71e026a1ca4f639b2c4544dd41ba5ab5e5f6ed596fb517e6953ab79_internal": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_2701b23ed71e026a1ca4f639b2c4544dd41ba5ab5e5f6ed596fb517e6953ab79_cook_target_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.meater_2701b23ed71e026a1ca4f639b2c4544dd41ba5ab5e5f6ed596fb517e6953ab79_cook_peak_temp": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "media_player.home_theater": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "media_player.home_theater_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_bathroom_bulb_1_light_4": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_bathroom_bulb_3_light_5": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.lace_wood_drive_standby": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.lace_wood_drive_rain_delay": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garden_box_2_potatoes_zucchini": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.trees": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.play_area_back_fence_corner": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.front_yard": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.front_flower_bed": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.back_house_north_corner_12": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.patio_east": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.back_fence_northwest": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garden_box_1_corn_pumpkin": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garden_box_3_tomatoes": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.center_play_area": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.back_fence_center": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.southeast_fence": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.patio_corner": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garden_master_control": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.sunroom_13": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garden_daily_schedule": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.trees_schedule": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.yard_schedule": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garden_schedule_hourly_watering_schedule": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.jellyfish_house": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_bathroom_bulb_4": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.lawn_schedule": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "media_player.lyssy_s_tv_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.office_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.office_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.craft_room_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.craft_room_light_4": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "media_player.ls03d0310": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "media_player.jane_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.lawn_schedule_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "select.pantry_pantry_scene": {
+      "cloud.alexa": true
+    },
+    "select.sunroom_sunroom_scene": {
+      "cloud.alexa": true
+    },
+    "select.mud_room_mud_room_scene": {
+      "cloud.alexa": true
+    },
+    "light.kitchen_kitchen_microwave_oven_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.kitchen_kitchen_microwave_oven_current_temperature": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.rv_pad_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.pastor_s_room_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.master_closet_camera_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.master_room_camera_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.theater_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garden_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.driveway_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.rv_pad_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garage_north_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.garage_southside_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.front_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.loft_camera_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.living_room_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.terminal_ssh": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true
+    },
+    "light.sunroom_candle_1": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.sunroom_candle_2": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.sunroom_candle_3": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.sunroom_candle_4": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.mud_room_candle_2": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.pantry_candle_1": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.pantry_candle_2": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "switch.kate": {
+      "conversation": true
+    },
+    "switch.gazebo_fan": {
+      "conversation": true
+    },
+    "switch.master_room_plug_1": {
+      "conversation": true
+    },
+    "switch.basement_hallway_plug_1_outlet_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.basement_hallway_plug_1_outlet_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_hallway_plug_1_night_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.brian_s_office_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.primary_watercloset_primary_bathroom_plug_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.basement_basement_plug": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.basement_basement_plug_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.basement_basement_plug_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.pretty_room_pretty_room_bottom_ne_plug_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.pretty_room_pretty_room_bottom_ne_plug_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_responsive_air": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_responsive_air": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.family_room_sw_plug_top": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.family_room_sw_plug_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.family_room_sw_plug_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.library_plug_east": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.library_plug_east_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.library_plug_east_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.pretty_room_pretty_room_sw_top_plug_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.pretty_room_pretty_room_sw_top_plug": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.pretty_room_pretty_room_sw_top_plug_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.loft_loft_ne_top_plug": {
+      "conversation": true
+    },
+    "switch.pretty_room_pretty_room_bottom_se": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_basement_stairs_bulb2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.basement_basement_stairs_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "binary_sensor.basement_basement_stairs_sensor": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.basement_basement_stairs_sensor_temperature": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.upstairs_hallway_loft_temperature": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "climate.master_room_upstairs": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.master_room_upstairs_temperature": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.master_room_upstairs_humidity": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "climate.hallway_main_floor": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.hallway_main_floor_temperature": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.hallway_main_floor_humidity": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.christmas": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.christmas_tree": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.z_wave_js": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true
+    },
+    "sensor.pantry_pantry_sensor_air_temperature": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "sensor.pantry_pantry_sensor_humidity": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "binary_sensor.pantry_pantry_sensor_motion_detection": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.kitchen_kitchen_light_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.kitchen_kitchen_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.kitchen_kitchen_light_4": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.kitchen_kitchen_light_5": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.kitchen_kitchen_light_6": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.gabby_s_room_gabby_s_room_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.gabby_s_room_gabby_s_room_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.gabby_s_closet_gabby_s_closet_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.gabby_s_closet_gabby_s_closet_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "script.kitchen_harry_potter": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_nox": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_lumos": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_gryffindor": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_slytherin": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_ravenclaw": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_hufflepuff": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_duel": {
+      "cloud.alexa": true
+    },
+    "script.kitchen_great_hall": {
+      "cloud.alexa": true
+    },
+    "light.bar_bar_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.bar_bar_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.bar_bar_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.clair": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.roger": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.briana": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.library_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.library_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.hallway_light_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.hallway_hallway_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.hallway_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.hallway_light_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.hallway_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.upstairs_hallway_light_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.upstairs_hallway_light_4": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.upstairs_hallway_upstairs_hallway_light_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.upstairs_hallway_upstairs_hallway_light_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.laundry_room_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.laundry_room_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.brian_s_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.brie_s_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_bathroom_bulb_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_bathroom_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_bathroom_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_bath_primary_tub": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_shower": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_closet_bulb_1": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_closet_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_closet_bulb_3": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.runway": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.mud_room_mud_room_candle_1": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "switch.living_room_living_room_fan_light_adaptive_learning": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "switch.living_room_living_room_fan_light_away_mode": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "fan.living_room_living_room_fan_light_fan": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.living_room_living_room_fan_light_light": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.printer_room_bulb_2": {
+      "cloud.alexa": true,
+      "cloud.google_assistant": true,
+      "conversation": true
+    },
+    "light.primary_bath_primary_bath_bulb_6": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.primary_bath_primary_bath_bulb_5": {
+      "cloud.alexa": true,
+      "conversation": true
+    },
+    "light.primary_bath_primary_bath_bulb_4": {
+      "cloud.alexa": true,
+      "conversation": true
+    }
+  }
+}
