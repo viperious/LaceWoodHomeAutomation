@@ -1,0 +1,71 @@
+{
+ "groups": {
+  "light.dinning_room_lights": {
+   "entities": [
+    "light.dining_room_bulb_1",
+    "light.dining_room_dining_room_bulb_2",
+    "light.dining_room_dining_room_bulb_3",
+    "light.dining_room_dining_room_bulb_4",
+    "light.dining_room_dining_room_bulb_5"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.office_lights": {
+   "entities": [
+    "light.craft_room_craft_room_light_1",
+    "light.craft_room_craft_room_light_2",
+    "light.office_bulb_3",
+    "light.office_bulb_4"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.basement_hallway_lights": {
+   "entities": [
+    "light.basement_hallway_basement_hallway_light_1",
+    "light.basement_hallway_basement_hallway_light_2",
+    "light.basement_hallway_light_3"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.basement_lights": {
+   "entities": [
+    "light.basement_bathroom_bulb_1",
+    "light.basement_bathroom_basement_bathroom_bulb_2",
+    "light.basement_bathroom_bulb_3",
+    "light.basement_bathroom_basement_bathroom_bulb_4",
+    "light.basement_bathroom_lights",
+    "light.basement_bathroom_basement_bathroom_shower",
+    "light.basement_hallway_basement_hallway_light_1",
+    "light.basement_hallway_basement_hallway_light_2",
+    "light.basement_hallway_light_3",
+    "light.craft_room_craft_room_light_1",
+    "light.craft_room_craft_room_light_2",
+    "light.office_bulb_3",
+    "light.office_lights",
+    "light.office_bulb_4",
+    "light.pool_room_pool_room_light_1",
+    "light.pool_room_pool_room_light_2",
+    "light.pool_room_pool_room_light_3",
+    "light.pool_room_pool_room_light_4",
+    "light.printer_room_bulb_1",
+    "light.printer_room_printer_room_bulb_2",
+    "light.theater_room_theater_light_1",
+    "light.theater_room_theater_light_2",
+    "light.theater_room_theater_light_3",
+    "light.theater_room_theater_light_4",
+    "light.theater_room_theater_light_5",
+    "light.theater_room_theater_light_7",
+    "light.theater_room_theater_light_8"
+   ],
+   "hide_members": false,
+   "all": false
+  }
+ },
+ "dashboards": {},
+ "energy": null,
+ "automations": {},
+ "scripts": {}
+}

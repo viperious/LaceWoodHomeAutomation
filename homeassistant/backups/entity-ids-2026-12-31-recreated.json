@@ -1,0 +1,5035 @@
+{
+ "saved": "2026-12-31T19:12:01.867Z",
+ "note": "Entity IDs recreated from current area/device names. To undo, rename each \"new\" back to \"old\".",
+ "renamed": [
+  {
+   "old": "binary_sensor.front_door_is_dark",
+   "new": "binary_sensor.porch_front_door_is_dark"
+  },
+  {
+   "old": "binary_sensor.front_door_doorbell",
+   "new": "binary_sensor.porch_front_door_doorbell"
+  },
+  {
+   "old": "binary_sensor.front_door_motion",
+   "new": "binary_sensor.porch_front_door_motion"
+  },
+  {
+   "old": "binary_sensor.front_door_object_detected",
+   "new": "binary_sensor.porch_front_door_object_detected"
+  },
+  {
+   "old": "binary_sensor.front_door_person_detected",
+   "new": "binary_sensor.porch_front_door_person_detected"
+  },
+  {
+   "old": "binary_sensor.front_door_vehicle_detected",
+   "new": "binary_sensor.porch_front_door_vehicle_detected"
+  },
+  {
+   "old": "binary_sensor.front_door_animal_detected",
+   "new": "binary_sensor.porch_front_door_animal_detected"
+  },
+  {
+   "old": "binary_sensor.front_door_audio_object_detected",
+   "new": "binary_sensor.porch_front_door_audio_object_detected"
+  },
+  {
+   "old": "binary_sensor.front_door_smoke_alarm_detected",
+   "new": "binary_sensor.porch_front_door_smoke_alarm_detected"
+  },
+  {
+   "old": "binary_sensor.front_door_co_alarm_detected",
+   "new": "binary_sensor.porch_front_door_co_alarm_detected"
+  },
+  {
+   "old": "binary_sensor.the_brain_cloud_hdd_1",
+   "new": "binary_sensor.utility_room_the_brain_cloud_hdd_1"
+  },
+  {
+   "old": "button.front_door_reboot_device",
+   "new": "button.porch_front_door_restart"
+  },
+  {
+   "old": "button.front_door_unadopt_device",
+   "new": "button.porch_front_door_unadopt_device"
+  },
+  {
+   "old": "button.basement_chime_reboot_device",
+   "new": "button.basement_hallway_basement_chime_restart"
+  },
+  {
+   "old": "button.basement_chime_unadopt_device",
+   "new": "button.basement_hallway_basement_chime_unadopt_device"
+  },
+  {
+   "old": "button.basement_chime_play_chime",
+   "new": "button.basement_hallway_basement_chime_play_chime"
+  },
+  {
+   "old": "button.basement_chime_play_buzzer",
+   "new": "button.basement_hallway_basement_chime_play_buzzer"
+  },
+  {
+   "old": "camera.front_door_package_camera",
+   "new": "camera.porch_front_door_package_camera"
+  },
+  {
+   "old": "camera.front_door_high_resolution_channel",
+   "new": "camera.porch_front_door_high_resolution_channel"
+  },
+  {
+   "old": "event.front_door_doorbell",
+   "new": "event.porch_front_door_doorbell"
+  },
+  {
+   "old": "event.front_door_nfc",
+   "new": "event.porch_front_door_nfc"
+  },
+  {
+   "old": "event.front_door_fingerprint",
+   "new": "event.porch_front_door_fingerprint"
+  },
+  {
+   "old": "media_player.front_door_speaker",
+   "new": "media_player.porch_front_door_speaker"
+  },
+  {
+   "old": "number.front_door_microphone_level",
+   "new": "number.porch_front_door_microphone_level"
+  },
+  {
+   "old": "number.front_door_chime_duration",
+   "new": "number.porch_front_door_chime_duration"
+  },
+  {
+   "old": "number.front_door_infrared_custom_lux_trigger",
+   "new": "number.porch_front_door_infrared_custom_lux_trigger"
+  },
+  {
+   "old": "number.basement_chime_volume",
+   "new": "number.basement_hallway_basement_chime_volume"
+  },
+  {
+   "old": "select.front_door_recording_mode",
+   "new": "select.porch_front_door_recording_mode"
+  },
+  {
+   "old": "select.front_door_infrared_mode",
+   "new": "select.porch_front_door_infrared_mode"
+  },
+  {
+   "old": "select.front_door_doorbell_text",
+   "new": "select.porch_front_door_doorbell_text"
+  },
+  {
+   "old": "select.front_door_chime_type",
+   "new": "select.porch_front_door_chime_type"
+  },
+  {
+   "old": "select.front_door_hdr_mode",
+   "new": "select.porch_front_door_hdr_mode"
+  },
+  {
+   "old": "sensor.front_door_uptime",
+   "new": "sensor.porch_front_door_uptime"
+  },
+  {
+   "old": "sensor.front_door_wifi_signal_strength",
+   "new": "sensor.porch_front_door_wi_fi_signal_strength"
+  },
+  {
+   "old": "sensor.front_door_oldest_recording",
+   "new": "sensor.porch_front_door_oldest_recording"
+  },
+  {
+   "old": "sensor.front_door_storage_used",
+   "new": "sensor.porch_front_door_storage_used"
+  },
+  {
+   "old": "sensor.front_door_disk_write_rate",
+   "new": "sensor.porch_front_door_disk_write_rate"
+  },
+  {
+   "old": "sensor.front_door_voltage",
+   "new": "sensor.porch_front_door_voltage"
+  },
+  {
+   "old": "sensor.front_door_last_doorbell_ring",
+   "new": "sensor.porch_front_door_last_doorbell_ring"
+  },
+  {
+   "old": "sensor.front_door_chime_type",
+   "new": "sensor.porch_front_door_chime_type"
+  },
+  {
+   "old": "sensor.front_door_received_data",
+   "new": "sensor.porch_front_door_received_data"
+  },
+  {
+   "old": "sensor.front_door_transferred_data",
+   "new": "sensor.porch_front_door_transferred_data"
+  },
+  {
+   "old": "sensor.basement_chime_uptime",
+   "new": "sensor.basement_hallway_basement_chime_uptime"
+  },
+  {
+   "old": "sensor.basement_chime_link_speed",
+   "new": "sensor.basement_hallway_basement_chime_link_speed"
+  },
+  {
+   "old": "sensor.basement_chime_last_ring",
+   "new": "sensor.basement_hallway_basement_chime_last_ring"
+  },
+  {
+   "old": "sensor.front_door_last_motion_detected",
+   "new": "sensor.porch_front_door_last_motion_detected"
+  },
+  {
+   "old": "sensor.the_brain_cloud_uptime",
+   "new": "sensor.utility_room_the_brain_cloud_uptime"
+  },
+  {
+   "old": "sensor.the_brain_cloud_storage_utilization",
+   "new": "sensor.utility_room_the_brain_cloud_storage_utilization"
+  },
+  {
+   "old": "sensor.the_brain_cloud_type_timelapse_video",
+   "new": "sensor.utility_room_the_brain_cloud_type_timelapse_video"
+  },
+  {
+   "old": "sensor.the_brain_cloud_type_continuous_video",
+   "new": "sensor.utility_room_the_brain_cloud_type_continuous_video"
+  },
+  {
+   "old": "sensor.the_brain_cloud_type_detections_video",
+   "new": "sensor.utility_room_the_brain_cloud_type_detections_video"
+  },
+  {
+   "old": "sensor.the_brain_cloud_resolution_hd_video",
+   "new": "sensor.utility_room_the_brain_cloud_resolution_hd_video"
+  },
+  {
+   "old": "sensor.the_brain_cloud_resolution_4k_video",
+   "new": "sensor.utility_room_the_brain_cloud_resolution_4k_video"
+  },
+  {
+   "old": "sensor.the_brain_cloud_resolution_free_space",
+   "new": "sensor.utility_room_the_brain_cloud_resolution_free_space"
+  },
+  {
+   "old": "sensor.the_brain_cloud_recording_capacity",
+   "new": "sensor.utility_room_the_brain_cloud_recording_capacity"
+  },
+  {
+   "old": "sensor.the_brain_cloud_cpu_utilization",
+   "new": "sensor.utility_room_the_brain_cloud_cpu_utilization"
+  },
+  {
+   "old": "sensor.the_brain_cloud_cpu_temperature",
+   "new": "sensor.utility_room_the_brain_cloud_cpu_temperature"
+  },
+  {
+   "old": "sensor.the_brain_cloud_memory_utilization",
+   "new": "sensor.utility_room_the_brain_cloud_memory_utilization"
+  },
+  {
+   "old": "switch.front_door_ssh_enabled",
+   "new": "switch.porch_front_door_ssh_enabled"
+  },
+  {
+   "old": "switch.front_door_status_light_on",
+   "new": "switch.porch_front_door_status_light"
+  },
+  {
+   "old": "switch.front_door_system_sounds",
+   "new": "switch.porch_front_door_system_sounds"
+  },
+  {
+   "old": "switch.front_door_overlay_show_name",
+   "new": "switch.porch_front_door_overlay_show_name"
+  },
+  {
+   "old": "switch.front_door_overlay_show_date",
+   "new": "switch.porch_front_door_overlay_show_date"
+  },
+  {
+   "old": "switch.front_door_overlay_show_logo",
+   "new": "switch.porch_front_door_overlay_show_logo"
+  },
+  {
+   "old": "switch.front_door_overlay_show_nerd_mode",
+   "new": "switch.porch_front_door_overlay_show_nerd_mode"
+  },
+  {
+   "old": "switch.front_door_detections_motion",
+   "new": "switch.porch_front_door_motion"
+  },
+  {
+   "old": "switch.front_door_detections_person",
+   "new": "switch.porch_front_door_person_detection"
+  },
+  {
+   "old": "switch.front_door_detections_vehicle",
+   "new": "switch.porch_front_door_vehicle_detection"
+  },
+  {
+   "old": "switch.front_door_detections_animal",
+   "new": "switch.porch_front_door_animal_detection"
+  },
+  {
+   "old": "switch.front_door_detections_package",
+   "new": "switch.porch_front_door_package_detection"
+  },
+  {
+   "old": "switch.front_door_detections_smoke",
+   "new": "switch.porch_front_door_smoke_detection"
+  },
+  {
+   "old": "switch.front_door_detections_co",
+   "new": "switch.porch_front_door_co_alarm_detection"
+  },
+  {
+   "old": "switch.front_door_privacy_mode",
+   "new": "switch.porch_front_door_privacy_mode"
+  },
+  {
+   "old": "switch.the_brain_cloud_analytics_enabled",
+   "new": "switch.utility_room_the_brain_cloud_analytics_enabled"
+  },
+  {
+   "old": "switch.the_brain_cloud_insights_enabled",
+   "new": "switch.utility_room_the_brain_cloud_insights_enabled"
+  },
+  {
+   "old": "text.front_door_doorbell",
+   "new": "text.porch_front_door_doorbell"
+  },
+  {
+   "old": "binary_sensor.water_heater_power",
+   "new": "binary_sensor.utility_room_water_heater_power"
+  },
+  {
+   "old": "binary_sensor.ac_power",
+   "new": "binary_sensor.utility_room_ac_power"
+  },
+  {
+   "old": "sensor.water_heater_power",
+   "new": "sensor.utility_room_water_heater_power"
+  },
+  {
+   "old": "sensor.water_heater_daily_energy",
+   "new": "sensor.utility_room_water_heater_daily_energy"
+  },
+  {
+   "old": "sensor.water_heater_weekly_energy",
+   "new": "sensor.utility_room_water_heater_weekly_energy"
+  },
+  {
+   "old": "sensor.water_heater_monthly_energy",
+   "new": "sensor.utility_room_water_heater_monthly_energy"
+  },
+  {
+   "old": "sensor.water_heater_yearly_energy",
+   "new": "sensor.utility_room_water_heater_yearly_energy"
+  },
+  {
+   "old": "sensor.water_heater_bill_energy",
+   "new": "sensor.utility_room_water_heater_bill_energy"
+  },
+  {
+   "old": "sensor.ac_power",
+   "new": "sensor.utility_room_ac_power"
+  },
+  {
+   "old": "sensor.ac_daily_energy",
+   "new": "sensor.utility_room_ac_daily_energy"
+  },
+  {
+   "old": "sensor.ac_weekly_energy",
+   "new": "sensor.utility_room_ac_weekly_energy"
+  },
+  {
+   "old": "sensor.ac_monthly_energy",
+   "new": "sensor.utility_room_ac_monthly_energy"
+  },
+  {
+   "old": "sensor.ac_yearly_energy",
+   "new": "sensor.utility_room_ac_yearly_energy"
+  },
+  {
+   "old": "sensor.ac_bill_energy",
+   "new": "sensor.utility_room_ac_bill_energy"
+  },
+  {
+   "old": "sensor.electricity_maps_co2_intensity",
+   "new": "sensor.utility_room_electricity_maps_co2_intensity"
+  },
+  {
+   "old": "sensor.electricity_maps_grid_fossil_fuel_percentage",
+   "new": "sensor.utility_room_electricity_maps_grid_fossil_fuel_percentage"
+  },
+  {
+   "old": "sensor.energy_production_today",
+   "new": "sensor.roof_solar_production_forecast_estimated_energy_production_today"
+  },
+  {
+   "old": "sensor.energy_production_today_remaining",
+   "new": "sensor.roof_solar_production_forecast_estimated_energy_production_remaining_today"
+  },
+  {
+   "old": "sensor.energy_production_tomorrow",
+   "new": "sensor.roof_solar_production_forecast_estimated_energy_production_tomorrow"
+  },
+  {
+   "old": "sensor.power_highest_peak_time_today",
+   "new": "sensor.roof_solar_production_forecast_highest_power_peak_time_today"
+  },
+  {
+   "old": "sensor.power_highest_peak_time_tomorrow",
+   "new": "sensor.roof_solar_production_forecast_highest_power_peak_time_tomorrow"
+  },
+  {
+   "old": "sensor.power_production_now",
+   "new": "sensor.roof_solar_production_forecast_estimated_power_production_now"
+  },
+  {
+   "old": "sensor.power_production_next_hour",
+   "new": "sensor.roof_solar_production_forecast_estimated_power_production_in_1_hour"
+  },
+  {
+   "old": "sensor.power_production_next_12hours",
+   "new": "sensor.roof_solar_production_forecast_estimated_power_production_in_12_hours"
+  },
+  {
+   "old": "sensor.power_production_next_24hours",
+   "new": "sensor.roof_solar_production_forecast_estimated_power_production_in_24_hours"
+  },
+  {
+   "old": "sensor.energy_current_hour",
+   "new": "sensor.roof_solar_production_forecast_estimated_energy_production_this_hour"
+  },
+  {
+   "old": "sensor.energy_next_hour",
+   "new": "sensor.roof_solar_production_forecast_estimated_energy_production_next_hour"
+  },
+  {
+   "old": "media_player.mark_2",
+   "new": "media_player.pool_room_mark"
+  },
+  {
+   "old": "media_player.basement_2",
+   "new": "media_player.theater_room_basement"
+  },
+  {
+   "old": "media_player.vizio_smartcast",
+   "new": "media_player.gabby_s_room_gabby_s_tv"
+  },
+  {
+   "old": "binary_sensor.shitter_2_sleeping",
+   "new": "binary_sensor.laundry_room_shitter_2_sleeping"
+  },
+  {
+   "old": "binary_sensor.shitter_2_sleep_mode",
+   "new": "binary_sensor.laundry_room_shitter_2_sleep_mode"
+  },
+  {
+   "old": "binary_sensor.shitter_2_power_status",
+   "new": "binary_sensor.laundry_room_shitter_2_power_status"
+  },
+  {
+   "old": "binary_sensor.shitter_3_sleeping",
+   "new": "binary_sensor.laundry_room_shitter_3_sleeping"
+  },
+  {
+   "old": "binary_sensor.shitter_3_sleep_mode",
+   "new": "binary_sensor.laundry_room_shitter_3_sleep_mode"
+  },
+  {
+   "old": "binary_sensor.shitter_3_power_status",
+   "new": "binary_sensor.laundry_room_shitter_3_power_status"
+  },
+  {
+   "old": "binary_sensor.shitter_1_sleeping",
+   "new": "binary_sensor.laundry_room_shitter_1_sleeping"
+  },
+  {
+   "old": "binary_sensor.shitter_1_sleep_mode",
+   "new": "binary_sensor.laundry_room_shitter_1_sleep_mode"
+  },
+  {
+   "old": "binary_sensor.shitter_1_power_status",
+   "new": "binary_sensor.laundry_room_shitter_1_power_status"
+  },
+  {
+   "old": "vacuum.shitter_2_litter_box",
+   "new": "vacuum.laundry_room_shitter_2_litter_box"
+  },
+  {
+   "old": "vacuum.shitter_3_litter_box",
+   "new": "vacuum.laundry_room_shitter_3_litter_box"
+  },
+  {
+   "old": "vacuum.shitter_1_litter_box",
+   "new": "vacuum.laundry_room_shitter_1_litter_box"
+  },
+  {
+   "old": "sensor.shitter_2_waste_drawer",
+   "new": "sensor.laundry_room_shitter_2_waste_drawer"
+  },
+  {
+   "old": "sensor.shitter_2_sleep_mode_start_time",
+   "new": "sensor.laundry_room_shitter_2_sleep_mode_start_time"
+  },
+  {
+   "old": "sensor.shitter_2_sleep_mode_end_time",
+   "new": "sensor.laundry_room_shitter_2_sleep_mode_end_time"
+  },
+  {
+   "old": "sensor.shitter_2_last_seen",
+   "new": "sensor.laundry_room_shitter_2_last_seen"
+  },
+  {
+   "old": "sensor.shitter_2_status_code",
+   "new": "sensor.laundry_room_shitter_2_status_code"
+  },
+  {
+   "old": "sensor.shitter_2_litter_level",
+   "new": "sensor.laundry_room_shitter_2_litter_level"
+  },
+  {
+   "old": "sensor.shitter_2_pet_weight",
+   "new": "sensor.laundry_room_shitter_2_pet_weight"
+  },
+  {
+   "old": "sensor.shitter_3_waste_drawer",
+   "new": "sensor.laundry_room_shitter_3_waste_drawer"
+  },
+  {
+   "old": "sensor.shitter_3_sleep_mode_start_time",
+   "new": "sensor.laundry_room_shitter_3_sleep_mode_start_time"
+  },
+  {
+   "old": "sensor.shitter_3_sleep_mode_end_time",
+   "new": "sensor.laundry_room_shitter_3_sleep_mode_end_time"
+  },
+  {
+   "old": "sensor.shitter_3_last_seen",
+   "new": "sensor.laundry_room_shitter_3_last_seen"
+  },
+  {
+   "old": "sensor.shitter_3_status_code",
+   "new": "sensor.laundry_room_shitter_3_status_code"
+  },
+  {
+   "old": "sensor.shitter_3_litter_level",
+   "new": "sensor.laundry_room_shitter_3_litter_level"
+  },
+  {
+   "old": "sensor.shitter_3_pet_weight",
+   "new": "sensor.laundry_room_shitter_3_pet_weight"
+  },
+  {
+   "old": "sensor.shitter_1_waste_drawer",
+   "new": "sensor.laundry_room_shitter_1_waste_drawer"
+  },
+  {
+   "old": "sensor.shitter_1_sleep_mode_start_time",
+   "new": "sensor.laundry_room_shitter_1_sleep_mode_start_time"
+  },
+  {
+   "old": "sensor.shitter_1_sleep_mode_end_time",
+   "new": "sensor.laundry_room_shitter_1_sleep_mode_end_time"
+  },
+  {
+   "old": "sensor.shitter_1_last_seen",
+   "new": "sensor.laundry_room_shitter_1_last_seen"
+  },
+  {
+   "old": "sensor.shitter_1_status_code",
+   "new": "sensor.laundry_room_shitter_1_status_code"
+  },
+  {
+   "old": "sensor.shitter_1_litter_level",
+   "new": "sensor.laundry_room_shitter_1_litter_level"
+  },
+  {
+   "old": "sensor.shitter_1_pet_weight",
+   "new": "sensor.laundry_room_shitter_1_pet_weight"
+  },
+  {
+   "old": "select.shitter_2_clean_cycle_wait_time_minutes",
+   "new": "select.laundry_room_shitter_2_clean_cycle_wait_time_minutes"
+  },
+  {
+   "old": "select.shitter_2_panel_brightness",
+   "new": "select.laundry_room_shitter_2_panel_brightness"
+  },
+  {
+   "old": "select.shitter_3_clean_cycle_wait_time_minutes",
+   "new": "select.laundry_room_shitter_3_clean_cycle_wait_time_minutes"
+  },
+  {
+   "old": "select.shitter_3_panel_brightness",
+   "new": "select.laundry_room_shitter_3_panel_brightness"
+  },
+  {
+   "old": "select.shitter_1_clean_cycle_wait_time_minutes",
+   "new": "select.laundry_room_shitter_1_clean_cycle_wait_time_minutes"
+  },
+  {
+   "old": "select.shitter_1_panel_brightness",
+   "new": "select.laundry_room_shitter_1_panel_brightness"
+  },
+  {
+   "old": "switch.shitter_2_night_light_mode",
+   "new": "switch.laundry_room_shitter_2_night_light_mode"
+  },
+  {
+   "old": "switch.shitter_3_night_light_mode",
+   "new": "switch.laundry_room_shitter_3_night_light_mode"
+  },
+  {
+   "old": "switch.shitter_1_night_light_mode",
+   "new": "switch.laundry_room_shitter_1_night_light_mode"
+  },
+  {
+   "old": "switch.shitter_2_panel_lockout",
+   "new": "switch.laundry_room_shitter_2_panel_lockout"
+  },
+  {
+   "old": "switch.shitter_3_panel_lockout",
+   "new": "switch.laundry_room_shitter_3_panel_lockout"
+  },
+  {
+   "old": "switch.shitter_1_panel_lockout",
+   "new": "switch.laundry_room_shitter_1_panel_lockout"
+  },
+  {
+   "old": "update.shitter_2_firmware",
+   "new": "update.laundry_room_shitter_2_firmware"
+  },
+  {
+   "old": "update.shitter_3_firmware",
+   "new": "update.laundry_room_shitter_3_firmware"
+  },
+  {
+   "old": "update.shitter_1_firmware",
+   "new": "update.laundry_room_shitter_1_firmware"
+  },
+  {
+   "old": "binary_sensor.tp_link_smart_plug_be75_cloud_connection",
+   "new": "binary_sensor.garden_tp_link_smart_plug_be75_cloud_connection"
+  },
+  {
+   "old": "button.tp_link_smart_plug_be75_restart",
+   "new": "button.garden_tp_link_smart_plug_be75_restart"
+  },
+  {
+   "old": "sensor.tp_link_smart_plug_be75_signal_strength",
+   "new": "sensor.garden_tp_link_smart_plug_be75_signal_strength"
+  },
+  {
+   "old": "sensor.tp_link_smart_plug_be75_on_since",
+   "new": "sensor.garden_tp_link_smart_plug_be75_on_since"
+  },
+  {
+   "old": "sensor.tp_link_smart_plug_be75_outside_plug_1_on_since",
+   "new": "sensor.garden_tp_link_smart_plug_be75_outside_plug_1_on_since"
+  },
+  {
+   "old": "sensor.tp_link_smart_plug_be75_outside_plug_2_on_since",
+   "new": "sensor.garden_tp_link_smart_plug_be75_outside_plug_2_on_since"
+  },
+  {
+   "old": "switch.tp_link_smart_plug_be75",
+   "new": "switch.garden_tp_link_smart_plug_be75"
+  },
+  {
+   "old": "switch.tp_link_smart_plug_be75_led",
+   "new": "switch.garden_tp_link_smart_plug_be75_led"
+  },
+  {
+   "old": "switch.tp_link_smart_plug_be75_outside_plug_1",
+   "new": "switch.garden_tp_link_smart_plug_be75_outside_plug_1"
+  },
+  {
+   "old": "switch.tp_link_smart_plug_be75_outside_plug_2",
+   "new": "switch.garden_tp_link_smart_plug_be75_outside_plug_2"
+  },
+  {
+   "old": "binary_sensor.master_room_plug_1_cloud_connection",
+   "new": "binary_sensor.primary_room_master_room_plug_1_cloud_connection"
+  },
+  {
+   "old": "button.master_room_plug_1_restart",
+   "new": "button.primary_room_master_room_plug_1_restart"
+  },
+  {
+   "old": "sensor.master_room_plug_1_signal_strength",
+   "new": "sensor.primary_room_master_room_plug_1_signal_strength"
+  },
+  {
+   "old": "sensor.master_room_plug_1_on_since",
+   "new": "sensor.primary_room_master_room_plug_1_on_since"
+  },
+  {
+   "old": "switch.master_room_plug_1_led",
+   "new": "switch.primary_room_master_room_plug_1_led"
+  },
+  {
+   "old": "binary_sensor.tp_link_power_strip_5fd6_cloud_connection",
+   "new": "binary_sensor.dog_house_dog_house_power_strip_cloud_connection"
+  },
+  {
+   "old": "button.tp_link_power_strip_5fd6_restart",
+   "new": "button.dog_house_dog_house_power_strip_restart"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_signal_strength",
+   "new": "sensor.dog_house_dog_house_power_strip_signal_strength"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_on_since",
+   "new": "sensor.dog_house_dog_house_power_strip_on_since"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_current_consumption",
+   "new": "sensor.dog_house_dog_house_power_strip_current_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_today_s_consumption",
+   "new": "sensor.dog_house_dog_house_power_strip_today_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_this_month_s_consumption",
+   "new": "sensor.dog_house_dog_house_power_strip_this_month_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_total_consumption",
+   "new": "sensor.dog_house_dog_house_power_strip_total_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_voltage",
+   "new": "sensor.dog_house_dog_house_power_strip_voltage"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_current",
+   "new": "sensor.dog_house_dog_house_power_strip_current"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_dog_heater_on_since",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_dog_heater_on_since"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_dog_heater_current_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_dog_heater_current_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_dog_heater_today_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_dog_heater_today_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_dog_heater_this_month_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_dog_heater_this_month_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_dog_heater_total_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_dog_heater_total_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_dog_heater_voltage",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_dog_heater_voltage"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_dog_heater_current",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_dog_heater_current"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1_on_since",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_gazebo_main_power_on_since"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1_current_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_gazebo_main_power_current_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1_today_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_gazebo_main_power_today_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1_this_month_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_gazebo_main_power_this_month_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1_total_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_gazebo_main_power_total_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1_voltage",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_gazebo_main_power_voltage"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1_current",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_gazebo_main_power_current"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_on_since",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_on_since"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_current_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_current_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_today_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_today_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_this_month_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_this_month_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_total_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_total_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_voltage",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_voltage"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_current",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2_current"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_on_since",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_on_since"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_current_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_current_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_today_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_today_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_this_month_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_this_month_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_total_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_total_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_voltage",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_voltage"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_current",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3_current"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_on_since",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_on_since"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_current_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_current_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_today_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_today_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_this_month_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_this_month_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_total_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_total_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_voltage",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_voltage"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_current",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4_current"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_on_since",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_on_since"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_current_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_current_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_today_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_today_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_this_month_s_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_this_month_s_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_total_consumption",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_total_consumption"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_voltage",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_voltage"
+  },
+  {
+   "old": "sensor.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_current",
+   "new": "sensor.outside_tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5_current"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6",
+   "new": "switch.dog_house_dog_house_power_strip"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6_led",
+   "new": "switch.dog_house_dog_house_power_strip_led"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6_dog_heater",
+   "new": "switch.dog_house_dog_house_power_strip_dog_heater"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_1",
+   "new": "switch.dog_house_dog_house_power_strip_gazebo_main_power"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_2",
+   "new": "switch.dog_house_dog_house_power_strip_kasa_smart_plug_5fd6_2"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_3",
+   "new": "switch.dog_house_dog_house_power_strip_kasa_smart_plug_5fd6_3"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_4",
+   "new": "switch.dog_house_dog_house_power_strip_kasa_smart_plug_5fd6_4"
+  },
+  {
+   "old": "switch.tp_link_power_strip_5fd6_kasa_smart_plug_5fd6_5",
+   "new": "switch.dog_house_dog_house_power_strip_kasa_smart_plug_5fd6_5"
+  },
+  {
+   "old": "binary_sensor.kate_cloud_connection",
+   "new": "binary_sensor.upstairs_hallway_kate_cloud_connection"
+  },
+  {
+   "old": "button.kate_restart",
+   "new": "button.upstairs_hallway_kate_restart"
+  },
+  {
+   "old": "sensor.kate_signal_strength",
+   "new": "sensor.upstairs_hallway_kate_signal_strength"
+  },
+  {
+   "old": "sensor.kate_on_since",
+   "new": "sensor.upstairs_hallway_kate_on_since"
+  },
+  {
+   "old": "switch.kate_led",
+   "new": "switch.upstairs_hallway_kate_led"
+  },
+  {
+   "old": "binary_sensor.gazebo_fan_cloud_connection",
+   "new": "binary_sensor.gazebo_gazebo_fan_cloud_connection"
+  },
+  {
+   "old": "button.gazebo_fan_restart",
+   "new": "button.gazebo_gazebo_fan_restart"
+  },
+  {
+   "old": "sensor.gazebo_fan_signal_strength",
+   "new": "sensor.gazebo_gazebo_fan_signal_strength"
+  },
+  {
+   "old": "sensor.gazebo_fan_on_since",
+   "new": "sensor.gazebo_gazebo_fan_on_since"
+  },
+  {
+   "old": "switch.gazebo_fan_led",
+   "new": "switch.gazebo_gazebo_fan_led"
+  },
+  {
+   "old": "media_player.bob",
+   "new": "media_player.family_room_bob"
+  },
+  {
+   "old": "remote.bob",
+   "new": "remote.family_room_bob"
+  },
+  {
+   "old": "light.sunroom",
+   "new": "light.sunroom_sunroom"
+  },
+  {
+   "old": "sensor.sunroom_candle_1_zigbee_connectivity",
+   "new": "sensor.sunroom_sunroom_candle_1_zigbee_connectivity"
+  },
+  {
+   "old": "sensor.pantry_candle_2_zigbee_connectivity",
+   "new": "sensor.pantry_pantry_candle_2_zigbee_connectivity"
+  },
+  {
+   "old": "sensor.sunroom_candle_3_zigbee_connectivity",
+   "new": "sensor.sunroom_sunroom_candle_3_zigbee_connectivity"
+  },
+  {
+   "old": "sensor.sunroom_candle_2_zigbee_connectivity",
+   "new": "sensor.sunroom_sunroom_candle_2_zigbee_connectivity"
+  },
+  {
+   "old": "sensor.mud_room_candle_2_zigbee_connectivity",
+   "new": "sensor.mud_room_mud_room_candle_2_zigbee_connectivity"
+  },
+  {
+   "old": "sensor.sunroom_candle_4_zigbee_connectivity",
+   "new": "sensor.sunroom_sunroom_candle_4_zigbee_connectivity"
+  },
+  {
+   "old": "sensor.hue_bridge_zigbee_connectivity",
+   "new": "sensor.family_room_hue_bridge_zigbee_connectivity"
+  },
+  {
+   "old": "sensor.pantry_candle_1_zigbee_connectivity",
+   "new": "sensor.pantry_pantry_candle_1_zigbee_connectivity"
+  },
+  {
+   "old": "light.mud_room",
+   "new": "light.mud_room_mud_room"
+  },
+  {
+   "old": "light.pantry",
+   "new": "light.pantry_pantry"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_rssi_2",
+   "new": "sensor.dining_room_dining_room_bulb_5_rssi"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_lqi_2",
+   "new": "sensor.dining_room_dining_room_bulb_5_lqi"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_rssi_3",
+   "new": "sensor.dining_room_dining_room_bulb_3_rssi"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_lqi_3",
+   "new": "sensor.dining_room_dining_room_bulb_3_lqi"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_rssi_4",
+   "new": "sensor.dining_room_dining_room_bulb_4_rssi"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_lqi_4",
+   "new": "sensor.dining_room_dining_room_bulb_4_lqi"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_rssi_5",
+   "new": "sensor.dining_room_dining_room_bulb_2_rssi"
+  },
+  {
+   "old": "sensor.sengled_e1f_n5e_lqi_5",
+   "new": "sensor.dining_room_dining_room_bulb_2_lqi"
+  },
+  {
+   "old": "button.dining_room_bulb_2_identify",
+   "new": "button.dining_room_dining_room_bulb_2_identify"
+  },
+  {
+   "old": "button.dining_room_bulb_3_identify",
+   "new": "button.dining_room_dining_room_bulb_3_identify"
+  },
+  {
+   "old": "button.dining_room_bulb_4_identify",
+   "new": "button.dining_room_dining_room_bulb_4_identify"
+  },
+  {
+   "old": "button.dining_room_bulb_5_identify",
+   "new": "button.dining_room_dining_room_bulb_5_identify"
+  },
+  {
+   "old": "light.dining_room_bulb_2",
+   "new": "light.dining_room_dining_room_bulb_2"
+  },
+  {
+   "old": "light.dining_room_bulb_3",
+   "new": "light.dining_room_dining_room_bulb_3"
+  },
+  {
+   "old": "light.dining_room_bulb_4",
+   "new": "light.dining_room_dining_room_bulb_4"
+  },
+  {
+   "old": "light.dining_room_bulb_5",
+   "new": "light.dining_room_dining_room_bulb_5"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_2",
+   "new": "sensor.pool_room_pool_room_light_1_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_2",
+   "new": "sensor.pool_room_pool_room_light_1_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_3",
+   "new": "sensor.pool_room_pool_room_light_4_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_3",
+   "new": "sensor.pool_room_pool_room_light_4_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_4",
+   "new": "sensor.pool_room_pool_room_light_3_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_4",
+   "new": "sensor.pool_room_pool_room_light_3_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_5",
+   "new": "sensor.pool_room_pool_room_light_2_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_5",
+   "new": "sensor.pool_room_pool_room_light_2_lqi"
+  },
+  {
+   "old": "number.pool_room_light_1_default_move_rate",
+   "new": "number.pool_room_pool_room_light_1_default_move_rate"
+  },
+  {
+   "old": "update.pool_room_light_1_firmware",
+   "new": "update.pool_room_pool_room_light_1_firmware"
+  },
+  {
+   "old": "button.pool_room_light_1_identify",
+   "new": "button.pool_room_pool_room_light_1_identify"
+  },
+  {
+   "old": "number.pool_room_light_1_off_transition_time",
+   "new": "number.pool_room_pool_room_light_1_off_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_1_on_level",
+   "new": "number.pool_room_pool_room_light_1_on_level"
+  },
+  {
+   "old": "number.pool_room_light_1_on_transition_time",
+   "new": "number.pool_room_pool_room_light_1_on_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_1_on_off_transition_time",
+   "new": "number.pool_room_pool_room_light_1_on_off_transition_time"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_6",
+   "new": "sensor.theater_room_theater_light_3_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_6",
+   "new": "sensor.theater_room_theater_light_3_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_7",
+   "new": "sensor.theater_room_theater_light_8_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_7",
+   "new": "sensor.theater_room_theater_light_8_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_8",
+   "new": "sensor.theater_room_theater_light_2_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_8",
+   "new": "sensor.theater_room_theater_light_2_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_9",
+   "new": "sensor.theater_room_theater_light_4_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_9",
+   "new": "sensor.theater_room_theater_light_4_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_10",
+   "new": "sensor.theater_room_theater_light_1_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_10",
+   "new": "sensor.theater_room_theater_light_1_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_11",
+   "new": "sensor.theater_room_theater_light_5_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_11",
+   "new": "sensor.theater_room_theater_light_5_lqi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_12",
+   "new": "sensor.theater_room_theater_light_7_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_12",
+   "new": "sensor.theater_room_theater_light_7_lqi"
+  },
+  {
+   "old": "number.theater_light_3_default_move_rate",
+   "new": "number.theater_room_theater_light_3_default_move_rate"
+  },
+  {
+   "old": "update.theater_light_3_firmware",
+   "new": "update.theater_room_theater_light_3_firmware"
+  },
+  {
+   "old": "button.theater_light_3_identify",
+   "new": "button.theater_room_theater_light_3_identify"
+  },
+  {
+   "old": "number.theater_light_3_off_transition_time",
+   "new": "number.theater_room_theater_light_3_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_3_on_level",
+   "new": "number.theater_room_theater_light_3_on_level"
+  },
+  {
+   "old": "number.theater_light_3_on_transition_time",
+   "new": "number.theater_room_theater_light_3_on_transition_time"
+  },
+  {
+   "old": "number.theater_light_3_on_off_transition_time",
+   "new": "number.theater_room_theater_light_3_on_off_transition_time"
+  },
+  {
+   "old": "button.pool_room_light_2_identify",
+   "new": "button.pool_room_pool_room_light_2_identify"
+  },
+  {
+   "old": "button.pool_room_light_3_identify",
+   "new": "button.pool_room_pool_room_light_3_identify"
+  },
+  {
+   "old": "button.pool_room_light_4_identify",
+   "new": "button.pool_room_pool_room_light_4_identify"
+  },
+  {
+   "old": "button.theater_light_1_identify",
+   "new": "button.theater_room_theater_light_1_identify"
+  },
+  {
+   "old": "button.theater_light_2_identify",
+   "new": "button.theater_room_theater_light_2_identify"
+  },
+  {
+   "old": "button.theater_light_4_identify",
+   "new": "button.theater_room_theater_light_4_identify"
+  },
+  {
+   "old": "button.theater_light_5_identify",
+   "new": "button.theater_room_theater_light_5_identify"
+  },
+  {
+   "old": "button.theater_light_7_identify",
+   "new": "button.theater_room_theater_light_7_identify"
+  },
+  {
+   "old": "button.theater_light_8_identify",
+   "new": "button.theater_room_theater_light_8_identify"
+  },
+  {
+   "old": "light.pool_room_light_1",
+   "new": "light.pool_room_pool_room_light_1"
+  },
+  {
+   "old": "light.pool_room_light_2",
+   "new": "light.pool_room_pool_room_light_2"
+  },
+  {
+   "old": "light.pool_room_light_3",
+   "new": "light.pool_room_pool_room_light_3"
+  },
+  {
+   "old": "light.theater_light_1",
+   "new": "light.theater_room_theater_light_1"
+  },
+  {
+   "old": "light.theater_light_2",
+   "new": "light.theater_room_theater_light_2"
+  },
+  {
+   "old": "light.theater_light_4",
+   "new": "light.theater_room_theater_light_4"
+  },
+  {
+   "old": "light.theater_light_5",
+   "new": "light.theater_room_theater_light_5"
+  },
+  {
+   "old": "light.theater_light_7",
+   "new": "light.theater_room_theater_light_7"
+  },
+  {
+   "old": "light.theater_light_8",
+   "new": "light.theater_room_theater_light_8"
+  },
+  {
+   "old": "update.dining_room_bulb_2_firmware",
+   "new": "update.dining_room_dining_room_bulb_2_firmware"
+  },
+  {
+   "old": "sensor.dining_room_bulb_2_instantaneous_demand",
+   "new": "sensor.dining_room_dining_room_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "sensor.dining_room_bulb_2_summation_delivered",
+   "new": "sensor.dining_room_dining_room_bulb_2_summation_delivered"
+  },
+  {
+   "old": "update.dining_room_bulb_3_firmware",
+   "new": "update.dining_room_dining_room_bulb_3_firmware"
+  },
+  {
+   "old": "sensor.dining_room_bulb_3_instantaneous_demand",
+   "new": "sensor.dining_room_dining_room_bulb_3_instantaneous_demand"
+  },
+  {
+   "old": "number.dining_room_bulb_3_start_up_color_temperature",
+   "new": "number.dining_room_dining_room_bulb_3_start_up_color_temperature"
+  },
+  {
+   "old": "sensor.dining_room_bulb_3_summation_delivered",
+   "new": "sensor.dining_room_dining_room_bulb_3_summation_delivered"
+  },
+  {
+   "old": "update.dining_room_bulb_4_firmware",
+   "new": "update.dining_room_dining_room_bulb_4_firmware"
+  },
+  {
+   "old": "sensor.dining_room_bulb_4_instantaneous_demand",
+   "new": "sensor.dining_room_dining_room_bulb_4_instantaneous_demand"
+  },
+  {
+   "old": "sensor.dining_room_bulb_4_summation_delivered",
+   "new": "sensor.dining_room_dining_room_bulb_4_summation_delivered"
+  },
+  {
+   "old": "update.dining_room_bulb_5_firmware",
+   "new": "update.dining_room_dining_room_bulb_5_firmware"
+  },
+  {
+   "old": "sensor.dining_room_bulb_5_instantaneous_demand",
+   "new": "sensor.dining_room_dining_room_bulb_5_instantaneous_demand"
+  },
+  {
+   "old": "number.dining_room_bulb_5_on_level",
+   "new": "number.dining_room_dining_room_bulb_5_on_level"
+  },
+  {
+   "old": "number.dining_room_bulb_5_on_off_transition_time",
+   "new": "number.dining_room_dining_room_bulb_5_on_off_transition_time"
+  },
+  {
+   "old": "number.dining_room_bulb_5_start_up_color_temperature",
+   "new": "number.dining_room_dining_room_bulb_5_start_up_color_temperature"
+  },
+  {
+   "old": "number.dining_room_bulb_5_start_up_current_level",
+   "new": "number.dining_room_dining_room_bulb_5_start_up_current_level"
+  },
+  {
+   "old": "sensor.dining_room_bulb_5_summation_delivered",
+   "new": "sensor.dining_room_dining_room_bulb_5_summation_delivered"
+  },
+  {
+   "old": "number.pool_room_light_2_default_move_rate",
+   "new": "number.pool_room_pool_room_light_2_default_move_rate"
+  },
+  {
+   "old": "number.pool_room_light_2_on_level",
+   "new": "number.pool_room_pool_room_light_2_on_level"
+  },
+  {
+   "old": "number.pool_room_light_2_off_transition_time",
+   "new": "number.pool_room_pool_room_light_2_off_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_2_on_transition_time",
+   "new": "number.pool_room_pool_room_light_2_on_transition_time"
+  },
+  {
+   "old": "update.pool_room_light_2_firmware",
+   "new": "update.pool_room_pool_room_light_2_firmware"
+  },
+  {
+   "old": "number.pool_room_light_2_on_off_transition_time",
+   "new": "number.pool_room_pool_room_light_2_on_off_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_3_default_move_rate",
+   "new": "number.pool_room_pool_room_light_3_default_move_rate"
+  },
+  {
+   "old": "update.pool_room_light_3_firmware",
+   "new": "update.pool_room_pool_room_light_3_firmware"
+  },
+  {
+   "old": "number.pool_room_light_3_off_transition_time",
+   "new": "number.pool_room_pool_room_light_3_off_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_3_on_level",
+   "new": "number.pool_room_pool_room_light_3_on_level"
+  },
+  {
+   "old": "number.pool_room_light_3_on_transition_time",
+   "new": "number.pool_room_pool_room_light_3_on_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_3_on_off_transition_time",
+   "new": "number.pool_room_pool_room_light_3_on_off_transition_time"
+  },
+  {
+   "old": "light.pool_room_light",
+   "new": "light.pool_room_pool_room_light_4"
+  },
+  {
+   "old": "update.pool_room_light_4_firmware",
+   "new": "update.pool_room_pool_room_light_4_firmware"
+  },
+  {
+   "old": "update.theater_light_1_firmware",
+   "new": "update.theater_room_theater_light_1_firmware"
+  },
+  {
+   "old": "number.theater_light_2_default_move_rate",
+   "new": "number.theater_room_theater_light_2_default_move_rate"
+  },
+  {
+   "old": "update.theater_light_2_firmware",
+   "new": "update.theater_room_theater_light_2_firmware"
+  },
+  {
+   "old": "number.theater_light_2_off_transition_time",
+   "new": "number.theater_room_theater_light_2_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_2_on_transition_time",
+   "new": "number.theater_room_theater_light_2_on_transition_time"
+  },
+  {
+   "old": "number.theater_light_2_on_level",
+   "new": "number.theater_room_theater_light_2_on_level"
+  },
+  {
+   "old": "number.theater_light_2_on_off_transition_time",
+   "new": "number.theater_room_theater_light_2_on_off_transition_time"
+  },
+  {
+   "old": "update.theater_light_4_firmware",
+   "new": "update.theater_room_theater_light_4_firmware"
+  },
+  {
+   "old": "number.theater_light_5_default_move_rate",
+   "new": "number.theater_room_theater_light_5_default_move_rate"
+  },
+  {
+   "old": "update.theater_light_5_firmware",
+   "new": "update.theater_room_theater_light_5_firmware"
+  },
+  {
+   "old": "number.theater_light_5_off_transition_time",
+   "new": "number.theater_room_theater_light_5_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_5_on_off_transition_time",
+   "new": "number.theater_room_theater_light_5_on_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_5_on_level",
+   "new": "number.theater_room_theater_light_5_on_level"
+  },
+  {
+   "old": "number.theater_light_5_on_transition_time",
+   "new": "number.theater_room_theater_light_5_on_transition_time"
+  },
+  {
+   "old": "number.theater_light_7_default_move_rate",
+   "new": "number.theater_room_theater_light_7_default_move_rate"
+  },
+  {
+   "old": "update.theater_light_7_firmware",
+   "new": "update.theater_room_theater_light_7_firmware"
+  },
+  {
+   "old": "number.theater_light_7_off_transition_time",
+   "new": "number.theater_room_theater_light_7_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_7_on_level",
+   "new": "number.theater_room_theater_light_7_on_level"
+  },
+  {
+   "old": "number.theater_light_7_on_off_transition_time",
+   "new": "number.theater_room_theater_light_7_on_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_7_on_transition_time",
+   "new": "number.theater_room_theater_light_7_on_transition_time"
+  },
+  {
+   "old": "update.theater_light_8_firmware",
+   "new": "update.theater_room_theater_light_8_firmware"
+  },
+  {
+   "old": "light.theater_light_3",
+   "new": "light.theater_room_theater_light_3"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_13",
+   "new": "sensor.basement_hallway_basement_hallway_light_2_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_13",
+   "new": "sensor.basement_hallway_basement_hallway_light_2_lqi"
+  },
+  {
+   "old": "number.basement_hallway_light_2_default_move_rate",
+   "new": "number.basement_hallway_basement_hallway_light_2_default_move_rate"
+  },
+  {
+   "old": "update.basement_hallway_light_2_firmware",
+   "new": "update.basement_hallway_basement_hallway_light_2_firmware"
+  },
+  {
+   "old": "button.basement_hallway_light_2_identify",
+   "new": "button.basement_hallway_basement_hallway_light_2_identify"
+  },
+  {
+   "old": "number.basement_hallway_light_2_off_transition_time",
+   "new": "number.basement_hallway_basement_hallway_light_2_off_transition_time"
+  },
+  {
+   "old": "number.basement_hallway_light_2_on_level",
+   "new": "number.basement_hallway_basement_hallway_light_2_on_level"
+  },
+  {
+   "old": "number.basement_hallway_light_2_on_transition_time",
+   "new": "number.basement_hallway_basement_hallway_light_2_on_transition_time"
+  },
+  {
+   "old": "number.basement_hallway_light_2_on_off_transition_time",
+   "new": "number.basement_hallway_basement_hallway_light_2_on_off_transition_time"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_14",
+   "new": "sensor.basement_hallway_basement_hallway_light_1_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_14",
+   "new": "sensor.basement_hallway_basement_hallway_light_1_lqi"
+  },
+  {
+   "old": "number.basement_hallway_light_1_default_move_rate",
+   "new": "number.basement_hallway_basement_hallway_light_1_default_move_rate"
+  },
+  {
+   "old": "update.basement_hallway_light_1_firmware",
+   "new": "update.basement_hallway_basement_hallway_light_1_firmware"
+  },
+  {
+   "old": "button.basement_hallway_light_1_identify",
+   "new": "button.basement_hallway_basement_hallway_light_1_identify"
+  },
+  {
+   "old": "number.basement_hallway_light_1_off_transition_time",
+   "new": "number.basement_hallway_basement_hallway_light_1_off_transition_time"
+  },
+  {
+   "old": "number.basement_hallway_light_1_on_level",
+   "new": "number.basement_hallway_basement_hallway_light_1_on_level"
+  },
+  {
+   "old": "number.basement_hallway_light_1_on_transition_time",
+   "new": "number.basement_hallway_basement_hallway_light_1_on_transition_time"
+  },
+  {
+   "old": "number.basement_hallway_light_1_on_off_transition_time",
+   "new": "number.basement_hallway_basement_hallway_light_1_on_off_transition_time"
+  },
+  {
+   "old": "light.basement_hallway_light_1",
+   "new": "light.basement_hallway_basement_hallway_light_1"
+  },
+  {
+   "old": "light.basement_hallway_light_2",
+   "new": "light.basement_hallway_basement_hallway_light_2"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_rssi_16",
+   "new": "sensor.basement_bathroom_basement_bathroom_shower_rssi"
+  },
+  {
+   "old": "sensor.ledvance_rt_rgbw_lqi_16",
+   "new": "sensor.basement_bathroom_basement_bathroom_shower_lqi"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_rssi_3",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_2_rssi"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_lqi_3",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_2_lqi"
+  },
+  {
+   "old": "number.basement_bathroom_shower_default_move_rate",
+   "new": "number.basement_bathroom_basement_bathroom_shower_default_move_rate"
+  },
+  {
+   "old": "update.basement_bathroom_shower_firmware",
+   "new": "update.basement_bathroom_basement_bathroom_shower_firmware"
+  },
+  {
+   "old": "button.basement_bathroom_shower_identify",
+   "new": "button.basement_bathroom_basement_bathroom_shower_identify"
+  },
+  {
+   "old": "number.basement_bathroom_shower_off_transition_time",
+   "new": "number.basement_bathroom_basement_bathroom_shower_off_transition_time"
+  },
+  {
+   "old": "number.basement_bathroom_shower_on_level",
+   "new": "number.basement_bathroom_basement_bathroom_shower_on_level"
+  },
+  {
+   "old": "number.basement_bathroom_shower_on_transition_time",
+   "new": "number.basement_bathroom_basement_bathroom_shower_on_transition_time"
+  },
+  {
+   "old": "number.basement_bathroom_shower_on_off_transition_time",
+   "new": "number.basement_bathroom_basement_bathroom_shower_on_off_transition_time"
+  },
+  {
+   "old": "update.basement_bathroom_bulb_2_firmware",
+   "new": "update.basement_bathroom_basement_bathroom_bulb_2_firmware"
+  },
+  {
+   "old": "button.basement_bathroom_bulb_2_identify",
+   "new": "button.basement_bathroom_basement_bathroom_bulb_2_identify"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_2_instantaneous_demand",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_2_summation_delivered",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_2_summation_delivered"
+  },
+  {
+   "old": "number.dining_room_bulb_3_on_off_transition_time",
+   "new": "number.dining_room_dining_room_bulb_3_on_off_transition_time"
+  },
+  {
+   "old": "number.dining_room_bulb_3_on_level",
+   "new": "number.dining_room_dining_room_bulb_3_on_level"
+  },
+  {
+   "old": "number.dining_room_bulb_3_start_up_current_level",
+   "new": "number.dining_room_dining_room_bulb_3_power_on_level"
+  },
+  {
+   "old": "number.dining_room_bulb_4_on_off_transition_time",
+   "new": "number.dining_room_dining_room_bulb_4_on_off_transition_time"
+  },
+  {
+   "old": "number.dining_room_bulb_4_on_level",
+   "new": "number.dining_room_dining_room_bulb_4_on_level"
+  },
+  {
+   "old": "number.dining_room_bulb_4_start_up_current_level",
+   "new": "number.dining_room_dining_room_bulb_4_power_on_level"
+  },
+  {
+   "old": "number.dining_room_bulb_4_start_up_color_temperature",
+   "new": "number.dining_room_dining_room_bulb_4_start_up_color_temperature"
+  },
+  {
+   "old": "number.dining_room_bulb_2_on_off_transition_time",
+   "new": "number.dining_room_dining_room_bulb_2_on_off_transition_time"
+  },
+  {
+   "old": "number.dining_room_bulb_2_on_level",
+   "new": "number.dining_room_dining_room_bulb_2_on_level"
+  },
+  {
+   "old": "number.dining_room_bulb_2_start_up_current_level",
+   "new": "number.dining_room_dining_room_bulb_2_power_on_level"
+  },
+  {
+   "old": "number.dining_room_bulb_2_start_up_color_temperature",
+   "new": "number.dining_room_dining_room_bulb_2_start_up_color_temperature"
+  },
+  {
+   "old": "number.pool_room_light_4_on_off_transition_time",
+   "new": "number.pool_room_pool_room_light_4_on_off_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_4_on_level",
+   "new": "number.pool_room_pool_room_light_4_on_level"
+  },
+  {
+   "old": "number.pool_room_light_4_on_transition_time",
+   "new": "number.pool_room_pool_room_light_4_on_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_4_off_transition_time",
+   "new": "number.pool_room_pool_room_light_4_off_transition_time"
+  },
+  {
+   "old": "number.pool_room_light_4_default_move_rate",
+   "new": "number.pool_room_pool_room_light_4_default_move_rate"
+  },
+  {
+   "old": "number.theater_light_8_on_off_transition_time",
+   "new": "number.theater_room_theater_light_8_on_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_8_on_level",
+   "new": "number.theater_room_theater_light_8_on_level"
+  },
+  {
+   "old": "number.theater_light_8_on_transition_time",
+   "new": "number.theater_room_theater_light_8_on_transition_time"
+  },
+  {
+   "old": "number.theater_light_8_off_transition_time",
+   "new": "number.theater_room_theater_light_8_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_8_default_move_rate",
+   "new": "number.theater_room_theater_light_8_default_move_rate"
+  },
+  {
+   "old": "number.theater_light_4_on_off_transition_time",
+   "new": "number.theater_room_theater_light_4_on_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_4_on_level",
+   "new": "number.theater_room_theater_light_4_on_level"
+  },
+  {
+   "old": "number.theater_light_4_on_transition_time",
+   "new": "number.theater_room_theater_light_4_on_transition_time"
+  },
+  {
+   "old": "number.theater_light_4_off_transition_time",
+   "new": "number.theater_room_theater_light_4_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_4_default_move_rate",
+   "new": "number.theater_room_theater_light_4_default_move_rate"
+  },
+  {
+   "old": "number.theater_light_1_on_off_transition_time",
+   "new": "number.theater_room_theater_light_1_on_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_1_on_level",
+   "new": "number.theater_room_theater_light_1_on_level"
+  },
+  {
+   "old": "number.theater_light_1_on_transition_time",
+   "new": "number.theater_room_theater_light_1_on_transition_time"
+  },
+  {
+   "old": "number.theater_light_1_off_transition_time",
+   "new": "number.theater_room_theater_light_1_off_transition_time"
+  },
+  {
+   "old": "number.theater_light_1_default_move_rate",
+   "new": "number.theater_room_theater_light_1_default_move_rate"
+  },
+  {
+   "old": "media_player.jane",
+   "new": "media_player.primary_room_jane_dlna"
+  },
+  {
+   "old": "media_player.jane_2",
+   "new": "media_player.primary_room_jane"
+  },
+  {
+   "old": "remote.jane",
+   "new": "remote.primary_room_jane"
+  },
+  {
+   "old": "light.basement_bathroom_bulb_2",
+   "new": "light.basement_bathroom_basement_bathroom_bulb_2"
+  },
+  {
+   "old": "light.basement_bathroom_shower",
+   "new": "light.basement_bathroom_basement_bathroom_shower"
+  },
+  {
+   "old": "binary_sensor.maddie_s_tv_cloud_connection",
+   "new": "binary_sensor.madi_s_room_maddie_s_tv_cloud_connection"
+  },
+  {
+   "old": "button.maddie_s_tv_restart",
+   "new": "button.madi_s_room_maddie_s_tv_restart"
+  },
+  {
+   "old": "sensor.maddie_s_tv_signal_strength",
+   "new": "sensor.madi_s_room_maddie_s_tv_signal_strength"
+  },
+  {
+   "old": "sensor.maddie_s_tv_on_since",
+   "new": "sensor.madi_s_room_maddie_s_tv_on_since"
+  },
+  {
+   "old": "switch.maddie_s_tv",
+   "new": "switch.madi_s_room_maddie_s_tv"
+  },
+  {
+   "old": "switch.maddie_s_tv_led",
+   "new": "switch.madi_s_room_maddie_s_tv_led"
+  },
+  {
+   "old": "binary_sensor.sleepnumber_brian_s_playpen_brian_is_in_bed",
+   "new": "binary_sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_is_in_bed"
+  },
+  {
+   "old": "binary_sensor.sleepnumber_brian_s_playpen_briana_is_in_bed",
+   "new": "binary_sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_is_in_bed"
+  },
+  {
+   "old": "binary_sensor.sleepnumber_madi_is_in_bed",
+   "new": "binary_sensor.madi_s_room_madi_sleepnumber_madi_is_in_bed"
+  },
+  {
+   "old": "binary_sensor.sleepnumber_madi_madilynn_olivas_is_in_bed",
+   "new": "binary_sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_is_in_bed"
+  },
+  {
+   "old": "binary_sensor.sleepnumber_marleigh_olivas_marleigh_olivas_is_in_bed",
+   "new": "binary_sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_is_in_bed"
+  },
+  {
+   "old": "button.sleepnumber_brian_s_playpen_calibrate",
+   "new": "button.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_calibrate"
+  },
+  {
+   "old": "button.sleepnumber_brian_s_playpen_stop_pump",
+   "new": "button.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_stop_pump"
+  },
+  {
+   "old": "button.sleepnumber_madi_calibrate",
+   "new": "button.madi_s_room_madi_sleepnumber_madi_calibrate"
+  },
+  {
+   "old": "button.sleepnumber_madi_stop_pump",
+   "new": "button.madi_s_room_madi_sleepnumber_madi_stop_pump"
+  },
+  {
+   "old": "button.sleepnumber_marleigh_olivas_calibrate",
+   "new": "button.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_calibrate"
+  },
+  {
+   "old": "button.sleepnumber_marleigh_olivas_stop_pump",
+   "new": "button.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_stop_pump"
+  },
+  {
+   "old": "number.sleepnumber_brian_s_playpen_brian_firmness",
+   "new": "number.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_firmness"
+  },
+  {
+   "old": "number.sleepnumber_brian_s_playpen_briana_firmness",
+   "new": "number.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_firmness"
+  },
+  {
+   "old": "number.sleepnumber_madi_firmness",
+   "new": "number.madi_s_room_madi_sleepnumber_madi_firmness"
+  },
+  {
+   "old": "number.sleepnumber_madi_madilynn_olivas_firmness",
+   "new": "number.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_firmness"
+  },
+  {
+   "old": "number.sleepnumber_marleigh_olivas_marleigh_olivas_firmness",
+   "new": "number.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_firmness"
+  },
+  {
+   "old": "select.sleepnumber_madi_foundation_preset_left",
+   "new": "select.madi_s_room_madi_sleepnumber_madi_foundation_preset_left"
+  },
+  {
+   "old": "select.sleepnumber_madi_foundation_preset_right",
+   "new": "select.madi_s_room_madi_sleepnumber_madi_foundation_preset_right"
+  },
+  {
+   "old": "select.sleepnumber_marleigh_olivas_foundation_preset_left",
+   "new": "select.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_foundation_preset_left"
+  },
+  {
+   "old": "select.sleepnumber_marleigh_olivas_foundation_preset_right",
+   "new": "select.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_foundation_preset_right"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_brian_pressure",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_pressure"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_brian_sleepnumber",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_sleepnumber"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_briana_pressure",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_pressure"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_briana_sleepnumber",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_sleepnumber"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_pressure",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_pressure"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_sleepnumber",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_sleepnumber"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_madilynn_olivas_pressure",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_pressure"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_madilynn_olivas_sleepnumber",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_sleepnumber"
+  },
+  {
+   "old": "sensor.sleepnumber_marleigh_olivas_marleigh_olivas_pressure",
+   "new": "sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_pressure"
+  },
+  {
+   "old": "sensor.sleepnumber_marleigh_olivas_marleigh_olivas_sleepnumber",
+   "new": "sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_sleepnumber"
+  },
+  {
+   "old": "switch.sleepnumber_brian_s_playpen_pause_mode",
+   "new": "switch.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_pause_mode"
+  },
+  {
+   "old": "switch.sleepnumber_madi_pause_mode",
+   "new": "switch.madi_s_room_madi_sleepnumber_madi_pause_mode"
+  },
+  {
+   "old": "switch.sleepnumber_marleigh_olivas_pause_mode",
+   "new": "switch.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_pause_mode"
+  },
+  {
+   "old": "sensor.lace_wood_dr_lifetime_energy",
+   "new": "sensor.roof_solar_lifetime_energy"
+  },
+  {
+   "old": "sensor.lace_wood_dr_energy_this_year",
+   "new": "sensor.roof_solar_energy_this_year"
+  },
+  {
+   "old": "sensor.lace_wood_dr_energy_this_month",
+   "new": "sensor.roof_solar_energy_this_month"
+  },
+  {
+   "old": "sensor.lace_wood_dr_energy_today",
+   "new": "sensor.roof_solar_energy_today"
+  },
+  {
+   "old": "sensor.lace_wood_dr_current_power",
+   "new": "sensor.roof_solar_current_power"
+  },
+  {
+   "old": "sensor.lace_wood_dr_site_details",
+   "new": "sensor.roof_solar_site_details"
+  },
+  {
+   "old": "sensor.lace_wood_dr_meters",
+   "new": "sensor.roof_solar_meters"
+  },
+  {
+   "old": "sensor.lace_wood_dr_sensors",
+   "new": "sensor.roof_solar_sensors"
+  },
+  {
+   "old": "sensor.lace_wood_dr_gateways",
+   "new": "sensor.roof_solar_gateways"
+  },
+  {
+   "old": "sensor.lace_wood_dr_batteries",
+   "new": "sensor.roof_solar_batteries"
+  },
+  {
+   "old": "sensor.lace_wood_dr_inverters",
+   "new": "sensor.roof_solar_inverters"
+  },
+  {
+   "old": "sensor.lace_wood_dr_power_consumption",
+   "new": "sensor.roof_solar_power_consumption"
+  },
+  {
+   "old": "sensor.lace_wood_dr_solar_power",
+   "new": "sensor.roof_solar_solar_power"
+  },
+  {
+   "old": "sensor.lace_wood_dr_grid_power",
+   "new": "sensor.roof_solar_grid_power"
+  },
+  {
+   "old": "sensor.lace_wood_dr_stored_power",
+   "new": "sensor.roof_solar_storage_power"
+  },
+  {
+   "old": "sensor.lace_wood_dr_imported_energy",
+   "new": "sensor.roof_solar_imported_energy"
+  },
+  {
+   "old": "sensor.lace_wood_dr_produced_energy",
+   "new": "sensor.roof_solar_produced_energy"
+  },
+  {
+   "old": "sensor.lace_wood_dr_consumed_energy",
+   "new": "sensor.roof_solar_consumed_energy"
+  },
+  {
+   "old": "sensor.lace_wood_dr_self_consumed_energy",
+   "new": "sensor.roof_solar_self_consumed_energy"
+  },
+  {
+   "old": "sensor.lace_wood_dr_exported_energy",
+   "new": "sensor.roof_solar_exported_energy"
+  },
+  {
+   "old": "sensor.lace_wood_dr_storage_level",
+   "new": "sensor.roof_solar_storage_level"
+  },
+  {
+   "old": "sensor.smartthings_outletv4_rssi",
+   "new": "sensor.bathroom_bathroom_trash_can_rssi"
+  },
+  {
+   "old": "sensor.smartthings_outletv4_lqi",
+   "new": "sensor.bathroom_bathroom_trash_can_lqi"
+  },
+  {
+   "old": "sensor.bathroom_trash_can_ac_frequency",
+   "new": "sensor.bathroom_bathroom_trash_can_ac_frequency"
+  },
+  {
+   "old": "sensor.bathroom_trash_can_apparent_power",
+   "new": "sensor.bathroom_bathroom_trash_can_apparent_power"
+  },
+  {
+   "old": "binary_sensor.bathroom_trash_can_binary_input",
+   "new": "binary_sensor.bathroom_bathroom_trash_can_binary_input"
+  },
+  {
+   "old": "sensor.bathroom_trash_can_current",
+   "new": "sensor.bathroom_bathroom_trash_can_current"
+  },
+  {
+   "old": "update.bathroom_trash_can_firmware",
+   "new": "update.bathroom_bathroom_trash_can_firmware"
+  },
+  {
+   "old": "button.bathroom_trash_can_identify",
+   "new": "button.bathroom_bathroom_trash_can_identify"
+  },
+  {
+   "old": "sensor.bathroom_trash_can_power",
+   "new": "sensor.bathroom_bathroom_trash_can_power"
+  },
+  {
+   "old": "sensor.bathroom_trash_can_power_factor",
+   "new": "sensor.bathroom_bathroom_trash_can_power_factor"
+  },
+  {
+   "old": "switch.bathroom_trash_can_switch",
+   "new": "switch.bathroom_bathroom_trash_can_switch"
+  },
+  {
+   "old": "sensor.bathroom_trash_can_voltage",
+   "new": "sensor.bathroom_bathroom_trash_can_voltage"
+  },
+  {
+   "old": "button.shitter_2_reset",
+   "new": "button.laundry_room_shitter_2_reset"
+  },
+  {
+   "old": "button.shitter_3_reset",
+   "new": "button.laundry_room_shitter_3_reset"
+  },
+  {
+   "old": "button.shitter_1_reset",
+   "new": "button.laundry_room_shitter_1_reset"
+  },
+  {
+   "old": "sensor.cnmf632c_634c_uptime",
+   "new": "sensor.upstairs_hallway_cnmf632c_634c_uptime"
+  },
+  {
+   "old": "sensor.cnmf632c_634c_canon_cartridge_045_black_toner",
+   "new": "sensor.upstairs_hallway_cnmf632c_634c_canon_cartridge_045_black_toner"
+  },
+  {
+   "old": "sensor.cnmf632c_634c_canon_cartridge_045_cyan_toner",
+   "new": "sensor.upstairs_hallway_cnmf632c_634c_canon_cartridge_045_cyan_toner"
+  },
+  {
+   "old": "sensor.cnmf632c_634c_canon_cartridge_045_magenta_to",
+   "new": "sensor.upstairs_hallway_cnmf632c_634c_canon_cartridge_045_magenta_to"
+  },
+  {
+   "old": "sensor.cnmf632c_634c_canon_cartridge_045_yellow_ton",
+   "new": "sensor.upstairs_hallway_cnmf632c_634c_canon_cartridge_045_yellow_ton"
+  },
+  {
+   "old": "sensor.cnmf632c_634c",
+   "new": "sensor.upstairs_hallway_cnmf632c_634c"
+  },
+  {
+   "old": "binary_sensor.front_door_baby_cry_detected",
+   "new": "binary_sensor.porch_front_door_baby_cry_detected"
+  },
+  {
+   "old": "binary_sensor.front_door_speaking_detected",
+   "new": "binary_sensor.porch_front_door_speaking_detected"
+  },
+  {
+   "old": "switch.front_door_detections_baby_cry",
+   "new": "switch.porch_front_door_baby_cry_detection"
+  },
+  {
+   "old": "switch.front_door_detections_speaking",
+   "new": "switch.porch_front_door_speaking_detection"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_rssi_4",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_1_rssi"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_lqi_4",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_1_lqi"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_rssi_9",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_3_rssi"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_lqi_9",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_3_lqi"
+  },
+  {
+   "old": "update.basement_bathroom_bulb_1_firmware_4",
+   "new": "update.basement_bathroom_basement_bathroom_bulb_1_firmware"
+  },
+  {
+   "old": "button.basement_bathroom_bulb_1_identify_4",
+   "new": "button.basement_bathroom_basement_bathroom_bulb_1_identify"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_1_instantaneous_demand_4",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_1_instantaneous_demand"
+  },
+  {
+   "old": "light.basement_bathroom_bulb_1_light_4",
+   "new": "light.basement_bathroom_basement_bathroom_bulb_1_light"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_1_summation_delivered_4",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_1_summation_delivered"
+  },
+  {
+   "old": "update.basement_bathroom_bulb_3_firmware_5",
+   "new": "update.basement_bathroom_basement_bathroom_bulb_3_firmware"
+  },
+  {
+   "old": "button.basement_bathroom_bulb_3_identify_5",
+   "new": "button.basement_bathroom_basement_bathroom_bulb_3_identify"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_3_instantaneous_demand_5",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_3_instantaneous_demand"
+  },
+  {
+   "old": "light.basement_bathroom_bulb_3_light_5",
+   "new": "light.basement_bathroom_basement_bathroom_bulb_3_light"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_3_summation_delivered_5",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_3_summation_delivered"
+  },
+  {
+   "old": "binary_sensor.lace_wood_drive_connectivity",
+   "new": "binary_sensor.outside_rachio_sprinker_system_connectivity"
+  },
+  {
+   "old": "binary_sensor.lace_wood_drive_rain",
+   "new": "binary_sensor.outside_rachio_sprinker_system_rain"
+  },
+  {
+   "old": "switch.lace_wood_drive_standby",
+   "new": "switch.outside_rachio_sprinker_system_standby"
+  },
+  {
+   "old": "switch.lace_wood_drive_rain_delay",
+   "new": "switch.outside_rachio_sprinker_system_rain_delay"
+  },
+  {
+   "old": "switch.garden_box_2_potatoes_zucchini",
+   "new": "switch.outside_rachio_sprinker_system_garden_box_2_potatoes_zucchini"
+  },
+  {
+   "old": "switch.trees",
+   "new": "switch.outside_rachio_sprinker_system_trees"
+  },
+  {
+   "old": "switch.play_area_back_fence_corner",
+   "new": "switch.outside_rachio_sprinker_system_play_area_back_fence_corner"
+  },
+  {
+   "old": "switch.front_yard",
+   "new": "switch.outside_rachio_sprinker_system_front_yard"
+  },
+  {
+   "old": "switch.front_flower_bed",
+   "new": "switch.outside_rachio_sprinker_system_flower_bed_and_garden_bins"
+  },
+  {
+   "old": "switch.back_house_north_corner_12",
+   "new": "switch.outside_rachio_sprinker_system_back_house_north_corner_12"
+  },
+  {
+   "old": "switch.patio_east",
+   "new": "switch.outside_rachio_sprinker_system_patio_east"
+  },
+  {
+   "old": "switch.back_fence_northwest",
+   "new": "switch.outside_rachio_sprinker_system_back_fence_northwest"
+  },
+  {
+   "old": "switch.garden_box_1_corn_pumpkin",
+   "new": "switch.outside_rachio_sprinker_system_garden_box_1_corn_pumpkin"
+  },
+  {
+   "old": "switch.garden_box_3_tomatoes",
+   "new": "switch.outside_rachio_sprinker_system_garden_box_3_tomatoes"
+  },
+  {
+   "old": "switch.center_play_area",
+   "new": "switch.outside_rachio_sprinker_system_center_play_area"
+  },
+  {
+   "old": "switch.back_fence_center",
+   "new": "switch.outside_rachio_sprinker_system_back_fence_center"
+  },
+  {
+   "old": "switch.southeast_fence",
+   "new": "switch.outside_rachio_sprinker_system_southeast_fence"
+  },
+  {
+   "old": "switch.patio_corner",
+   "new": "switch.outside_rachio_sprinker_system_patio_corner"
+  },
+  {
+   "old": "switch.garden_master_control",
+   "new": "switch.outside_rachio_sprinker_system_garden_master_control"
+  },
+  {
+   "old": "switch.sunroom_13",
+   "new": "switch.outside_rachio_sprinker_system_sunroom_13"
+  },
+  {
+   "old": "switch.garden_daily_schedule",
+   "new": "switch.outside_rachio_sprinker_system_garden_daily_schedule"
+  },
+  {
+   "old": "switch.trees_schedule",
+   "new": "switch.outside_rachio_sprinker_system_trees_schedule"
+  },
+  {
+   "old": "switch.yard_schedule",
+   "new": "switch.outside_rachio_sprinker_system_yard_schedule"
+  },
+  {
+   "old": "switch.garden_schedule_hourly_watering_schedule",
+   "new": "switch.outside_rachio_sprinker_system_garden_schedule_hourly_watering_schedule"
+  },
+  {
+   "old": "light.jellyfish_house",
+   "new": "light.roof_jellyfish_house"
+  },
+  {
+   "old": "sensor.winter_weight",
+   "new": "sensor.laundry_room_winter_weight"
+  },
+  {
+   "old": "sensor.stormy_bleu_weight",
+   "new": "sensor.laundry_room_stormy_bleu_weight"
+  },
+  {
+   "old": "sensor.maximus_weight",
+   "new": "sensor.laundry_room_maximus_weight"
+  },
+  {
+   "old": "sensor.berlioz_binx_weight",
+   "new": "sensor.laundry_room_berlioz_binx_weight"
+  },
+  {
+   "old": "sensor.bruno_salem_weight",
+   "new": "sensor.laundry_room_bruno_salem_weight"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_rssi_5",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_4_rssi"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_lqi_5",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_4_lqi"
+  },
+  {
+   "old": "light.basement_bathroom_bulb_4",
+   "new": "light.basement_bathroom_basement_bathroom_bulb_4"
+  },
+  {
+   "old": "update.basement_bathroom_bulb_4_firmware_4",
+   "new": "update.basement_bathroom_basement_bathroom_bulb_4_firmware"
+  },
+  {
+   "old": "button.basement_bathroom_bulb_4_identify_4",
+   "new": "button.basement_bathroom_basement_bathroom_bulb_4_identify"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_4_instantaneous_demand_4",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_4_instantaneous_demand"
+  },
+  {
+   "old": "sensor.basement_bathroom_bulb_4_summation_delivered_4",
+   "new": "sensor.basement_bathroom_basement_bathroom_bulb_4_summation_delivered"
+  },
+  {
+   "old": "switch.lawn_schedule",
+   "new": "switch.outside_rachio_sprinker_system_lawn_m_w_s_schedule"
+  },
+  {
+   "old": "binary_sensor.shitter_2_hopper_connected",
+   "new": "binary_sensor.laundry_room_shitter_2_hopper_connected"
+  },
+  {
+   "old": "binary_sensor.shitter_3_hopper_connected",
+   "new": "binary_sensor.laundry_room_shitter_3_hopper_connected"
+  },
+  {
+   "old": "binary_sensor.shitter_1_hopper_connected",
+   "new": "binary_sensor.laundry_room_shitter_1_hopper_connected"
+  },
+  {
+   "old": "select.shitter_2_globe_brightness",
+   "new": "select.laundry_room_shitter_2_globe_brightness"
+  },
+  {
+   "old": "select.shitter_2_globe_light",
+   "new": "select.laundry_room_shitter_2_globe_light"
+  },
+  {
+   "old": "select.shitter_3_globe_brightness",
+   "new": "select.laundry_room_shitter_3_globe_brightness"
+  },
+  {
+   "old": "select.shitter_3_globe_light",
+   "new": "select.laundry_room_shitter_3_globe_light"
+  },
+  {
+   "old": "select.shitter_1_globe_brightness",
+   "new": "select.laundry_room_shitter_1_globe_brightness"
+  },
+  {
+   "old": "select.shitter_1_globe_light",
+   "new": "select.laundry_room_shitter_1_globe_light"
+  },
+  {
+   "old": "sensor.shitter_2_total_cycles",
+   "new": "sensor.laundry_room_shitter_2_total_cycles"
+  },
+  {
+   "old": "sensor.shitter_2_hopper_status",
+   "new": "sensor.laundry_room_shitter_2_hopper_status"
+  },
+  {
+   "old": "sensor.shitter_3_total_cycles",
+   "new": "sensor.laundry_room_shitter_3_total_cycles"
+  },
+  {
+   "old": "sensor.shitter_3_hopper_status",
+   "new": "sensor.laundry_room_shitter_3_hopper_status"
+  },
+  {
+   "old": "sensor.shitter_1_total_cycles",
+   "new": "sensor.laundry_room_shitter_1_total_cycles"
+  },
+  {
+   "old": "sensor.shitter_1_hopper_status",
+   "new": "sensor.laundry_room_shitter_1_hopper_status"
+  },
+  {
+   "old": "sensor.winter_visits_today",
+   "new": "sensor.laundry_room_winter_visits_today"
+  },
+  {
+   "old": "sensor.stormy_bleu_visits_today",
+   "new": "sensor.laundry_room_stormy_bleu_visits_today"
+  },
+  {
+   "old": "sensor.maximus_visits_today",
+   "new": "sensor.laundry_room_maximus_visits_today"
+  },
+  {
+   "old": "sensor.berlioz_binx_visits_today",
+   "new": "sensor.laundry_room_berlioz_binx_visits_today"
+  },
+  {
+   "old": "sensor.bruno_salem_visits_today",
+   "new": "sensor.laundry_room_bruno_salem_visits_today"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_brian_sleep_score",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_sleep_score"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_brian_sleep_duration",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_sleep_duration"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_brian_heart_rate_average",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_heart_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_brian_respiratory_rate_average",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_respiratory_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_brian_heart_rate_variability",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_heart_rate_variability"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_briana_sleep_score",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_sleep_score"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_briana_sleep_duration",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_sleep_duration"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_briana_heart_rate_average",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_heart_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_briana_respiratory_rate_average",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_respiratory_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_brian_s_playpen_briana_heart_rate_variability",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_heart_rate_variability"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_sleep_score",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_sleep_score"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_sleep_duration",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_sleep_duration"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_heart_rate_average",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_heart_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_respiratory_rate_average",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_respiratory_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_heart_rate_variability",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_heart_rate_variability"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_madilynn_olivas_sleep_score",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_sleep_score"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_madilynn_olivas_sleep_duration",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_sleep_duration"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_madilynn_olivas_heart_rate_average",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_heart_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_madilynn_olivas_respiratory_rate_average",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_respiratory_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_madi_madilynn_olivas_heart_rate_variability",
+   "new": "sensor.madi_s_room_madi_sleepnumber_madi_madilynn_olivas_heart_rate_variability"
+  },
+  {
+   "old": "sensor.sleepnumber_marleigh_olivas_marleigh_olivas_sleep_score",
+   "new": "sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_sleep_score"
+  },
+  {
+   "old": "sensor.sleepnumber_marleigh_olivas_marleigh_olivas_sleep_duration",
+   "new": "sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_sleep_duration"
+  },
+  {
+   "old": "sensor.sleepnumber_marleigh_olivas_marleigh_olivas_heart_rate_average",
+   "new": "sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_heart_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_marleigh_olivas_marleigh_olivas_respiratory_rate_average",
+   "new": "sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_respiratory_rate_average"
+  },
+  {
+   "old": "sensor.sleepnumber_marleigh_olivas_marleigh_olivas_heart_rate_variability",
+   "new": "sensor.marleigh_s_room_marleigh_olivas_sleepnumber_marleigh_olivas_marleigh_olivas_heart_rate_variability"
+  },
+  {
+   "old": "button.office_bulb_2_identify",
+   "new": "button.craft_room_craft_room_light_2_identify"
+  },
+  {
+   "old": "light.office_bulb_2",
+   "new": "light.craft_room_craft_room_light_2"
+  },
+  {
+   "old": "number.office_bulb_2_on_off_transition_time",
+   "new": "number.craft_room_craft_room_light_2_on_off_transition_time"
+  },
+  {
+   "old": "number.office_bulb_2_on_level",
+   "new": "number.craft_room_craft_room_light_2_on_level"
+  },
+  {
+   "old": "number.office_bulb_2_on_transition_time",
+   "new": "number.craft_room_craft_room_light_2_on_transition_time"
+  },
+  {
+   "old": "number.office_bulb_2_off_transition_time",
+   "new": "number.craft_room_craft_room_light_2_off_transition_time"
+  },
+  {
+   "old": "number.office_bulb_2_default_move_rate",
+   "new": "number.craft_room_craft_room_light_2_default_move_rate"
+  },
+  {
+   "old": "update.office_bulb_2_firmware",
+   "new": "update.craft_room_craft_room_light_2_firmware"
+  },
+  {
+   "old": "button.office_bulb_1_identify",
+   "new": "button.craft_room_craft_room_light_1_identify"
+  },
+  {
+   "old": "light.office_bulb_1",
+   "new": "light.craft_room_craft_room_light_1"
+  },
+  {
+   "old": "update.office_bulb_1_firmware",
+   "new": "update.craft_room_craft_room_light_1_firmware"
+  },
+  {
+   "old": "sensor.craft_room_light_2_lqi",
+   "new": "sensor.craft_room_craft_room_light_2_lqi"
+  },
+  {
+   "old": "sensor.craft_room_light_2_rssi",
+   "new": "sensor.craft_room_craft_room_light_2_rssi"
+  },
+  {
+   "old": "number.craft_room_light_1_default_move_rate",
+   "new": "number.craft_room_craft_room_light_1_default_move_rate"
+  },
+  {
+   "old": "number.craft_room_light_1_off_transition_time",
+   "new": "number.craft_room_craft_room_light_1_off_transition_time"
+  },
+  {
+   "old": "number.craft_room_light_1_on_level",
+   "new": "number.craft_room_craft_room_light_1_on_level"
+  },
+  {
+   "old": "number.craft_room_light_1_on_transition_time",
+   "new": "number.craft_room_craft_room_light_1_on_transition_time"
+  },
+  {
+   "old": "number.craft_room_light_1_on_off_transition_time",
+   "new": "number.craft_room_craft_room_light_1_on_off_transition_time"
+  },
+  {
+   "old": "sensor.craft_room_light_1_lqi",
+   "new": "sensor.craft_room_craft_room_light_1_lqi"
+  },
+  {
+   "old": "sensor.craft_room_light_1_rssi",
+   "new": "sensor.craft_room_craft_room_light_1_rssi"
+  },
+  {
+   "old": "light.craft_room_light_3",
+   "new": "light.craft_room_craft_room_light_3"
+  },
+  {
+   "old": "number.craft_room_bulb_3_default_move_rate",
+   "new": "number.craft_room_craft_room_light_3_default_move_rate"
+  },
+  {
+   "old": "update.craft_room_bulb_3_firmware",
+   "new": "update.craft_room_craft_room_light_3_firmware"
+  },
+  {
+   "old": "button.craft_room_bulb_3_identify",
+   "new": "button.craft_room_craft_room_light_3_identify"
+  },
+  {
+   "old": "number.craft_room_bulb_3_off_transition_time",
+   "new": "number.craft_room_craft_room_light_3_off_transition_time"
+  },
+  {
+   "old": "number.craft_room_bulb_3_on_level",
+   "new": "number.craft_room_craft_room_light_3_on_level"
+  },
+  {
+   "old": "number.craft_room_bulb_3_on_transition_time",
+   "new": "number.craft_room_craft_room_light_3_on_transition_time"
+  },
+  {
+   "old": "number.craft_room_bulb_3_on_off_transition_time",
+   "new": "number.craft_room_craft_room_light_3_on_off_transition_time"
+  },
+  {
+   "old": "sensor.craft_room_light_3_lqi",
+   "new": "sensor.craft_room_craft_room_light_3_lqi"
+  },
+  {
+   "old": "sensor.craft_room_light_3_rssi",
+   "new": "sensor.craft_room_craft_room_light_3_rssi"
+  },
+  {
+   "old": "light.craft_room_light_4",
+   "new": "light.craft_room_craft_room_light_4"
+  },
+  {
+   "old": "number.craft_room_bulb_4_default_move_rate",
+   "new": "number.craft_room_craft_room_light_4_default_move_rate"
+  },
+  {
+   "old": "update.craft_room_bulb_4_firmware",
+   "new": "update.craft_room_craft_room_light_4_firmware"
+  },
+  {
+   "old": "button.craft_room_bulb_4_identify",
+   "new": "button.craft_room_craft_room_light_4_identify"
+  },
+  {
+   "old": "number.craft_room_bulb_4_off_transition_time",
+   "new": "number.craft_room_craft_room_light_4_off_transition_time"
+  },
+  {
+   "old": "number.craft_room_bulb_4_on_level",
+   "new": "number.craft_room_craft_room_light_4_on_level"
+  },
+  {
+   "old": "number.craft_room_bulb_4_on_transition_time",
+   "new": "number.craft_room_craft_room_light_4_on_transition_time"
+  },
+  {
+   "old": "number.craft_room_bulb_4_on_off_transition_time",
+   "new": "number.craft_room_craft_room_light_4_on_off_transition_time"
+  },
+  {
+   "old": "sensor.craft_room_light_4_lqi",
+   "new": "sensor.craft_room_craft_room_light_4_lqi"
+  },
+  {
+   "old": "sensor.craft_room_light_4_rssi",
+   "new": "sensor.craft_room_craft_room_light_4_rssi"
+  },
+  {
+   "old": "media_player.ls03d0310",
+   "new": "media_player.primary_room_jane_google_cast"
+  },
+  {
+   "old": "media_player.jane_3",
+   "new": "media_player.primary_room_jane_2"
+  },
+  {
+   "old": "remote.jane_2",
+   "new": "remote.primary_room_jane_2"
+  },
+  {
+   "old": "switch.lawn_schedule_2",
+   "new": "switch.outside_rachio_sprinker_system_lawn_schedule"
+  },
+  {
+   "old": "camera.pastor_s_room_live_view",
+   "new": "camera.pretty_room_pastor_s_room_live_view"
+  },
+  {
+   "old": "camera.master_closet_camera_live_view",
+   "new": "camera.primary_closet_master_closet_camera_live_view"
+  },
+  {
+   "old": "camera.master_room_camera_live_view",
+   "new": "camera.primary_room_master_room_camera_live_view"
+  },
+  {
+   "old": "camera.theater_live_view",
+   "new": "camera.theater_room_theater_camera_live_view"
+  },
+  {
+   "old": "camera.garden_live_view",
+   "new": "camera.garden_garden_live_view"
+  },
+  {
+   "old": "camera.driveway_live_view",
+   "new": "camera.driveway_driveway_live_view"
+  },
+  {
+   "old": "camera.rv_pad_live_view",
+   "new": "camera.rv_pad_rv_pad_live_view"
+  },
+  {
+   "old": "camera.garage_north_live_view",
+   "new": "camera.garage_garage_north_live_view"
+  },
+  {
+   "old": "camera.garage_southside_live_view",
+   "new": "camera.garage_garage_southside_live_view"
+  },
+  {
+   "old": "camera.front_live_view",
+   "new": "camera.outside_front_live_view"
+  },
+  {
+   "old": "camera.loft_camera_live_view",
+   "new": "camera.loft_loft_camera_live_view"
+  },
+  {
+   "old": "camera.living_room_live_view",
+   "new": "camera.family_room_living_room_live_view"
+  },
+  {
+   "old": "camera.pastor_s_room_last_recording",
+   "new": "camera.pretty_room_pastor_s_room_last_recording"
+  },
+  {
+   "old": "camera.master_closet_camera_last_recording",
+   "new": "camera.primary_closet_master_closet_camera_last_recording"
+  },
+  {
+   "old": "camera.master_room_camera_last_recording",
+   "new": "camera.primary_room_master_room_camera_last_recording"
+  },
+  {
+   "old": "camera.theater_last_recording",
+   "new": "camera.theater_room_theater_camera_last_recording"
+  },
+  {
+   "old": "camera.garden_last_recording",
+   "new": "camera.garden_garden_last_recording"
+  },
+  {
+   "old": "camera.driveway_last_recording",
+   "new": "camera.driveway_driveway_last_recording"
+  },
+  {
+   "old": "camera.rv_pad_last_recording",
+   "new": "camera.rv_pad_rv_pad_last_recording"
+  },
+  {
+   "old": "camera.garage_north_last_recording",
+   "new": "camera.garage_garage_north_last_recording"
+  },
+  {
+   "old": "camera.garage_southside_last_recording",
+   "new": "camera.garage_garage_southside_last_recording"
+  },
+  {
+   "old": "camera.front_last_recording",
+   "new": "camera.outside_front_last_recording"
+  },
+  {
+   "old": "camera.loft_camera_last_recording",
+   "new": "camera.loft_loft_camera_last_recording"
+  },
+  {
+   "old": "camera.living_room_last_recording",
+   "new": "camera.family_room_living_room_last_recording"
+  },
+  {
+   "old": "event.pastor_s_room_motion",
+   "new": "event.pretty_room_pastor_s_room_motion"
+  },
+  {
+   "old": "event.master_closet_camera_motion",
+   "new": "event.primary_closet_master_closet_camera_motion"
+  },
+  {
+   "old": "event.master_room_camera_motion",
+   "new": "event.primary_room_master_room_camera_motion"
+  },
+  {
+   "old": "event.theater_motion",
+   "new": "event.theater_room_theater_camera_motion"
+  },
+  {
+   "old": "event.garden_motion",
+   "new": "event.garden_garden_motion"
+  },
+  {
+   "old": "event.driveway_motion",
+   "new": "event.driveway_driveway_motion"
+  },
+  {
+   "old": "event.rv_pad_motion",
+   "new": "event.rv_pad_rv_pad_motion"
+  },
+  {
+   "old": "event.garage_north_motion",
+   "new": "event.garage_garage_north_motion"
+  },
+  {
+   "old": "event.garage_southside_motion",
+   "new": "event.garage_garage_southside_motion"
+  },
+  {
+   "old": "event.front_motion",
+   "new": "event.outside_front_motion"
+  },
+  {
+   "old": "event.loft_camera_motion",
+   "new": "event.loft_loft_camera_motion"
+  },
+  {
+   "old": "event.living_room_motion",
+   "new": "event.family_room_living_room_motion"
+  },
+  {
+   "old": "light.rv_pad_light",
+   "new": "light.rv_pad_rv_pad_light"
+  },
+  {
+   "old": "number.pastor_s_room_volume",
+   "new": "number.pretty_room_pastor_s_room_volume"
+  },
+  {
+   "old": "number.master_closet_camera_volume",
+   "new": "number.primary_closet_master_closet_camera_volume"
+  },
+  {
+   "old": "number.master_room_camera_volume",
+   "new": "number.primary_room_master_room_camera_volume"
+  },
+  {
+   "old": "number.theater_volume",
+   "new": "number.theater_room_theater_camera_volume"
+  },
+  {
+   "old": "number.garden_volume",
+   "new": "number.garden_garden_volume"
+  },
+  {
+   "old": "number.driveway_volume",
+   "new": "number.driveway_driveway_volume"
+  },
+  {
+   "old": "number.rv_pad_volume",
+   "new": "number.rv_pad_rv_pad_volume"
+  },
+  {
+   "old": "number.garage_north_volume",
+   "new": "number.garage_garage_north_volume"
+  },
+  {
+   "old": "number.garage_southside_volume",
+   "new": "number.garage_garage_southside_volume"
+  },
+  {
+   "old": "number.front_volume",
+   "new": "number.outside_front_volume"
+  },
+  {
+   "old": "number.loft_camera_volume",
+   "new": "number.loft_loft_camera_volume"
+  },
+  {
+   "old": "number.living_room_volume",
+   "new": "number.family_room_living_room_volume"
+  },
+  {
+   "old": "sensor.pastor_s_room_battery",
+   "new": "sensor.pretty_room_pastor_s_room_battery"
+  },
+  {
+   "old": "sensor.master_closet_camera_battery",
+   "new": "sensor.primary_closet_master_closet_camera_battery"
+  },
+  {
+   "old": "sensor.master_room_camera_battery",
+   "new": "sensor.primary_room_master_room_camera_battery"
+  },
+  {
+   "old": "sensor.theater_battery",
+   "new": "sensor.theater_room_theater_camera_battery"
+  },
+  {
+   "old": "sensor.garden_battery",
+   "new": "sensor.garden_garden_battery"
+  },
+  {
+   "old": "sensor.driveway_battery",
+   "new": "sensor.driveway_driveway_battery"
+  },
+  {
+   "old": "sensor.rv_pad_battery",
+   "new": "sensor.rv_pad_rv_pad_battery"
+  },
+  {
+   "old": "sensor.garage_north_battery",
+   "new": "sensor.garage_garage_north_battery"
+  },
+  {
+   "old": "sensor.garage_southside_battery",
+   "new": "sensor.garage_garage_southside_battery"
+  },
+  {
+   "old": "sensor.front_battery",
+   "new": "sensor.outside_front_battery"
+  },
+  {
+   "old": "sensor.loft_camera_battery",
+   "new": "sensor.loft_loft_camera_battery"
+  },
+  {
+   "old": "sensor.living_room_battery",
+   "new": "sensor.family_room_living_room_battery"
+  },
+  {
+   "old": "sensor.pastor_s_room_last_activity",
+   "new": "sensor.pretty_room_pastor_s_room_last_activity"
+  },
+  {
+   "old": "sensor.master_closet_camera_last_activity",
+   "new": "sensor.primary_closet_master_closet_camera_last_activity"
+  },
+  {
+   "old": "sensor.master_room_camera_last_activity",
+   "new": "sensor.primary_room_master_room_camera_last_activity"
+  },
+  {
+   "old": "sensor.theater_last_activity",
+   "new": "sensor.theater_room_theater_camera_last_activity"
+  },
+  {
+   "old": "sensor.garden_last_activity",
+   "new": "sensor.garden_garden_last_activity"
+  },
+  {
+   "old": "sensor.driveway_last_activity",
+   "new": "sensor.driveway_driveway_last_activity"
+  },
+  {
+   "old": "sensor.rv_pad_last_activity",
+   "new": "sensor.rv_pad_rv_pad_last_activity"
+  },
+  {
+   "old": "sensor.garage_north_last_activity",
+   "new": "sensor.garage_garage_north_last_activity"
+  },
+  {
+   "old": "sensor.garage_southside_last_activity",
+   "new": "sensor.garage_garage_southside_last_activity"
+  },
+  {
+   "old": "sensor.front_last_activity",
+   "new": "sensor.outside_front_last_activity"
+  },
+  {
+   "old": "sensor.loft_camera_last_activity",
+   "new": "sensor.loft_loft_camera_last_activity"
+  },
+  {
+   "old": "sensor.living_room_last_activity",
+   "new": "sensor.family_room_living_room_last_activity"
+  },
+  {
+   "old": "sensor.pastor_s_room_last_recording",
+   "new": "sensor.pretty_room_pastor_s_room_last_recording"
+  },
+  {
+   "old": "sensor.master_closet_camera_last_recording",
+   "new": "sensor.primary_closet_master_closet_camera_last_recording"
+  },
+  {
+   "old": "sensor.master_room_camera_last_recording",
+   "new": "sensor.primary_room_master_room_camera_last_recording"
+  },
+  {
+   "old": "sensor.theater_last_recording",
+   "new": "sensor.theater_room_theater_camera_last_recording"
+  },
+  {
+   "old": "sensor.garden_last_recording",
+   "new": "sensor.garden_garden_last_recording"
+  },
+  {
+   "old": "sensor.driveway_last_recording",
+   "new": "sensor.driveway_driveway_last_recording"
+  },
+  {
+   "old": "sensor.rv_pad_last_recording",
+   "new": "sensor.rv_pad_rv_pad_last_recording"
+  },
+  {
+   "old": "sensor.garage_north_last_recording",
+   "new": "sensor.garage_garage_north_last_recording"
+  },
+  {
+   "old": "sensor.garage_southside_last_recording",
+   "new": "sensor.garage_garage_southside_last_recording"
+  },
+  {
+   "old": "sensor.front_last_recording",
+   "new": "sensor.outside_front_last_recording"
+  },
+  {
+   "old": "sensor.loft_camera_last_recording",
+   "new": "sensor.loft_loft_camera_last_recording"
+  },
+  {
+   "old": "sensor.living_room_last_recording",
+   "new": "sensor.family_room_living_room_last_recording"
+  },
+  {
+   "old": "sensor.pastor_s_room_wi_fi_signal_category",
+   "new": "sensor.pretty_room_pastor_s_room_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.master_closet_camera_wi_fi_signal_category",
+   "new": "sensor.primary_closet_master_closet_camera_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.master_room_camera_wi_fi_signal_category",
+   "new": "sensor.primary_room_master_room_camera_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.theater_wi_fi_signal_category",
+   "new": "sensor.theater_room_theater_camera_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.garden_wi_fi_signal_category",
+   "new": "sensor.garden_garden_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.driveway_wi_fi_signal_category",
+   "new": "sensor.driveway_driveway_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.rv_pad_wi_fi_signal_category",
+   "new": "sensor.rv_pad_rv_pad_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.garage_north_wi_fi_signal_category",
+   "new": "sensor.garage_garage_north_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.garage_southside_wi_fi_signal_category",
+   "new": "sensor.garage_garage_southside_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.front_wi_fi_signal_category",
+   "new": "sensor.outside_front_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.loft_camera_wi_fi_signal_category",
+   "new": "sensor.loft_loft_camera_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.living_room_wi_fi_signal_category",
+   "new": "sensor.family_room_living_room_wi_fi_signal_category"
+  },
+  {
+   "old": "sensor.pastor_s_room_signal_strength",
+   "new": "sensor.pretty_room_pastor_s_room_signal_strength"
+  },
+  {
+   "old": "sensor.master_closet_camera_signal_strength",
+   "new": "sensor.primary_closet_master_closet_camera_signal_strength"
+  },
+  {
+   "old": "sensor.master_room_camera_signal_strength",
+   "new": "sensor.primary_room_master_room_camera_signal_strength"
+  },
+  {
+   "old": "sensor.theater_signal_strength",
+   "new": "sensor.theater_room_theater_camera_signal_strength"
+  },
+  {
+   "old": "sensor.garden_signal_strength",
+   "new": "sensor.garden_garden_signal_strength"
+  },
+  {
+   "old": "sensor.driveway_signal_strength",
+   "new": "sensor.driveway_driveway_signal_strength"
+  },
+  {
+   "old": "sensor.rv_pad_signal_strength",
+   "new": "sensor.rv_pad_rv_pad_signal_strength"
+  },
+  {
+   "old": "sensor.garage_north_signal_strength",
+   "new": "sensor.garage_garage_north_signal_strength"
+  },
+  {
+   "old": "sensor.garage_southside_signal_strength",
+   "new": "sensor.garage_garage_southside_signal_strength"
+  },
+  {
+   "old": "sensor.front_signal_strength",
+   "new": "sensor.outside_front_signal_strength"
+  },
+  {
+   "old": "sensor.loft_camera_signal_strength",
+   "new": "sensor.loft_loft_camera_signal_strength"
+  },
+  {
+   "old": "sensor.living_room_signal_strength",
+   "new": "sensor.family_room_living_room_signal_strength"
+  },
+  {
+   "old": "siren.pastor_s_room_siren",
+   "new": "siren.pretty_room_pastor_s_room_siren"
+  },
+  {
+   "old": "siren.master_closet_camera_siren",
+   "new": "siren.primary_closet_master_closet_camera_siren"
+  },
+  {
+   "old": "siren.master_room_camera_siren",
+   "new": "siren.primary_room_master_room_camera_siren"
+  },
+  {
+   "old": "siren.theater_siren",
+   "new": "siren.theater_room_theater_camera_siren"
+  },
+  {
+   "old": "siren.garden_siren",
+   "new": "siren.garden_garden_siren"
+  },
+  {
+   "old": "siren.driveway_siren",
+   "new": "siren.driveway_driveway_siren"
+  },
+  {
+   "old": "siren.rv_pad_siren",
+   "new": "siren.rv_pad_rv_pad_siren"
+  },
+  {
+   "old": "siren.garage_north_siren",
+   "new": "siren.garage_garage_north_siren"
+  },
+  {
+   "old": "siren.garage_southside_siren",
+   "new": "siren.garage_garage_southside_siren"
+  },
+  {
+   "old": "siren.front_siren",
+   "new": "siren.outside_front_siren"
+  },
+  {
+   "old": "siren.loft_camera_siren",
+   "new": "siren.loft_loft_camera_siren"
+  },
+  {
+   "old": "siren.living_room_siren",
+   "new": "siren.family_room_living_room_siren"
+  },
+  {
+   "old": "switch.pastor_s_room_motion_detection",
+   "new": "switch.pretty_room_pastor_s_room_motion_detection"
+  },
+  {
+   "old": "switch.master_closet_camera_motion_detection",
+   "new": "switch.primary_closet_master_closet_camera_motion_detection"
+  },
+  {
+   "old": "switch.master_room_camera_motion_detection",
+   "new": "switch.primary_room_master_room_camera_motion_detection"
+  },
+  {
+   "old": "switch.theater_motion_detection",
+   "new": "switch.theater_room_theater_camera_motion_detection"
+  },
+  {
+   "old": "switch.garden_motion_detection",
+   "new": "switch.garden_garden_motion_detection"
+  },
+  {
+   "old": "switch.driveway_motion_detection",
+   "new": "switch.driveway_driveway_motion_detection"
+  },
+  {
+   "old": "switch.rv_pad_motion_detection",
+   "new": "switch.rv_pad_rv_pad_motion_detection"
+  },
+  {
+   "old": "switch.garage_north_motion_detection",
+   "new": "switch.garage_garage_north_motion_detection"
+  },
+  {
+   "old": "switch.garage_southside_motion_detection",
+   "new": "switch.garage_garage_southside_motion_detection"
+  },
+  {
+   "old": "switch.front_motion_detection",
+   "new": "switch.outside_front_motion_detection"
+  },
+  {
+   "old": "switch.loft_camera_motion_detection",
+   "new": "switch.loft_loft_camera_motion_detection"
+  },
+  {
+   "old": "switch.living_room_motion_detection",
+   "new": "switch.family_room_living_room_motion_detection"
+  },
+  {
+   "old": "binary_sensor.system_monitor_charging",
+   "new": "binary_sensor.utility_room_system_monitor_charging"
+  },
+  {
+   "old": "sensor.system_monitor_disk_free_ssl",
+   "new": "sensor.utility_room_system_monitor_disk_free_ssl"
+  },
+  {
+   "old": "sensor.system_monitor_disk_free_config",
+   "new": "sensor.utility_room_system_monitor_disk_free_config"
+  },
+  {
+   "old": "sensor.system_monitor_disk_free_media",
+   "new": "sensor.utility_room_system_monitor_disk_free_media"
+  },
+  {
+   "old": "sensor.system_monitor_disk_free",
+   "new": "sensor.utility_room_system_monitor_disk_free"
+  },
+  {
+   "old": "sensor.system_monitor_disk_free_share",
+   "new": "sensor.utility_room_system_monitor_disk_free_share"
+  },
+  {
+   "old": "sensor.system_monitor_disk_free_run_audio",
+   "new": "sensor.utility_room_system_monitor_disk_free_run_audio"
+  },
+  {
+   "old": "sensor.system_monitor_disk_use_ssl",
+   "new": "sensor.utility_room_system_monitor_disk_use_ssl"
+  },
+  {
+   "old": "sensor.system_monitor_disk_use_config",
+   "new": "sensor.utility_room_system_monitor_disk_use_config"
+  },
+  {
+   "old": "sensor.system_monitor_disk_use_media",
+   "new": "sensor.utility_room_system_monitor_disk_use_media"
+  },
+  {
+   "old": "sensor.system_monitor_disk_use",
+   "new": "sensor.utility_room_system_monitor_disk_use"
+  },
+  {
+   "old": "sensor.system_monitor_disk_use_share",
+   "new": "sensor.utility_room_system_monitor_disk_use_share"
+  },
+  {
+   "old": "sensor.system_monitor_disk_use_run_audio",
+   "new": "sensor.utility_room_system_monitor_disk_use_run_audio"
+  },
+  {
+   "old": "sensor.system_monitor_disk_usage_ssl",
+   "new": "sensor.utility_room_system_monitor_disk_usage_ssl"
+  },
+  {
+   "old": "sensor.system_monitor_disk_usage_config",
+   "new": "sensor.utility_room_system_monitor_disk_usage_config"
+  },
+  {
+   "old": "sensor.system_monitor_disk_usage_media",
+   "new": "sensor.utility_room_system_monitor_disk_usage_media"
+  },
+  {
+   "old": "sensor.system_monitor_disk_usage",
+   "new": "sensor.utility_room_system_monitor_disk_usage"
+  },
+  {
+   "old": "sensor.system_monitor_disk_usage_share",
+   "new": "sensor.utility_room_system_monitor_disk_usage_share"
+  },
+  {
+   "old": "sensor.system_monitor_disk_usage_run_audio",
+   "new": "sensor.utility_room_system_monitor_disk_usage_run_audio"
+  },
+  {
+   "old": "sensor.system_monitor_ipv4_address_hassio",
+   "new": "sensor.utility_room_system_monitor_ipv4_address_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_ipv4_address_docker0",
+   "new": "sensor.utility_room_system_monitor_ipv4_address_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_ipv4_address_wlan0",
+   "new": "sensor.utility_room_system_monitor_ipv4_address_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_ipv4_address_lo",
+   "new": "sensor.utility_room_system_monitor_ipv4_address_lo"
+  },
+  {
+   "old": "sensor.system_monitor_ipv4_address_end0",
+   "new": "sensor.utility_room_system_monitor_ipv4_address_end0"
+  },
+  {
+   "old": "sensor.system_monitor_ipv6_address_hassio",
+   "new": "sensor.utility_room_system_monitor_ipv6_address_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_ipv6_address_docker0",
+   "new": "sensor.utility_room_system_monitor_ipv6_address_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_ipv6_address_wlan0",
+   "new": "sensor.utility_room_system_monitor_ipv6_address_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_ipv6_address_lo",
+   "new": "sensor.utility_room_system_monitor_ipv6_address_lo"
+  },
+  {
+   "old": "sensor.system_monitor_ipv6_address_end0",
+   "new": "sensor.utility_room_system_monitor_ipv6_address_end0"
+  },
+  {
+   "old": "sensor.system_monitor_uptime",
+   "new": "sensor.utility_room_system_monitor_uptime"
+  },
+  {
+   "old": "sensor.system_monitor_load_1_min",
+   "new": "sensor.utility_room_system_monitor_load_1_min"
+  },
+  {
+   "old": "sensor.system_monitor_load_5_min",
+   "new": "sensor.utility_room_system_monitor_load_5_min"
+  },
+  {
+   "old": "sensor.system_monitor_load_15_min",
+   "new": "sensor.utility_room_system_monitor_load_15_min"
+  },
+  {
+   "old": "sensor.system_monitor_memory_free",
+   "new": "sensor.utility_room_system_monitor_memory_free"
+  },
+  {
+   "old": "sensor.system_monitor_memory_use",
+   "new": "sensor.utility_room_system_monitor_memory_use"
+  },
+  {
+   "old": "sensor.system_monitor_memory_usage",
+   "new": "sensor.utility_room_system_monitor_memory_usage"
+  },
+  {
+   "old": "sensor.system_monitor_network_in_hassio",
+   "new": "sensor.utility_room_system_monitor_network_in_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_network_in_docker0",
+   "new": "sensor.utility_room_system_monitor_network_in_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_network_in_wlan0",
+   "new": "sensor.utility_room_system_monitor_network_in_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_network_in_lo",
+   "new": "sensor.utility_room_system_monitor_network_in_lo"
+  },
+  {
+   "old": "sensor.system_monitor_network_in_end0",
+   "new": "sensor.utility_room_system_monitor_network_in_end0"
+  },
+  {
+   "old": "sensor.system_monitor_network_out_hassio",
+   "new": "sensor.utility_room_system_monitor_network_out_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_network_out_docker0",
+   "new": "sensor.utility_room_system_monitor_network_out_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_network_out_wlan0",
+   "new": "sensor.utility_room_system_monitor_network_out_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_network_out_lo",
+   "new": "sensor.utility_room_system_monitor_network_out_lo"
+  },
+  {
+   "old": "sensor.system_monitor_network_out_end0",
+   "new": "sensor.utility_room_system_monitor_network_out_end0"
+  },
+  {
+   "old": "sensor.system_monitor_packets_in_hassio",
+   "new": "sensor.utility_room_system_monitor_packets_in_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_packets_in_docker0",
+   "new": "sensor.utility_room_system_monitor_packets_in_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_packets_in_wlan0",
+   "new": "sensor.utility_room_system_monitor_packets_in_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_packets_in_lo",
+   "new": "sensor.utility_room_system_monitor_packets_in_lo"
+  },
+  {
+   "old": "sensor.system_monitor_packets_in_end0",
+   "new": "sensor.utility_room_system_monitor_packets_in_end0"
+  },
+  {
+   "old": "sensor.system_monitor_packets_out_hassio",
+   "new": "sensor.utility_room_system_monitor_packets_out_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_packets_out_docker0",
+   "new": "sensor.utility_room_system_monitor_packets_out_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_packets_out_wlan0",
+   "new": "sensor.utility_room_system_monitor_packets_out_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_packets_out_lo",
+   "new": "sensor.utility_room_system_monitor_packets_out_lo"
+  },
+  {
+   "old": "sensor.system_monitor_packets_out_end0",
+   "new": "sensor.utility_room_system_monitor_packets_out_end0"
+  },
+  {
+   "old": "sensor.system_monitor_processor_use",
+   "new": "sensor.utility_room_system_monitor_processor_use"
+  },
+  {
+   "old": "sensor.system_monitor_processor_temperature",
+   "new": "sensor.utility_room_system_monitor_processor_temperature"
+  },
+  {
+   "old": "sensor.system_monitor_swap_free",
+   "new": "sensor.utility_room_system_monitor_swap_free"
+  },
+  {
+   "old": "sensor.system_monitor_swap_use",
+   "new": "sensor.utility_room_system_monitor_swap_use"
+  },
+  {
+   "old": "sensor.system_monitor_swap_usage",
+   "new": "sensor.utility_room_system_monitor_swap_usage"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_in_hassio",
+   "new": "sensor.utility_room_system_monitor_network_throughput_in_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_in_docker0",
+   "new": "sensor.utility_room_system_monitor_network_throughput_in_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_in_wlan0",
+   "new": "sensor.utility_room_system_monitor_network_throughput_in_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_in_lo",
+   "new": "sensor.utility_room_system_monitor_network_throughput_in_lo"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_in_end0",
+   "new": "sensor.utility_room_system_monitor_network_throughput_in_end0"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_out_hassio",
+   "new": "sensor.utility_room_system_monitor_network_throughput_out_hassio"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_out_docker0",
+   "new": "sensor.utility_room_system_monitor_network_throughput_out_docker0"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_out_wlan0",
+   "new": "sensor.utility_room_system_monitor_network_throughput_out_wlan0"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_out_lo",
+   "new": "sensor.utility_room_system_monitor_network_throughput_out_lo"
+  },
+  {
+   "old": "sensor.system_monitor_network_throughput_out_end0",
+   "new": "sensor.utility_room_system_monitor_network_throughput_out_end0"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_some_10s_average",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_some_10s_average"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_some_60s_average",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_some_60s_average"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_some_300s_average",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_some_300s_average"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_some_total",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_some_total"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_full_10s_average",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_full_10s_average"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_full_60s_average",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_full_60s_average"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_full_300s_average",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_full_300s_average"
+  },
+  {
+   "old": "sensor.system_monitor_memory_pressure_full_total",
+   "new": "sensor.utility_room_system_monitor_memory_pressure_full_total"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_some_10s_average",
+   "new": "sensor.utility_room_system_monitor_io_pressure_some_10s_average"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_some_60s_average",
+   "new": "sensor.utility_room_system_monitor_io_pressure_some_60s_average"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_some_300s_average",
+   "new": "sensor.utility_room_system_monitor_io_pressure_some_300s_average"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_some_total",
+   "new": "sensor.utility_room_system_monitor_io_pressure_some_total"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_full_10s_average",
+   "new": "sensor.utility_room_system_monitor_io_pressure_full_10s_average"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_full_60s_average",
+   "new": "sensor.utility_room_system_monitor_io_pressure_full_60s_average"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_full_300s_average",
+   "new": "sensor.utility_room_system_monitor_io_pressure_full_300s_average"
+  },
+  {
+   "old": "sensor.system_monitor_io_pressure_full_total",
+   "new": "sensor.utility_room_system_monitor_io_pressure_full_total"
+  },
+  {
+   "old": "sensor.system_monitor_cpu_pressure_some_10s_average",
+   "new": "sensor.utility_room_system_monitor_cpu_pressure_some_10s_average"
+  },
+  {
+   "old": "sensor.system_monitor_cpu_pressure_some_60s_average",
+   "new": "sensor.utility_room_system_monitor_cpu_pressure_some_60s_average"
+  },
+  {
+   "old": "sensor.system_monitor_cpu_pressure_some_300s_average",
+   "new": "sensor.utility_room_system_monitor_cpu_pressure_some_300s_average"
+  },
+  {
+   "old": "sensor.system_monitor_cpu_pressure_some_total",
+   "new": "sensor.utility_room_system_monitor_cpu_pressure_some_total"
+  },
+  {
+   "old": "light.sunroom_candle_1",
+   "new": "light.sunroom_sunroom_candle_1"
+  },
+  {
+   "old": "light.sunroom_candle_2",
+   "new": "light.sunroom_sunroom_candle_2"
+  },
+  {
+   "old": "light.sunroom_candle_3",
+   "new": "light.sunroom_sunroom_candle_3"
+  },
+  {
+   "old": "light.sunroom_candle_4",
+   "new": "light.sunroom_sunroom_candle_4"
+  },
+  {
+   "old": "light.mud_room_candle_2",
+   "new": "light.mud_room_mud_room_candle_2"
+  },
+  {
+   "old": "light.pantry_candle_1",
+   "new": "light.pantry_pantry_candle_1"
+  },
+  {
+   "old": "light.pantry_candle_2",
+   "new": "light.pantry_pantry_candle_2"
+  },
+  {
+   "old": "switch.kate",
+   "new": "switch.upstairs_hallway_kate"
+  },
+  {
+   "old": "switch.gazebo_fan",
+   "new": "switch.gazebo_gazebo_fan"
+  },
+  {
+   "old": "switch.master_room_plug_1",
+   "new": "switch.primary_room_master_room_plug_1"
+  },
+  {
+   "old": "sensor.basement_hallway_plug_1_wi_fi_rssi",
+   "new": "sensor.basement_hallway_basement_hallway_plug_1_wi_fi_rssi"
+  },
+  {
+   "old": "sensor.basement_hallway_plug_1_reboot_count",
+   "new": "sensor.basement_hallway_basement_hallway_plug_1_reboot_count"
+  },
+  {
+   "old": "sensor.basement_hallway_plug_1_uptime",
+   "new": "sensor.basement_hallway_basement_hallway_plug_1_uptime"
+  },
+  {
+   "old": "select.basement_hallway_plug_1_outlet_1_power_on_behavior",
+   "new": "select.basement_hallway_basement_hallway_plug_1_power_on_behavior_1"
+  },
+  {
+   "old": "switch.basement_hallway_plug_1_outlet_1",
+   "new": "switch.basement_hallway_basement_hallway_plug_1_switch_1"
+  },
+  {
+   "old": "select.basement_hallway_plug_1_outlet_2_power_on_behavior",
+   "new": "select.basement_hallway_basement_hallway_plug_1_power_on_behavior_2"
+  },
+  {
+   "old": "switch.basement_hallway_plug_1_outlet_2",
+   "new": "switch.basement_hallway_basement_hallway_plug_1_switch_2"
+  },
+  {
+   "old": "sensor.basement_hallway_plug_1_illuminance",
+   "new": "sensor.basement_hallway_basement_hallway_plug_1_illuminance"
+  },
+  {
+   "old": "light.basement_hallway_plug_1_night_light",
+   "new": "light.basement_hallway_basement_hallway_plug_1_light_10"
+  },
+  {
+   "old": "number.basement_hallway_plug_1_night_light_on_level",
+   "new": "number.basement_hallway_basement_hallway_plug_1_on_level"
+  },
+  {
+   "old": "number.basement_hallway_plug_1_night_light_power_on_level",
+   "new": "number.basement_hallway_basement_hallway_plug_1_power_on_level"
+  },
+  {
+   "old": "number.basement_hallway_plug_1_night_light_power_on_color_temperature",
+   "new": "number.basement_hallway_basement_hallway_plug_1_power_on_color_temperature"
+  },
+  {
+   "old": "select.basement_hallway_plug_1_night_light_power_on_behavior",
+   "new": "select.basement_hallway_basement_hallway_plug_1_power_on_behavior_10"
+  },
+  {
+   "old": "event.basement_hallway_plug_1_button_1",
+   "new": "event.basement_hallway_basement_hallway_plug_1_button_11"
+  },
+  {
+   "old": "sensor.basement_hallway_plug_1_button_1_position",
+   "new": "sensor.basement_hallway_basement_hallway_plug_1_current_switch_position_11"
+  },
+  {
+   "old": "event.basement_hallway_plug_1_button_2",
+   "new": "event.basement_hallway_basement_hallway_plug_1_button_12"
+  },
+  {
+   "old": "sensor.basement_hallway_plug_1_button_2_position",
+   "new": "sensor.basement_hallway_basement_hallway_plug_1_current_switch_position_12"
+  },
+  {
+   "old": "binary_sensor.brian_s_office_light_hardware_faults",
+   "new": "binary_sensor.brian_s_office_brian_s_office_light_hardware_faults"
+  },
+  {
+   "old": "binary_sensor.brian_s_office_light_radio_faults",
+   "new": "binary_sensor.brian_s_office_brian_s_office_light_radio_faults"
+  },
+  {
+   "old": "binary_sensor.brian_s_office_light_network_faults",
+   "new": "binary_sensor.brian_s_office_brian_s_office_light_network_faults"
+  },
+  {
+   "old": "sensor.brian_s_office_light_wi_fi_rssi",
+   "new": "sensor.brian_s_office_brian_s_office_light_wi_fi_rssi"
+  },
+  {
+   "old": "sensor.brian_s_office_light_reboot_count",
+   "new": "sensor.brian_s_office_brian_s_office_light_reboot_count"
+  },
+  {
+   "old": "sensor.brian_s_office_light_uptime",
+   "new": "sensor.brian_s_office_brian_s_office_light_uptime"
+  },
+  {
+   "old": "sensor.brian_s_office_light_boot_reason",
+   "new": "sensor.brian_s_office_brian_s_office_light_boot_reason"
+  },
+  {
+   "old": "update.brian_s_office_light_firmware",
+   "new": "update.brian_s_office_brian_s_office_light_firmware"
+  },
+  {
+   "old": "button.brian_s_office_light_identify",
+   "new": "button.brian_s_office_brian_s_office_light_identify"
+  },
+  {
+   "old": "light.brian_s_office_light",
+   "new": "light.brian_s_office_brian_s_office_light"
+  },
+  {
+   "old": "number.brian_s_office_light_on_level",
+   "new": "number.brian_s_office_brian_s_office_light_on_level"
+  },
+  {
+   "old": "number.brian_s_office_light_power_on_level",
+   "new": "number.brian_s_office_brian_s_office_light_power_on_level"
+  },
+  {
+   "old": "number.brian_s_office_light_power_on_color_temperature",
+   "new": "number.brian_s_office_brian_s_office_light_power_on_color_temperature"
+  },
+  {
+   "old": "number.brian_s_office_light_on_transition_time",
+   "new": "number.brian_s_office_brian_s_office_light_on_transition_time"
+  },
+  {
+   "old": "number.brian_s_office_light_off_transition_time",
+   "new": "number.brian_s_office_brian_s_office_light_off_transition_time"
+  },
+  {
+   "old": "number.brian_s_office_light_on_off_transition_time",
+   "new": "number.brian_s_office_brian_s_office_light_on_off_transition_time"
+  },
+  {
+   "old": "select.brian_s_office_light_power_on_behavior",
+   "new": "select.brian_s_office_brian_s_office_light_power_on_behavior"
+  },
+  {
+   "old": "button.primary_bathroom_plug_2_restart",
+   "new": "button.primary_watercloset_primary_bathroom_plug_2_restart"
+  },
+  {
+   "old": "sensor.primary_bathroom_plug_2_signal_strength",
+   "new": "sensor.primary_watercloset_primary_bathroom_plug_2_signal_strength"
+  },
+  {
+   "old": "sensor.primary_bathroom_plug_2_on_since",
+   "new": "sensor.primary_watercloset_primary_bathroom_plug_2_on_since"
+  },
+  {
+   "old": "sensor.smart_switch_protocol",
+   "new": "sensor.craft_room_basement_plug_protocol"
+  },
+  {
+   "old": "light.basement_basement_plug_dnd",
+   "new": "light.craft_room_basement_plug_dnd"
+  },
+  {
+   "old": "sensor.basement_basement_plug_signal_strength",
+   "new": "sensor.craft_room_basement_plug_signal_strength"
+  },
+  {
+   "old": "button.basement_basement_plug_update",
+   "new": "button.craft_room_basement_plug_update"
+  },
+  {
+   "old": "button.basement_basement_plug_restart",
+   "new": "button.craft_room_basement_plug_restart"
+  },
+  {
+   "old": "switch.basement_basement_plug",
+   "new": "switch.craft_room_basement_plug"
+  },
+  {
+   "old": "switch.basement_basement_plug_1",
+   "new": "switch.craft_room_basement_plug_1"
+  },
+  {
+   "old": "switch.basement_basement_plug_2",
+   "new": "switch.craft_room_basement_plug_2"
+  },
+  {
+   "old": "switch.pretty_room_pretty_room_bottom_ne_plug_1",
+   "new": "switch.pretty_room_pretty_room_bottom_se_plug_1"
+  },
+  {
+   "old": "switch.pretty_room_pretty_room_bottom_ne_plug_2",
+   "new": "switch.pretty_room_pretty_room_bottom_se_plug_2"
+  },
+  {
+   "old": "number.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_favorite_firmness",
+   "new": "number.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_favorite_firmness"
+  },
+  {
+   "old": "number.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_favorite_firmness",
+   "new": "number.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_favorite_firmness"
+  },
+  {
+   "old": "switch.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_responsive_air",
+   "new": "switch.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_responsive_air"
+  },
+  {
+   "old": "switch.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_responsive_air",
+   "new": "switch.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_responsive_air"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_bedtime",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_bedtime"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_wake_time",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_wake_time"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_restful_sleep",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_restful_sleep"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_restless_sleep",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_restless_sleep"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_time_out_of_bed",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_time_out_of_bed"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_time_to_fall_asleep",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_brian_time_to_fall_asleep"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_bedtime",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_bedtime"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_wake_time",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_wake_time"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_restful_sleep",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_restful_sleep"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_restless_sleep",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_restless_sleep"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_time_out_of_bed",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_time_out_of_bed"
+  },
+  {
+   "old": "sensor.master_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_time_to_fall_asleep",
+   "new": "sensor.primary_room_brian_s_playpen_sleepnumber_brian_s_playpen_briana_time_to_fall_asleep"
+  },
+  {
+   "old": "switch.family_room_sw_plug_top",
+   "new": "switch.family_room_family_room_sw_plug_top"
+  },
+  {
+   "old": "light.family_room_sw_plug_top_dnd",
+   "new": "light.family_room_family_room_sw_plug_top_dnd"
+  },
+  {
+   "old": "sensor.family_room_sw_plug_top_signal_strength",
+   "new": "sensor.family_room_family_room_sw_plug_top_signal_strength"
+  },
+  {
+   "old": "button.family_room_sw_plug_top_update",
+   "new": "button.family_room_family_room_sw_plug_top_update"
+  },
+  {
+   "old": "button.family_room_sw_plug_top_restart",
+   "new": "button.family_room_family_room_sw_plug_top_restart"
+  },
+  {
+   "old": "sensor.family_room_sw_plug_top_protocol",
+   "new": "sensor.family_room_family_room_sw_plug_top_protocol"
+  },
+  {
+   "old": "switch.family_room_sw_plug_1",
+   "new": "switch.family_room_family_room_sw_plug_1"
+  },
+  {
+   "old": "switch.family_room_sw_plug_2",
+   "new": "switch.family_room_family_room_sw_plug_2"
+  },
+  {
+   "old": "switch.library_plug_east",
+   "new": "switch.library_library_plug_east"
+  },
+  {
+   "old": "light.library_plug_east_dnd",
+   "new": "light.library_library_plug_east_dnd"
+  },
+  {
+   "old": "sensor.library_plug_east_signal_strength",
+   "new": "sensor.library_library_plug_east_signal_strength"
+  },
+  {
+   "old": "button.library_plug_east_update",
+   "new": "button.library_library_plug_east_update"
+  },
+  {
+   "old": "button.library_plug_east_restart",
+   "new": "button.library_library_plug_east_restart"
+  },
+  {
+   "old": "sensor.library_plug_east_protocol",
+   "new": "sensor.library_library_plug_east_protocol"
+  },
+  {
+   "old": "switch.library_plug_east_1",
+   "new": "switch.library_library_plug_east_1"
+  },
+  {
+   "old": "switch.library_plug_east_2",
+   "new": "switch.library_library_plug_east_2"
+  },
+  {
+   "old": "sensor.smart_switch_protocol_2",
+   "new": "sensor.pretty_room_pretty_room_sw_top_plug_protocol"
+  },
+  {
+   "old": "update.basement_basement_stairs_bulb2_firmware",
+   "new": "update.basement_stairs_basement_stairs_bulb2_firmware"
+  },
+  {
+   "old": "button.basement_basement_stairs_bulb2_identify",
+   "new": "button.basement_stairs_basement_stairs_bulb2_identify"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb2_instantaneous_demand",
+   "new": "sensor.basement_stairs_basement_stairs_bulb2_instantaneous_demand"
+  },
+  {
+   "old": "number.basement_basement_stairs_bulb2_on_level",
+   "new": "number.basement_stairs_basement_stairs_bulb2_on_level"
+  },
+  {
+   "old": "light.basement_basement_stairs_bulb2",
+   "new": "light.basement_stairs_basement_stairs_bulb2"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb2_summation_delivered",
+   "new": "sensor.basement_stairs_basement_stairs_bulb2_summation_delivered"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb2_lqi",
+   "new": "sensor.basement_stairs_basement_stairs_bulb2_lqi"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb2_rssi",
+   "new": "sensor.basement_stairs_basement_stairs_bulb2_rssi"
+  },
+  {
+   "old": "light.basement_basement_stairs_bulb_1",
+   "new": "light.basement_stairs_basement_stairs_bulb_1"
+  },
+  {
+   "old": "update.basement_basement_stairs_bulb_1_firmware",
+   "new": "update.basement_stairs_basement_stairs_bulb_1_firmware"
+  },
+  {
+   "old": "button.basement_basement_stairs_bulb_1_identify",
+   "new": "button.basement_stairs_basement_stairs_bulb_1_identify"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb_1_instantaneous_demand",
+   "new": "sensor.basement_stairs_basement_stairs_bulb_1_instantaneous_demand"
+  },
+  {
+   "old": "number.basement_basement_stairs_bulb_1_on_level",
+   "new": "number.basement_stairs_basement_stairs_bulb_1_on_level"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb_1_summation_delivered",
+   "new": "sensor.basement_stairs_basement_stairs_bulb_1_summation_delivered"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb_1_lqi",
+   "new": "sensor.basement_stairs_basement_stairs_bulb_1_lqi"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_bulb_1_rssi",
+   "new": "sensor.basement_stairs_basement_stairs_bulb_1_rssi"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_sensor_battery",
+   "new": "sensor.basement_stairs_basement_stairs_sensor_battery"
+  },
+  {
+   "old": "update.basement_basement_stairs_sensor_firmware",
+   "new": "update.basement_stairs_basement_stairs_sensor_firmware"
+  },
+  {
+   "old": "button.basement_basement_stairs_sensor_identify",
+   "new": "button.basement_stairs_basement_stairs_sensor_identify"
+  },
+  {
+   "old": "binary_sensor.basement_basement_stairs_sensor",
+   "new": "binary_sensor.basement_stairs_basement_stairs_sensor"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_sensor_temperature",
+   "new": "sensor.basement_stairs_basement_stairs_sensor_temperature"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_sensor_lqi",
+   "new": "sensor.basement_stairs_basement_stairs_sensor_lqi"
+  },
+  {
+   "old": "sensor.basement_basement_stairs_sensor_rssi",
+   "new": "sensor.basement_stairs_basement_stairs_sensor_rssi"
+  },
+  {
+   "old": "binary_sensor.upstairs_hallway_loft_occupancy",
+   "new": "binary_sensor.loft_loft_occupancy"
+  },
+  {
+   "old": "sensor.upstairs_hallway_loft_temperature",
+   "new": "sensor.loft_loft_temperature"
+  },
+  {
+   "old": "sensor.usb_controller_successful_messages_tx",
+   "new": "sensor.utility_room_homeseer_usb_successful_messages_tx"
+  },
+  {
+   "old": "sensor.usb_controller_successful_messages_rx",
+   "new": "sensor.utility_room_homeseer_usb_successful_messages_rx"
+  },
+  {
+   "old": "sensor.usb_controller_messages_dropped_tx",
+   "new": "sensor.utility_room_homeseer_usb_messages_dropped_tx"
+  },
+  {
+   "old": "sensor.usb_controller_messages_dropped_rx",
+   "new": "sensor.utility_room_homeseer_usb_messages_dropped_rx"
+  },
+  {
+   "old": "sensor.usb_controller_messages_not_accepted",
+   "new": "sensor.utility_room_homeseer_usb_messages_not_accepted"
+  },
+  {
+   "old": "sensor.usb_controller_collisions",
+   "new": "sensor.utility_room_homeseer_usb_collisions"
+  },
+  {
+   "old": "sensor.usb_controller_missing_acks",
+   "new": "sensor.utility_room_homeseer_usb_missing_acks"
+  },
+  {
+   "old": "sensor.usb_controller_timed_out_responses",
+   "new": "sensor.utility_room_homeseer_usb_timed_out_responses"
+  },
+  {
+   "old": "sensor.usb_controller_timed_out_callbacks",
+   "new": "sensor.utility_room_homeseer_usb_timed_out_callbacks"
+  },
+  {
+   "old": "sensor.usb_controller_avg_signal_noise_channel_0",
+   "new": "sensor.utility_room_homeseer_usb_avg_signal_noise_channel_0"
+  },
+  {
+   "old": "sensor.usb_controller_signal_noise_channel_0",
+   "new": "sensor.utility_room_homeseer_usb_signal_noise_channel_0"
+  },
+  {
+   "old": "sensor.usb_controller_avg_signal_noise_channel_1",
+   "new": "sensor.utility_room_homeseer_usb_avg_signal_noise_channel_1"
+  },
+  {
+   "old": "sensor.usb_controller_signal_noise_channel_1",
+   "new": "sensor.utility_room_homeseer_usb_signal_noise_channel_1"
+  },
+  {
+   "old": "sensor.usb_controller_avg_signal_noise_channel_2",
+   "new": "sensor.utility_room_homeseer_usb_avg_signal_noise_channel_2"
+  },
+  {
+   "old": "sensor.usb_controller_signal_noise_channel_2",
+   "new": "sensor.utility_room_homeseer_usb_signal_noise_channel_2"
+  },
+  {
+   "old": "sensor.usb_controller_avg_signal_noise_channel_3",
+   "new": "sensor.utility_room_homeseer_usb_avg_signal_noise_channel_3"
+  },
+  {
+   "old": "sensor.usb_controller_signal_noise_channel_3",
+   "new": "sensor.utility_room_homeseer_usb_signal_noise_channel_3"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_wi_fi_rssi",
+   "new": "sensor.bar_bar_bulb_1_wi_fi_rssi"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_reboot_count",
+   "new": "sensor.bar_bar_bulb_1_reboot_count"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_uptime",
+   "new": "sensor.bar_bar_bulb_1_uptime"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_wi_fi_rssi_2",
+   "new": "sensor.bar_bar_bulb_2_wi_fi_rssi"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_reboot_count_2",
+   "new": "sensor.bar_bar_bulb_2_reboot_count"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_uptime_2",
+   "new": "sensor.bar_bar_bulb_2_uptime"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_wi_fi_rssi_3",
+   "new": "sensor.bar_bar_light_3_wi_fi_rssi"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_reboot_count_3",
+   "new": "sensor.bar_bar_light_3_reboot_count"
+  },
+  {
+   "old": "sensor.smart_rgbtw_bulb_uptime_3",
+   "new": "sensor.bar_bar_light_3_uptime"
+  },
+  {
+   "old": "update.clair_firmware",
+   "new": "update.pretty_room_clair_firmware"
+  },
+  {
+   "old": "button.clair_identify",
+   "new": "button.pretty_room_clair_identify"
+  },
+  {
+   "old": "sensor.clair_instantaneous_demand",
+   "new": "sensor.pretty_room_clair_instantaneous_demand"
+  },
+  {
+   "old": "light.clair",
+   "new": "light.pretty_room_clair"
+  },
+  {
+   "old": "sensor.clair_summation_delivered",
+   "new": "sensor.pretty_room_clair_summation_delivered"
+  },
+  {
+   "old": "sensor.clair_lqi",
+   "new": "sensor.pretty_room_clair_lqi"
+  },
+  {
+   "old": "sensor.clair_rssi",
+   "new": "sensor.pretty_room_clair_rssi"
+  },
+  {
+   "old": "update.roger_firmware",
+   "new": "update.pretty_room_roger_firmware"
+  },
+  {
+   "old": "button.roger_identify",
+   "new": "button.pretty_room_roger_identify"
+  },
+  {
+   "old": "sensor.roger_instantaneous_demand",
+   "new": "sensor.pretty_room_roger_instantaneous_demand"
+  },
+  {
+   "old": "number.roger_on_level",
+   "new": "number.pretty_room_roger_on_level"
+  },
+  {
+   "old": "number.roger_power_on_level",
+   "new": "number.pretty_room_roger_power_on_level"
+  },
+  {
+   "old": "light.roger",
+   "new": "light.pretty_room_roger"
+  },
+  {
+   "old": "number.roger_start_up_color_temperature",
+   "new": "number.pretty_room_roger_start_up_color_temperature"
+  },
+  {
+   "old": "sensor.roger_summation_delivered",
+   "new": "sensor.pretty_room_roger_summation_delivered"
+  },
+  {
+   "old": "sensor.roger_lqi",
+   "new": "sensor.pretty_room_roger_lqi"
+  },
+  {
+   "old": "sensor.roger_rssi",
+   "new": "sensor.pretty_room_roger_rssi"
+  },
+  {
+   "old": "update.briana_firmware",
+   "new": "update.pretty_room_briana_firmware"
+  },
+  {
+   "old": "button.briana_identify",
+   "new": "button.pretty_room_briana_identify"
+  },
+  {
+   "old": "sensor.briana_instantaneous_demand",
+   "new": "sensor.pretty_room_briana_instantaneous_demand"
+  },
+  {
+   "old": "number.briana_on_level",
+   "new": "number.pretty_room_briana_on_level"
+  },
+  {
+   "old": "number.briana_power_on_level",
+   "new": "number.pretty_room_briana_power_on_level"
+  },
+  {
+   "old": "light.briana",
+   "new": "light.pretty_room_briana"
+  },
+  {
+   "old": "number.briana_start_up_color_temperature",
+   "new": "number.pretty_room_briana_start_up_color_temperature"
+  },
+  {
+   "old": "sensor.briana_summation_delivered",
+   "new": "sensor.pretty_room_briana_summation_delivered"
+  },
+  {
+   "old": "sensor.briana_lqi",
+   "new": "sensor.pretty_room_briana_lqi"
+  },
+  {
+   "old": "sensor.briana_rssi",
+   "new": "sensor.pretty_room_briana_rssi"
+  },
+  {
+   "old": "update.library_bulb_1_firmware",
+   "new": "update.library_library_bulb_1_firmware"
+  },
+  {
+   "old": "button.library_bulb_1_identify",
+   "new": "button.library_library_bulb_1_identify"
+  },
+  {
+   "old": "sensor.library_bulb_1_instantaneous_demand",
+   "new": "sensor.library_library_bulb_1_instantaneous_demand"
+  },
+  {
+   "old": "number.library_bulb_1_on_level",
+   "new": "number.library_library_bulb_1_on_level"
+  },
+  {
+   "old": "light.library_bulb_1",
+   "new": "light.library_library_bulb_1"
+  },
+  {
+   "old": "sensor.library_bulb_1_summation_delivered",
+   "new": "sensor.library_library_bulb_1_summation_delivered"
+  },
+  {
+   "old": "sensor.library_bulb_1_lqi",
+   "new": "sensor.library_library_bulb_1_lqi"
+  },
+  {
+   "old": "sensor.library_bulb_1_rssi",
+   "new": "sensor.library_library_bulb_1_rssi"
+  },
+  {
+   "old": "update.library_bulb_2_firmware",
+   "new": "update.library_library_bulb_2_firmware"
+  },
+  {
+   "old": "button.library_bulb_2_identify",
+   "new": "button.library_library_bulb_2_identify"
+  },
+  {
+   "old": "sensor.library_bulb_2_instantaneous_demand",
+   "new": "sensor.library_library_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "number.library_bulb_2_on_level",
+   "new": "number.library_library_bulb_2_on_level"
+  },
+  {
+   "old": "light.library_bulb_2",
+   "new": "light.library_library_bulb_2"
+  },
+  {
+   "old": "sensor.library_bulb_2_summation_delivered",
+   "new": "sensor.library_library_bulb_2_summation_delivered"
+  },
+  {
+   "old": "sensor.library_bulb_2_lqi",
+   "new": "sensor.library_library_bulb_2_lqi"
+  },
+  {
+   "old": "sensor.library_bulb_2_rssi",
+   "new": "sensor.library_library_bulb_2_rssi"
+  },
+  {
+   "old": "update.hallway_light_1_firmware",
+   "new": "update.hallway_hallway_light_1_firmware"
+  },
+  {
+   "old": "button.hallway_light_1_identify",
+   "new": "button.hallway_hallway_light_1_identify"
+  },
+  {
+   "old": "light.hallway_light_1",
+   "new": "light.hallway_hallway_light_1"
+  },
+  {
+   "old": "number.hallway_light_1_off_transition_time",
+   "new": "number.hallway_hallway_light_1_off_transition_time"
+  },
+  {
+   "old": "number.hallway_light_1_on_level",
+   "new": "number.hallway_hallway_light_1_on_level"
+  },
+  {
+   "old": "number.hallway_light_1_on_transition_time",
+   "new": "number.hallway_hallway_light_1_on_transition_time"
+  },
+  {
+   "old": "number.hallway_light_1_on_off_transition_time",
+   "new": "number.hallway_hallway_light_1_on_off_transition_time"
+  },
+  {
+   "old": "number.hallway_light_1_default_move_rate",
+   "new": "number.hallway_hallway_light_1_default_move_rate"
+  },
+  {
+   "old": "sensor.hallway_light_1_lqi",
+   "new": "sensor.hallway_hallway_light_1_lqi"
+  },
+  {
+   "old": "sensor.hallway_light_1_rssi",
+   "new": "sensor.hallway_hallway_light_1_rssi"
+  },
+  {
+   "old": "update.hallway_bulb_2_firmware",
+   "new": "update.hallway_hallway_bulb_2_firmware"
+  },
+  {
+   "old": "button.hallway_bulb_2_identify",
+   "new": "button.hallway_hallway_bulb_2_identify"
+  },
+  {
+   "old": "sensor.hallway_bulb_2_instantaneous_demand",
+   "new": "sensor.hallway_hallway_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "number.hallway_bulb_2_on_level",
+   "new": "number.hallway_hallway_bulb_2_on_level"
+  },
+  {
+   "old": "number.hallway_bulb_2_power_on_level",
+   "new": "number.hallway_hallway_bulb_2_power_on_level"
+  },
+  {
+   "old": "light.hallway_bulb_2",
+   "new": "light.hallway_hallway_bulb_2"
+  },
+  {
+   "old": "number.hallway_bulb_2_start_up_color_temperature",
+   "new": "number.hallway_hallway_bulb_2_start_up_color_temperature"
+  },
+  {
+   "old": "sensor.hallway_bulb_2_summation_delivered",
+   "new": "sensor.hallway_hallway_bulb_2_summation_delivered"
+  },
+  {
+   "old": "sensor.hallway_bulb_2_lqi",
+   "new": "sensor.hallway_hallway_bulb_2_lqi"
+  },
+  {
+   "old": "sensor.hallway_bulb_2_rssi",
+   "new": "sensor.hallway_hallway_bulb_2_rssi"
+  },
+  {
+   "old": "update.hallway_light_2_firmware",
+   "new": "update.hallway_hallway_light_2_firmware"
+  },
+  {
+   "old": "button.hallway_light_2_identify",
+   "new": "button.hallway_hallway_light_2_identify"
+  },
+  {
+   "old": "light.hallway_light_2",
+   "new": "light.hallway_hallway_light_2"
+  },
+  {
+   "old": "number.hallway_light_2_off_transition_time",
+   "new": "number.hallway_hallway_light_2_off_transition_time"
+  },
+  {
+   "old": "number.hallway_light_2_on_level",
+   "new": "number.hallway_hallway_light_2_on_level"
+  },
+  {
+   "old": "number.hallway_light_2_on_transition_time",
+   "new": "number.hallway_hallway_light_2_on_transition_time"
+  },
+  {
+   "old": "number.hallway_light_2_on_off_transition_time",
+   "new": "number.hallway_hallway_light_2_on_off_transition_time"
+  },
+  {
+   "old": "number.hallway_light_2_default_move_rate",
+   "new": "number.hallway_hallway_light_2_default_move_rate"
+  },
+  {
+   "old": "sensor.hallway_light_2_lqi",
+   "new": "sensor.hallway_hallway_light_2_lqi"
+  },
+  {
+   "old": "sensor.hallway_light_2_rssi",
+   "new": "sensor.hallway_hallway_light_2_rssi"
+  },
+  {
+   "old": "update.hallway_light_3_firmware",
+   "new": "update.hallway_hallway_light_3_firmware"
+  },
+  {
+   "old": "button.hallway_light_3_identify",
+   "new": "button.hallway_hallway_light_3_identify"
+  },
+  {
+   "old": "light.hallway_light_3",
+   "new": "light.hallway_hallway_light_3"
+  },
+  {
+   "old": "number.hallway_light_3_off_transition_time",
+   "new": "number.hallway_hallway_light_3_off_transition_time"
+  },
+  {
+   "old": "number.hallway_light_3_on_level",
+   "new": "number.hallway_hallway_light_3_on_level"
+  },
+  {
+   "old": "number.hallway_light_3_on_transition_time",
+   "new": "number.hallway_hallway_light_3_on_transition_time"
+  },
+  {
+   "old": "number.hallway_light_3_on_off_transition_time",
+   "new": "number.hallway_hallway_light_3_on_off_transition_time"
+  },
+  {
+   "old": "number.hallway_light_3_default_move_rate",
+   "new": "number.hallway_hallway_light_3_default_move_rate"
+  },
+  {
+   "old": "sensor.hallway_light_3_lqi",
+   "new": "sensor.hallway_hallway_light_3_lqi"
+  },
+  {
+   "old": "sensor.hallway_light_3_rssi",
+   "new": "sensor.hallway_hallway_light_3_rssi"
+  },
+  {
+   "old": "update.upstairs_hallway_light_3_firmware",
+   "new": "update.upstairs_hallway_upstairs_hallway_light_3_firmware"
+  },
+  {
+   "old": "button.upstairs_hallway_light_3_identify",
+   "new": "button.upstairs_hallway_upstairs_hallway_light_3_identify"
+  },
+  {
+   "old": "light.upstairs_hallway_light_3",
+   "new": "light.upstairs_hallway_upstairs_hallway_light_3"
+  },
+  {
+   "old": "number.upstairs_hallway_light_3_off_transition_time",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_3_off_transition_time"
+  },
+  {
+   "old": "number.upstairs_hallway_light_3_on_level",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_3_on_level"
+  },
+  {
+   "old": "number.upstairs_hallway_light_3_on_transition_time",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_3_on_transition_time"
+  },
+  {
+   "old": "number.upstairs_hallway_light_3_on_off_transition_time",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_3_on_off_transition_time"
+  },
+  {
+   "old": "number.upstairs_hallway_light_3_default_move_rate",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_3_default_move_rate"
+  },
+  {
+   "old": "sensor.upstairs_hallway_light_3_lqi",
+   "new": "sensor.upstairs_hallway_upstairs_hallway_light_3_lqi"
+  },
+  {
+   "old": "sensor.upstairs_hallway_light_3_rssi",
+   "new": "sensor.upstairs_hallway_upstairs_hallway_light_3_rssi"
+  },
+  {
+   "old": "update.upstairs_hallway_light_4_firmware",
+   "new": "update.upstairs_hallway_upstairs_hallway_light_4_firmware"
+  },
+  {
+   "old": "button.upstairs_hallway_light_4_identify",
+   "new": "button.upstairs_hallway_upstairs_hallway_light_4_identify"
+  },
+  {
+   "old": "light.upstairs_hallway_light_4",
+   "new": "light.upstairs_hallway_upstairs_hallway_light_4"
+  },
+  {
+   "old": "number.upstairs_hallway_light_4_off_transition_time",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_4_off_transition_time"
+  },
+  {
+   "old": "number.upstairs_hallway_light_4_on_level",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_4_on_level"
+  },
+  {
+   "old": "number.upstairs_hallway_light_4_on_transition_time",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_4_on_transition_time"
+  },
+  {
+   "old": "number.upstairs_hallway_light_4_on_off_transition_time",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_4_on_off_transition_time"
+  },
+  {
+   "old": "number.upstairs_hallway_light_4_default_move_rate",
+   "new": "number.upstairs_hallway_upstairs_hallway_light_4_default_move_rate"
+  },
+  {
+   "old": "sensor.upstairs_hallway_light_4_lqi",
+   "new": "sensor.upstairs_hallway_upstairs_hallway_light_4_lqi"
+  },
+  {
+   "old": "sensor.upstairs_hallway_light_4_rssi",
+   "new": "sensor.upstairs_hallway_upstairs_hallway_light_4_rssi"
+  },
+  {
+   "old": "update.laundry_room_bulb_1_firmware",
+   "new": "update.laundry_room_laundry_room_bulb_1_firmware"
+  },
+  {
+   "old": "button.laundry_room_bulb_1_identify",
+   "new": "button.laundry_room_laundry_room_bulb_1_identify"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_1_instantaneous_demand",
+   "new": "sensor.laundry_room_laundry_room_bulb_1_instantaneous_demand"
+  },
+  {
+   "old": "light.laundry_room_bulb_1",
+   "new": "light.laundry_room_laundry_room_bulb_1"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_1_summation_delivered",
+   "new": "sensor.laundry_room_laundry_room_bulb_1_summation_delivered"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_1_lqi",
+   "new": "sensor.laundry_room_laundry_room_bulb_1_lqi"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_1_rssi",
+   "new": "sensor.laundry_room_laundry_room_bulb_1_rssi"
+  },
+  {
+   "old": "update.laundry_room_bulb_2_firmware",
+   "new": "update.laundry_room_laundry_room_bulb_2_firmware"
+  },
+  {
+   "old": "button.laundry_room_bulb_2_identify",
+   "new": "button.laundry_room_laundry_room_bulb_2_identify"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_2_instantaneous_demand",
+   "new": "sensor.laundry_room_laundry_room_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "light.laundry_room_bulb_2",
+   "new": "light.laundry_room_laundry_room_bulb_2"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_2_summation_delivered",
+   "new": "sensor.laundry_room_laundry_room_bulb_2_summation_delivered"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_2_lqi",
+   "new": "sensor.laundry_room_laundry_room_bulb_2_lqi"
+  },
+  {
+   "old": "sensor.laundry_room_bulb_2_rssi",
+   "new": "sensor.laundry_room_laundry_room_bulb_2_rssi"
+  },
+  {
+   "old": "update.brian_s_light_firmware",
+   "new": "update.primary_room_brian_s_light_firmware"
+  },
+  {
+   "old": "button.brian_s_light_identify",
+   "new": "button.primary_room_brian_s_light_identify"
+  },
+  {
+   "old": "sensor.brian_s_light_instantaneous_demand",
+   "new": "sensor.primary_room_brian_s_light_instantaneous_demand"
+  },
+  {
+   "old": "number.brian_s_light_on_level",
+   "new": "number.primary_room_brian_s_light_on_level"
+  },
+  {
+   "old": "number.brian_s_light_power_on_level",
+   "new": "number.primary_room_brian_s_light_power_on_level"
+  },
+  {
+   "old": "light.brian_s_light",
+   "new": "light.primary_room_brian_s_light"
+  },
+  {
+   "old": "number.brian_s_light_start_up_color_temperature",
+   "new": "number.primary_room_brian_s_light_start_up_color_temperature"
+  },
+  {
+   "old": "sensor.brian_s_light_summation_delivered",
+   "new": "sensor.primary_room_brian_s_light_summation_delivered"
+  },
+  {
+   "old": "sensor.brian_s_light_lqi",
+   "new": "sensor.primary_room_brian_s_light_lqi"
+  },
+  {
+   "old": "sensor.brian_s_light_rssi",
+   "new": "sensor.primary_room_brian_s_light_rssi"
+  },
+  {
+   "old": "update.brie_s_light_firmware",
+   "new": "update.primary_room_brie_s_light_firmware"
+  },
+  {
+   "old": "button.brie_s_light_identify",
+   "new": "button.primary_room_brie_s_light_identify"
+  },
+  {
+   "old": "sensor.brie_s_light_instantaneous_demand",
+   "new": "sensor.primary_room_brie_s_light_instantaneous_demand"
+  },
+  {
+   "old": "number.brie_s_light_on_level",
+   "new": "number.primary_room_brie_s_light_on_level"
+  },
+  {
+   "old": "light.brie_s_light",
+   "new": "light.primary_room_brie_s_light"
+  },
+  {
+   "old": "sensor.brie_s_light_summation_delivered",
+   "new": "sensor.primary_room_brie_s_light_summation_delivered"
+  },
+  {
+   "old": "sensor.brie_s_light_lqi",
+   "new": "sensor.primary_room_brie_s_light_lqi"
+  },
+  {
+   "old": "sensor.brie_s_light_rssi",
+   "new": "sensor.primary_room_brie_s_light_rssi"
+  },
+  {
+   "old": "update.primary_bathroom_bulb_3_firmware",
+   "new": "update.primary_bath_primary_bathroom_bulb_3_firmware"
+  },
+  {
+   "old": "button.primary_bathroom_bulb_3_identify",
+   "new": "button.primary_bath_primary_bathroom_bulb_3_identify"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_3_instantaneous_demand",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_3_instantaneous_demand"
+  },
+  {
+   "old": "number.primary_bathroom_bulb_3_on_level",
+   "new": "number.primary_bath_primary_bathroom_bulb_3_on_level"
+  },
+  {
+   "old": "light.primary_bathroom_bulb_3",
+   "new": "light.primary_bath_primary_bathroom_bulb_3"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_3_summation_delivered",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_3_summation_delivered"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_3_lqi",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_3_lqi"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_3_rssi",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_3_rssi"
+  },
+  {
+   "old": "update.primary_bathroom_bulb_2_firmware",
+   "new": "update.primary_bath_primary_bathroom_bulb_2_firmware"
+  },
+  {
+   "old": "button.primary_bathroom_bulb_2_identify",
+   "new": "button.primary_bath_primary_bathroom_bulb_2_identify"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_2_instantaneous_demand",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "number.primary_bathroom_bulb_2_on_level",
+   "new": "number.primary_bath_primary_bathroom_bulb_2_on_level"
+  },
+  {
+   "old": "light.primary_bathroom_bulb_2",
+   "new": "light.primary_bath_primary_bathroom_bulb_2"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_2_summation_delivered",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_2_summation_delivered"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_2_lqi",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_2_lqi"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_2_rssi",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_2_rssi"
+  },
+  {
+   "old": "update.primary_bathroom_bulb_1_firmware",
+   "new": "update.primary_bath_primary_bathroom_bulb_1_firmware"
+  },
+  {
+   "old": "button.primary_bathroom_bulb_1_identify",
+   "new": "button.primary_bath_primary_bathroom_bulb_1_identify"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_1_instantaneous_demand",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_1_instantaneous_demand"
+  },
+  {
+   "old": "number.primary_bathroom_bulb_1_on_level",
+   "new": "number.primary_bath_primary_bathroom_bulb_1_on_level"
+  },
+  {
+   "old": "light.primary_bathroom_bulb_1",
+   "new": "light.primary_bath_primary_bathroom_bulb_1"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_1_summation_delivered",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_1_summation_delivered"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_1_lqi",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_1_lqi"
+  },
+  {
+   "old": "sensor.primary_bathroom_bulb_1_rssi",
+   "new": "sensor.primary_bath_primary_bathroom_bulb_1_rssi"
+  },
+  {
+   "old": "update.primary_bath_primary_tub_firmware",
+   "new": "update.primary_tub_primary_tub_firmware"
+  },
+  {
+   "old": "button.primary_bath_primary_tub_identify",
+   "new": "button.primary_tub_primary_tub_identify"
+  },
+  {
+   "old": "number.primary_bath_primary_tub_off_transition_time",
+   "new": "number.primary_tub_primary_tub_off_transition_time"
+  },
+  {
+   "old": "number.primary_bath_primary_tub_on_level",
+   "new": "number.primary_tub_primary_tub_on_level"
+  },
+  {
+   "old": "number.primary_bath_primary_tub_on_transition_time",
+   "new": "number.primary_tub_primary_tub_on_transition_time"
+  },
+  {
+   "old": "number.primary_bath_primary_tub_on_off_transition_time",
+   "new": "number.primary_tub_primary_tub_on_off_transition_time"
+  },
+  {
+   "old": "light.primary_bath_primary_tub",
+   "new": "light.primary_tub_primary_tub"
+  },
+  {
+   "old": "number.primary_bath_primary_tub_default_move_rate",
+   "new": "number.primary_tub_primary_tub_default_move_rate"
+  },
+  {
+   "old": "sensor.primary_bath_primary_tub_lqi",
+   "new": "sensor.primary_tub_primary_tub_lqi"
+  },
+  {
+   "old": "sensor.primary_bath_primary_tub_rssi",
+   "new": "sensor.primary_tub_primary_tub_rssi"
+  },
+  {
+   "old": "update.primary_shower_firmware",
+   "new": "update.primary_shower_primary_shower_firmware"
+  },
+  {
+   "old": "button.primary_shower_identify",
+   "new": "button.primary_shower_primary_shower_identify"
+  },
+  {
+   "old": "light.primary_shower",
+   "new": "light.primary_shower_primary_shower"
+  },
+  {
+   "old": "number.primary_shower_off_transition_time",
+   "new": "number.primary_shower_primary_shower_off_transition_time"
+  },
+  {
+   "old": "number.primary_shower_on_level",
+   "new": "number.primary_shower_primary_shower_on_level"
+  },
+  {
+   "old": "number.primary_shower_on_transition_time",
+   "new": "number.primary_shower_primary_shower_on_transition_time"
+  },
+  {
+   "old": "number.primary_shower_on_off_transition_time",
+   "new": "number.primary_shower_primary_shower_on_off_transition_time"
+  },
+  {
+   "old": "number.primary_shower_default_move_rate",
+   "new": "number.primary_shower_primary_shower_default_move_rate"
+  },
+  {
+   "old": "sensor.primary_shower_lqi",
+   "new": "sensor.primary_shower_primary_shower_lqi"
+  },
+  {
+   "old": "sensor.primary_shower_rssi",
+   "new": "sensor.primary_shower_primary_shower_rssi"
+  },
+  {
+   "old": "update.primary_closet_bulb_1_firmware",
+   "new": "update.primary_closet_primary_closet_bulb_1_firmware"
+  },
+  {
+   "old": "button.primary_closet_bulb_1_identify",
+   "new": "button.primary_closet_primary_closet_bulb_1_identify"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_1_instantaneous_demand",
+   "new": "sensor.primary_closet_primary_closet_bulb_1_instantaneous_demand"
+  },
+  {
+   "old": "light.primary_closet_bulb_1",
+   "new": "light.primary_closet_primary_closet_bulb_1"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_1_summation_delivered",
+   "new": "sensor.primary_closet_primary_closet_bulb_1_summation_delivered"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_1_lqi",
+   "new": "sensor.primary_closet_primary_closet_bulb_1_lqi"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_1_rssi",
+   "new": "sensor.primary_closet_primary_closet_bulb_1_rssi"
+  },
+  {
+   "old": "update.primary_closet_bulb_2_firmware",
+   "new": "update.primary_closet_primary_closet_bulb_2_firmware"
+  },
+  {
+   "old": "button.primary_closet_bulb_2_identify",
+   "new": "button.primary_closet_primary_closet_bulb_2_identify"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_2_instantaneous_demand",
+   "new": "sensor.primary_closet_primary_closet_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "light.primary_closet_bulb_2",
+   "new": "light.primary_closet_primary_closet_bulb_2"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_2_summation_delivered",
+   "new": "sensor.primary_closet_primary_closet_bulb_2_summation_delivered"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_2_lqi",
+   "new": "sensor.primary_closet_primary_closet_bulb_2_lqi"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_2_rssi",
+   "new": "sensor.primary_closet_primary_closet_bulb_2_rssi"
+  },
+  {
+   "old": "update.primary_closet_bulb_3_firmware",
+   "new": "update.primary_closet_primary_closet_bulb_3_firmware"
+  },
+  {
+   "old": "button.primary_closet_bulb_3_identify",
+   "new": "button.primary_closet_primary_closet_bulb_3_identify"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_3_instantaneous_demand",
+   "new": "sensor.primary_closet_primary_closet_bulb_3_instantaneous_demand"
+  },
+  {
+   "old": "light.primary_closet_bulb_3",
+   "new": "light.primary_closet_primary_closet_bulb_3"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_3_summation_delivered",
+   "new": "sensor.primary_closet_primary_closet_bulb_3_summation_delivered"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_3_lqi",
+   "new": "sensor.primary_closet_primary_closet_bulb_3_lqi"
+  },
+  {
+   "old": "sensor.primary_closet_bulb_3_rssi",
+   "new": "sensor.primary_closet_primary_closet_bulb_3_rssi"
+  },
+  {
+   "old": "binary_sensor.hue_bridge_entertainment_area_dinner_dancing",
+   "new": "binary_sensor.family_room_hue_bridge_entertainment_area_dinner_dancing"
+  },
+  {
+   "old": "switch.living_room_living_room_fan_light_adaptive_learning",
+   "new": "switch.family_room_living_room_fan_light_adaptive_learning"
+  },
+  {
+   "old": "switch.living_room_living_room_fan_light_away_mode",
+   "new": "switch.family_room_living_room_fan_light_away_mode"
+  },
+  {
+   "old": "fan.living_room_living_room_fan_light_fan",
+   "new": "fan.family_room_living_room_fan_light_fan"
+  },
+  {
+   "old": "sensor.living_room_living_room_fan_light_fan_sleep_time",
+   "new": "sensor.family_room_living_room_fan_light_fan_sleep_time"
+  },
+  {
+   "old": "binary_sensor.living_room_living_room_fan_light_fan_sleep_timer_active",
+   "new": "binary_sensor.family_room_living_room_fan_light_fan_sleep_timer_active"
+  },
+  {
+   "old": "light.living_room_living_room_fan_light_light",
+   "new": "light.family_room_living_room_fan_light_light"
+  },
+  {
+   "old": "sensor.living_room_living_room_fan_light_light_sleep_time",
+   "new": "sensor.family_room_living_room_fan_light_light_sleep_time"
+  },
+  {
+   "old": "binary_sensor.living_room_living_room_fan_light_light_sleep_timer_active",
+   "new": "binary_sensor.family_room_living_room_fan_light_light_sleep_timer_active"
+  },
+  {
+   "old": "button.living_room_living_room_fan_light_restart",
+   "new": "button.family_room_living_room_fan_light_restart"
+  },
+  {
+   "old": "button.printer_room_bulb_2_identify",
+   "new": "button.printer_room_printer_room_bulb_2_identify"
+  },
+  {
+   "old": "light.printer_room_bulb_2",
+   "new": "light.printer_room_printer_room_bulb_2"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_rssi_2",
+   "new": "sensor.printer_room_printer_room_bulb_2_rssi"
+  },
+  {
+   "old": "sensor.sengled_e11_n1ea_lqi_2",
+   "new": "sensor.printer_room_printer_room_bulb_2_lqi"
+  },
+  {
+   "old": "sensor.printer_room_bulb_2_instantaneous_demand",
+   "new": "sensor.printer_room_printer_room_bulb_2_instantaneous_demand"
+  },
+  {
+   "old": "sensor.printer_room_bulb_2_summation_delivered",
+   "new": "sensor.printer_room_printer_room_bulb_2_summation_delivered"
+  },
+  {
+   "old": "update.printer_room_bulb_2_firmware",
+   "new": "update.printer_room_printer_room_bulb_2_firmware"
+  },
+  {
+   "old": "sensor.primary_bath_primary_bathroom_bulb_4_wi_fi_rssi",
+   "new": "sensor.primary_bath_primary_bath_bulb_4_wi_fi_rssi"
+  },
+  {
+   "old": "sensor.primary_bath_primary_bathroom_bulb_4_reboot_count",
+   "new": "sensor.primary_bath_primary_bath_bulb_4_reboot_count"
+  },
+  {
+   "old": "sensor.primary_bath_primary_bathroom_bulb_4_uptime",
+   "new": "sensor.primary_bath_primary_bath_bulb_4_uptime"
+  }
+ ],
+ "errors": []
+}

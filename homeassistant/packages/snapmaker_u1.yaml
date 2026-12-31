@@ -196,9 +196,9 @@ automation:
             color: green
             # One light per room.
             lights:
-              - light.brian_s_office_light
-              - light.theater_light_1
-              - light.pool_room_light_1
+              - light.brian_s_office_brian_s_office_light
+              - light.theater_room_theater_light_1
+              - light.pool_room_pool_room_light_1
       - repeat:
           count: 5
           sequence:
@@ -226,12 +226,12 @@ script:
         example: green
       lights:
         description: "Lights to flash. Leave out to flash the trouble lights."
-        example: "[light.theater_light_1]"
+        example: "[light.theater_room_theater_light_1]"
     variables:
       flash_color: "{{ color | default('red') }}"
       trouble_lights:
-        - light.theater_light_7
-        - light.theater_light_8
+        - light.theater_room_theater_light_7
+        - light.theater_room_theater_light_8
       candidate_lights: "{{ lights | default(trouble_lights) }}"
       # Keep only single lights (not groups) that can show colour and are reachable right now.
       flash_lights: >-

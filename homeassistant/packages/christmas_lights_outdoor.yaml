@@ -112,8 +112,8 @@ automation:
         event_type: event_template_reloaded
     variables:
       outdoor_devices:
-        - switch.tp_link_smart_plug_be75_outside_plug_1
-        - switch.tp_link_smart_plug_be75_outside_plug_2
+        - switch.garden_tp_link_smart_plug_be75_outside_plug_1
+        - switch.garden_tp_link_smart_plug_be75_outside_plug_2
         - switch.tp_link_smart_plug_b74c_outside_plug_3
         - switch.tp_link_smart_plug_b74c_outside_plug_4
     actions:
