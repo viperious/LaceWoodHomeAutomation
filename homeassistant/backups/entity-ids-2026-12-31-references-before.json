@@ -1,0 +1,1403 @@
+{
+ "groups": {
+  "light.dinning_room_lights": {
+   "entities": [
+    "light.dining_room_bulb_1",
+    "light.dining_room_bulb_2",
+    "light.dining_room_bulb_3",
+    "light.dining_room_bulb_4",
+    "light.dining_room_bulb_5"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.office_lights": {
+   "entities": [
+    "light.office_bulb_1",
+    "light.office_bulb_2",
+    "light.office_bulb_3",
+    "light.office_bulb_4"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.pool_room_lights": {
+   "entities": [
+    "light.pool_room_light_1",
+    "light.pool_room_light_2",
+    "light.pool_room_light_3",
+    "light.pool_room_light"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.theater_lights": {
+   "entities": [
+    "light.theater_light_1",
+    "light.theater_light_2",
+    "light.theater_light_4",
+    "light.theater_light_5",
+    "light.theater_light_7",
+    "light.theater_light_8",
+    "light.theater_light_3"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.basement_hallway_lights": {
+   "entities": [
+    "light.basement_hallway_light_1",
+    "light.basement_hallway_light_2",
+    "light.basement_hallway_light_3"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.basement_bathroom_lights": {
+   "entities": [
+    "light.basement_bathroom_bulb_1_light_4",
+    "light.basement_bathroom_bulb_2",
+    "light.basement_bathroom_bulb_3_light_5",
+    "light.basement_bathroom_bulb_4",
+    "light.basement_bathroom_shower"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.printer_room_lights": {
+   "entities": [
+    "light.printer_room_bulb_1",
+    "light.printer_room_bulb_2"
+   ],
+   "hide_members": false,
+   "all": false
+  },
+  "light.basement_lights": {
+   "entities": [
+    "light.basement_bathroom_bulb_1",
+    "light.basement_bathroom_bulb_2",
+    "light.basement_bathroom_bulb_3",
+    "light.basement_bathroom_bulb_4",
+    "light.basement_bathroom_lights",
+    "light.basement_bathroom_shower",
+    "light.basement_hallway_light_1",
+    "light.basement_hallway_light_2",
+    "light.basement_hallway_light_3",
+    "light.office_bulb_1",
+    "light.office_bulb_2",
+    "light.office_bulb_3",
+    "light.office_lights",
+    "light.office_bulb_4",
+    "light.pool_room_light_1",
+    "light.pool_room_light_2",
+    "light.pool_room_light_3",
+    "light.pool_room_light",
+    "light.printer_room_bulb_1",
+    "light.printer_room_bulb_2",
+    "light.theater_light_1",
+    "light.theater_light_2",
+    "light.theater_light_3",
+    "light.theater_light_4",
+    "light.theater_light_5",
+    "light.theater_light_7",
+    "light.theater_light_8"
+   ],
+   "hide_members": false,
+   "all": false
+  }
+ },
+ "dashboards": {
+  "dashboard-kitchen": {
+   "views": [
+    {
+     "title": "Home",
+     "badges": [],
+     "sections": [
+      {
+       "type": "grid",
+       "cards": [
+        {
+         "type": "heading",
+         "heading": "New section"
+        },
+        {
+         "type": "grid",
+         "square": false,
+         "columns": 1,
+         "cards": [
+          {
+           "type": "picture-entity",
+           "entity": "camera.front_door_high_resolution_channel"
+          },
+          {
+           "type": "picture-entity",
+           "entity": "camera.front_door_package_camera"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "grid",
+       "cards": [
+        {
+         "type": "heading",
+         "heading": "New section"
+        }
+       ]
+      },
+      {
+       "type": "grid",
+       "cards": [
+        {
+         "type": "heading",
+         "heading_style": "title",
+         "heading": "Pets",
+         "icon": "mdi:paw"
+        },
+        {
+         "type": "gauge",
+         "entity": "sensor.shitter_1_litter_level",
+         "name": "Shitter 1 Litter",
+         "min": 0,
+         "needle": true,
+         "severity": {
+          "green": 75,
+          "yellow": 50,
+          "red": 0
+         },
+         "grid_options": {
+          "columns": 3,
+          "rows": 2
+         }
+        },
+        {
+         "type": "gauge",
+         "entity": "sensor.shitter_1_waste_drawer",
+         "name": "Shitter 1 Waste",
+         "severity": {
+          "green": 0,
+          "yellow": 50,
+          "red": 75
+         },
+         "needle": true,
+         "grid_options": {
+          "columns": 3,
+          "rows": 2
+         }
+        },
+        {
+         "type": "tile",
+         "entity": "update.shitter_1_firmware",
+         "grid_options": {
+          "columns": 6,
+          "rows": 1
+         }
+        },
+        {
+         "type": "tile",
+         "entity": "sensor.shitter_1_pet_weight"
+        },
+        {
+         "type": "gauge",
+         "entity": "sensor.shitter_2_litter_level",
+         "name": "Shitter 2 Litter",
+         "severity": {
+          "green": 75,
+          "yellow": 50,
+          "red": 0
+         },
+         "needle": true,
+         "grid_options": {
+          "columns": 3,
+          "rows": 2
+         }
+        },
+        {
+         "type": "gauge",
+         "entity": "sensor.shitter_2_waste_drawer",
+         "name": "Shitter 2 Waste",
+         "severity": {
+          "green": 0,
+          "yellow": 50,
+          "red": 75
+         },
+         "needle": true,
+         "grid_options": {
+          "columns": 3,
+          "rows": 2
+         }
+        },
+        {
+         "type": "tile",
+         "entity": "update.shitter_2_firmware"
+        },
+        {
+         "type": "tile",
+         "entity": "sensor.shitter_2_pet_weight"
+        },
+        {
+         "type": "gauge",
+         "entity": "sensor.shitter_3_litter_level",
+         "name": "Shitter 3 Litter",
+         "needle": true,
+         "severity": {
+          "green": 75,
+          "yellow": 50,
+          "red": 0
+         },
+         "grid_options": {
+          "columns": 3,
+          "rows": 2
+         }
+        },
+        {
+         "type": "gauge",
+         "entity": "sensor.shitter_3_waste_drawer",
+         "needle": true,
+         "severity": {
+          "green": 0,
+          "yellow": 50,
+          "red": 75
+         },
+         "name": "Shitter 3 Waste",
+         "grid_options": {
+          "columns": 3,
+          "rows": 2
+         }
+        },
+        {
+         "type": "tile",
+         "entity": "update.shitter_3_firmware"
+        },
+        {
+         "type": "tile",
+         "entity": "sensor.shitter_3_pet_weight"
+        }
+       ],
+       "column_span": 1
+      },
+      {
+       "type": "grid",
+       "cards": [
+        {
+         "type": "heading",
+         "heading": "New section"
+        },
+        {
+         "type": "tile",
+         "entity": "light.basement_bathroom_lights"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "energy": {
+  "energy_sources": [
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ac_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.oven_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ac_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.saw_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.dryer_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.light_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.other_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.fridge_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.air_purifier_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.always_on_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.heat_1_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.heat_6_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.heat_9_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.vacuum_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.vacuum_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.vacuum_daily_energy_3",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.vacuum_daily_energy_4",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.washer_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ecobee3_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ecobee3_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.freezer_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.furnace_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.toaster_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.unknown_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.disposal_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.fridge_8_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.fridge_9_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_cam_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_cam_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_cam_daily_energy_3",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_cam_daily_energy_4",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_cam_daily_energy_5",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_cam_daily_energy_6",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_cam_daily_energy_7",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.vacuum_3_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.vacuum_4_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.vacuum_9_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.fireplace_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.fridge_13_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.fridge_14_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ice_maker_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ice_maker_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ice_maker_daily_energy_3",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.microwave_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.microwave_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.unknown_1_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.dishwasher_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.disposal_2_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.gym_fridge_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_3",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_4",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_5",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_6",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_7",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_8",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_9",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_10",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_11",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_12",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_13",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_14",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_15",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_16",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_17",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_18",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_19",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.amazon_echo_daily_energy_20",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.beer_fridge_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.pantry_ice_maker_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.coffee_maker_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.water_heater_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.coffee_maker_2_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.mystery_heat_18_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.brie_s_hair_dryer_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.hair_straightener_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.upright_garage_freezer_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.disposal_bill_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ring_alarm_base_station_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ubiquiti_networks_unifi_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.samsung_smartthings_hub_daily_energy",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "grid",
+    "stat_energy_from": "sensor.ubiquiti_networks_unifi_daily_energy_2",
+    "stat_cost": null,
+    "entity_energy_price": null,
+    "number_energy_price": 0.14,
+    "stat_energy_to": null,
+    "stat_compensation": null,
+    "entity_energy_price_export": null,
+    "number_energy_price_export": null
+   },
+   {
+    "type": "solar",
+    "stat_energy_from": "sensor.lace_wood_dr_lifetime_energy",
+    "config_entry_solar_forecast": null
+   }
+  ],
+  "device_consumption": [],
+  "device_consumption_water": [],
+  "device_consumption_gas": []
+ },
+ "automations": {
+  "1736124875449": {
+   "id": "1736124875449",
+   "alias": "Brian and A in bed",
+   "description": "",
+   "triggers": [
+    {
+     "trigger": "state",
+     "entity_id": [
+      "binary_sensor.sleepnumber_brian_s_playpen_brian_is_in_bed"
+     ],
+     "to": "on",
+     "for": {
+      "hours": 0,
+      "minutes": 5,
+      "seconds": 0
+     }
+    },
+    {
+     "trigger": "state",
+     "entity_id": [
+      "binary_sensor.sleepnumber_brian_s_playpen_briana_is_in_bed"
+     ],
+     "to": "on",
+     "for": {
+      "hours": 0,
+      "minutes": 5,
+      "seconds": 0
+     }
+    }
+   ],
+   "conditions": [],
+   "actions": [
+    {
+     "action": "media_player.play_media",
+     "target": {
+      "entity_id": "media_player.jane"
+     },
+     "data": {
+      "media_content_id": "media-source://tts/tts.home_assistant_cloud?message=You+have+been+in+bed+for+5+min&language=en-US&voice=JennyNeural",
+      "media_content_type": "provider"
+     },
+     "metadata": {
+      "title": "You have been in bed for 5 min",
+      "thumbnail": "https://brands.home-assistant.io/_/tts/logo.png",
+      "media_class": "app",
+      "children_media_class": null,
+      "navigateIds": [
+       {},
+       {
+        "media_content_type": "app",
+        "media_content_id": "media-source://tts"
+       },
+       {
+        "media_content_type": "provider",
+        "media_content_id": "media-source://tts/tts.home_assistant_cloud?message=You+have+been+in+bed+for+5+min&language=en-US&voice=JennyNeural"
+       }
+      ]
+     }
+    }
+   ],
+   "mode": "single"
+  },
+  "pantry_motion_lights": {
+   "id": "pantry_motion_lights",
+   "alias": "Pantry motion lights",
+   "description": "Turn the pantry lights on when motion is detected, and off after 5 minutes with no motion.",
+   "triggers": [
+    {
+     "trigger": "state",
+     "entity_id": "binary_sensor.pantry_pantry_sensor_motion_detection",
+     "to": "on",
+     "id": "motion"
+    },
+    {
+     "trigger": "state",
+     "entity_id": "binary_sensor.pantry_pantry_sensor_motion_detection",
+     "to": "off",
+     "for": {
+      "minutes": 5
+     },
+     "id": "clear"
+    }
+   ],
+   "actions": [
+    {
+     "choose": [
+      {
+       "conditions": [
+        {
+         "condition": "trigger",
+         "id": "motion"
+        }
+       ],
+       "sequence": [
+        {
+         "action": "light.turn_on",
+         "target": {
+          "entity_id": "light.pantry"
+         }
+        }
+       ]
+      },
+      {
+       "conditions": [
+        {
+         "condition": "trigger",
+         "id": "clear"
+        }
+       ],
+       "sequence": [
+        {
+         "action": "light.turn_off",
+         "target": {
+          "entity_id": "light.pantry"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "mode": "restart"
+  }
+ },
+ "scripts": {
+  "restore_brian_s_bed": {
+   "sequence": [
+    {
+     "action": "number.set_value",
+     "metadata": {},
+     "data": {
+      "value": "40"
+     },
+     "target": {
+      "entity_id": "number.sleepnumber_brian_s_playpen_brian_firmness"
+     }
+    },
+    {
+     "action": "number.set_value",
+     "metadata": {},
+     "data": {
+      "value": "30"
+     },
+     "target": {
+      "entity_id": "number.sleepnumber_brian_s_playpen_briana_firmness"
+     }
+    }
+   ],
+   "alias": "Restore Primary Bed",
+   "description": ""
+  },
+  "love_making_mode": {
+   "sequence": [
+    {
+     "action": "number.set_value",
+     "metadata": {},
+     "data": {
+      "value": "85"
+     },
+     "target": {
+      "entity_id": "number.sleepnumber_brian_s_playpen_brian_firmness"
+     }
+    },
+    {
+     "action": "number.set_value",
+     "metadata": {},
+     "data": {
+      "value": "85"
+     },
+     "target": {
+      "entity_id": "number.sleepnumber_brian_s_playpen_briana_firmness"
+     }
+    }
+   ],
+   "alias": "Love Making Mode",
+   "description": "",
+   "icon": "mdi:account-heart"
+  }
+ }
+}

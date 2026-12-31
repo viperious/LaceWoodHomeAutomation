@@ -18,11 +18,11 @@ automation:
     mode: restart
     triggers:
       - trigger: state
-        entity_id: binary_sensor.basement_basement_stairs_sensor
+        entity_id: binary_sensor.basement_stairs_basement_stairs_sensor
         to: "on"
         id: motion
       - trigger: state
-        entity_id: binary_sensor.basement_basement_stairs_sensor
+        entity_id: binary_sensor.basement_stairs_basement_stairs_sensor
         to: "off"
         for:
           minutes: 5
@@ -40,8 +40,8 @@ automation:
               - action: light.turn_on
                 target:
                   entity_id:
-                    - light.basement_basement_stairs_bulb_1
-                    - light.basement_basement_stairs_bulb2
+                    - light.basement_stairs_basement_stairs_bulb_1
+                    - light.basement_stairs_basement_stairs_bulb2
           - conditions:
               - condition: trigger
                 id: clear
@@ -49,8 +49,8 @@ automation:
               - action: light.turn_off
                 target:
                   entity_id:
-                    - light.basement_basement_stairs_bulb_1
-                    - light.basement_basement_stairs_bulb2
+                    - light.basement_stairs_basement_stairs_bulb_1
+                    - light.basement_stairs_basement_stairs_bulb2
           - conditions:
               - condition: trigger
                 id: restarted
@@ -58,10 +58,10 @@ automation:
               - delay:
                   minutes: 5
               - condition: state
-                entity_id: binary_sensor.basement_basement_stairs_sensor
+                entity_id: binary_sensor.basement_stairs_basement_stairs_sensor
                 state: "off"
               - action: light.turn_off
                 target:
                   entity_id:
-                    - light.basement_basement_stairs_bulb_1
-                    - light.basement_basement_stairs_bulb2
+                    - light.basement_stairs_basement_stairs_bulb_1
+                    - light.basement_stairs_basement_stairs_bulb2
